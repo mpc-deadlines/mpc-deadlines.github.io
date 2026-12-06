@@ -1,0 +1,348 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MPC Deadlines — Posters
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+URL:https://mpc-deadlines.github.io/calendar/type/posters.ics
+BEGIN:VEVENT
+UID:ieee-sp-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20270321T115900Z
+DTEND:20270321T115900Z
+SUMMARY:IEEE S&P 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-03-20 23:59 AoE (UTC−12)\nIEE
+ E Symposium on Security and Privacy\nEvent: TBA likely May 2027 · Montrea
+ l\, Quebec\, Canada\nCFP: https://sp2027.ieee-security.org/cfposters.html\
+ nDetails: https://mpc-deadlines.github.io/venue/ieee-sp-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-sp-2027/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-euro-sp-2027-posters-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20270501T115900Z
+DTEND:20270501T115900Z
+SUMMARY:IEEE Euro S&P 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-04-30 23:59 AoE (UTC−12)\nIEE
+ E European Symposium on Security and Privacy\nEvent: 30 Jun – 4 Jul 2027
+  · Venice\nStatus: expected (CFP not yet published)\nCFP: https://www.iee
+ e-security.org/TC/EuroSP2027/cfposters.html\nDetails: https://mpc-deadline
+ s.github.io/venue/ieee-euro-sp-2027-posters/
+URL:https://mpc-deadlines.github.io/venue/ieee-euro-sp-2027-posters/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-euro-sp-2027-posters-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:IEEE Euro S&P 2027 · Notification
+DESCRIPTION:Notification: 21 May 2027\nIEEE European Symposium on Security 
+ and Privacy\nEvent: 30 Jun – 4 Jul 2027 · Venice\nStatus: expected (CFP
+  not yet published)\nCFP: https://www.ieee-security.org/TC/EuroSP2027/cfpo
+ sters.html\nDetails: https://mpc-deadlines.github.io/venue/ieee-euro-sp-20
+ 27-posters/
+URL:https://mpc-deadlines.github.io/venue/ieee-euro-sp-2027-posters/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-euro-sp-2027-posters-event@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270705
+SUMMARY:IEEE Euro S&P 2027
+DESCRIPTION:IEEE Euro S&P 2027 (IEEE European Symposium on Security and Pri
+ vacy)\nIEEE European Symposium on Security and Privacy\nEvent: 30 Jun – 
+ 4 Jul 2027 · Venice\nStatus: expected (CFP not yet published)\nCFP: https
+ ://www.ieee-security.org/TC/EuroSP2027/cfposters.html\nDetails: https://mp
+ c-deadlines.github.io/venue/ieee-euro-sp-2027-posters/
+LOCATION:Venice
+URL:https://mpc-deadlines.github.io/venue/ieee-euro-sp-2027-posters/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-ccs-2027-posters-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20270724T115900Z
+DTEND:20270724T115900Z
+SUMMARY:ACM CCS 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-07-23 23:59 AoE (UTC−12)\nACM
+  Conference on Computer and Communications Security\nEvent: 11–15 Oct 20
+ 27 · Atlanta\, USA\nStatus: expected (CFP not yet published)\nCFP: https:
+ //www.sigsac.org/ccs/CCS2027/call-for/call-for-posters.html\nDetails: http
+ s://mpc-deadlines.github.io/venue/acm-ccs-2027-posters/
+URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027-posters/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-ccs-2027-posters-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:ACM CCS 2027 · Notification
+DESCRIPTION:Notification: 27 Aug 2027\nACM Conference on Computer and Commu
+ nications Security\nEvent: 11–15 Oct 2027 · Atlanta\, USA\nStatus: expe
+ cted (CFP not yet published)\nCFP: https://www.sigsac.org/ccs/CCS2027/call
+ -for/call-for-posters.html\nDetails: https://mpc-deadlines.github.io/venue
+ /acm-ccs-2027-posters/
+URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027-posters/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-ccs-2027-posters-event@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271016
+SUMMARY:ACM CCS 2027
+DESCRIPTION:ACM CCS 2027 (ACM Conference on Computer and Communications Sec
+ urity)\nACM Conference on Computer and Communications Security\nEvent: 11
+ –15 Oct 2027 · Atlanta\, USA\nStatus: expected (CFP not yet published)\
+ nCFP: https://www.sigsac.org/ccs/CCS2027/call-for/call-for-posters.html\nD
+ etails: https://mpc-deadlines.github.io/venue/acm-ccs-2027-posters/
+LOCATION:Atlanta\, USA
+URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027-posters/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndss-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20260121T115900Z
+DTEND:20260121T115900Z
+SUMMARY:NDSS 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-01-20 23:59 AoE (UTC−12)\nNet
+ work and Distributed System Security Symposium\nEvent: 23–27 Feb 2026 ·
+  San Diego\, CA\, USA\nCFP: https://www.ndss-symposium.org/ndss2026/submis
+ sions/call-for-posters/\nDetails: https://mpc-deadlines.github.io/venue/nd
+ ss-2026/
+URL:https://mpc-deadlines.github.io/venue/ndss-2026/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndss-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:NDSS 2026 · Notification
+DESCRIPTION:Notification: 3 Feb 2026\nNetwork and Distributed System Securi
+ ty Symposium\nEvent: 23–27 Feb 2026 · San Diego\, CA\, USA\nCFP: https:
+ //www.ndss-symposium.org/ndss2026/submissions/call-for-posters/\nDetails: 
+ https://mpc-deadlines.github.io/venue/ndss-2026/
+URL:https://mpc-deadlines.github.io/venue/ndss-2026/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndss-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260228
+SUMMARY:NDSS 2026
+DESCRIPTION:NDSS 2026 (Network and Distributed System Security Symposium)\n
+ Network and Distributed System Security Symposium\nEvent: 23–27 Feb 2026
+  · San Diego\, CA\, USA\nCFP: https://www.ndss-symposium.org/ndss2026/sub
+ missions/call-for-posters/\nDetails: https://mpc-deadlines.github.io/venue
+ /ndss-2026/
+LOCATION:San Diego\, CA\, USA
+URL:https://mpc-deadlines.github.io/venue/ndss-2026/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-asiaccs-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20260208T115900Z
+DTEND:20260208T115900Z
+SUMMARY:ACM ASIACCS 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-02-07 23:59 AoE (UTC−12)\nACM
+  Asia Conference on Computer and Communications Security\nEvent: 1–6 Jun
+  2026 · Bangalore\, India\nCFP: https://asiaccs2026.cse.iitkgp.ac.in/\nDe
+ tails: https://mpc-deadlines.github.io/venue/acm-asiaccs-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-asiaccs-2026/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-asiaccs-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+SUMMARY:ACM ASIACCS 2026 · Notification
+DESCRIPTION:Notification: 7 Mar 2026\nACM Asia Conference on Computer and C
+ ommunications Security\nEvent: 1–6 Jun 2026 · Bangalore\, India\nCFP: h
+ ttps://asiaccs2026.cse.iitkgp.ac.in/\nDetails: https://mpc-deadlines.githu
+ b.io/venue/acm-asiaccs-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-asiaccs-2026/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-asiaccs-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260607
+SUMMARY:ACM ASIACCS 2026
+DESCRIPTION:ACM ASIACCS 2026 (ACM Asia Conference on Computer and Communica
+ tions Security)\nACM Asia Conference on Computer and Communications Securi
+ ty\nEvent: 1–6 Jun 2026 · Bangalore\, India\nCFP: https://asiaccs2026.c
+ se.iitkgp.ac.in/\nDetails: https://mpc-deadlines.github.io/venue/acm-asiac
+ cs-2026/
+LOCATION:Bangalore\, India
+URL:https://mpc-deadlines.github.io/venue/acm-asiaccs-2026/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:popets-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20260711T115900Z
+DTEND:20260711T115900Z
+SUMMARY:PoPETS 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-07-10 23:59 AoE (UTC−12)\nPri
+ vacy Enhancing Technologies Symposium\nEvent: 20–25 Jul 2026 · Calgary\
+ , Canada\nCFP: https://petsymposium.org/2026/cfposters.php\nDetails: https
+ ://mpc-deadlines.github.io/venue/popets-2026/
+URL:https://mpc-deadlines.github.io/venue/popets-2026/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:popets-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260726
+SUMMARY:PoPETS 2026
+DESCRIPTION:PoPETS 2026 (Privacy Enhancing Technologies Symposium)\nPrivacy
+  Enhancing Technologies Symposium\nEvent: 20–25 Jul 2026 · Calgary\, Ca
+ nada\nCFP: https://petsymposium.org/2026/cfposters.php\nDetails: https://m
+ pc-deadlines.github.io/venue/popets-2026/
+LOCATION:Calgary\, Canada
+URL:https://mpc-deadlines.github.io/venue/popets-2026/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ches-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20260802T115900Z
+DTEND:20260802T115900Z
+SUMMARY:CHES 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-08-01 23:59 AoE (UTC−12)\nCry
+ ptographic Hardware and Embedded Systems\nEvent: 11–15 Oct 2026 · Antal
+ ya\, Türkiye\nCFP: https://ches.iacr.org/2026/callforposters.php\nDetails
+ : https://mpc-deadlines.github.io/venue/ches-2026/
+URL:https://mpc-deadlines.github.io/venue/ches-2026/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ches-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:CHES 2026 · Notification
+DESCRIPTION:Notification: 14 Sep 2026\nCryptographic Hardware and Embedded 
+ Systems\nEvent: 11–15 Oct 2026 · Antalya\, Türkiye\nCFP: https://ches.
+ iacr.org/2026/callforposters.php\nDetails: https://mpc-deadlines.github.io
+ /venue/ches-2026/
+URL:https://mpc-deadlines.github.io/venue/ches-2026/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ches-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261016
+SUMMARY:CHES 2026
+DESCRIPTION:CHES 2026 (Cryptographic Hardware and Embedded Systems)\nCrypto
+ graphic Hardware and Embedded Systems\nEvent: 11–15 Oct 2026 · Antalya\
+ , Türkiye\nCFP: https://ches.iacr.org/2026/callforposters.php\nDetails: h
+ ttps://mpc-deadlines.github.io/venue/ches-2026/
+LOCATION:Antalya\, Türkiye
+URL:https://mpc-deadlines.github.io/venue/ches-2026/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acsac-2026-posters-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20260920T115900Z
+DTEND:20260920T115900Z
+SUMMARY:ACSAC 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-09-19 23:59 AoE (UTC−12)\nAnn
+ ual Computer Security Applications Conference\nEvent: 7–11 Dec 2026 · L
+ os Angeles\, California\nCFP: https://www.acsac.org/2026/submissions/poste
+ rs/\nDetails: https://mpc-deadlines.github.io/venue/acsac-2026-posters/
+URL:https://mpc-deadlines.github.io/venue/acsac-2026-posters/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acsac-2026-posters-event@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261212
+SUMMARY:ACSAC 2026
+DESCRIPTION:ACSAC 2026 (Annual Computer Security Applications Conference)\n
+ Annual Computer Security Applications Conference\nEvent: 7–11 Dec 2026 
+ · Los Angeles\, California\nCFP: https://www.acsac.org/2026/submissions/p
+ osters/\nDetails: https://mpc-deadlines.github.io/venue/acsac-2026-posters
+ /
+LOCATION:Los Angeles\, California
+URL:https://mpc-deadlines.github.io/venue/acsac-2026-posters/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

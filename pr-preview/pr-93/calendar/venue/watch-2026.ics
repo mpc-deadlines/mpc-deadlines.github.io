@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WATCH 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:watch-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20260718T115900Z
+DTEND:20260718T115900Z
+SUMMARY:WATCH 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-07-17 23:59 AoE (UTC−12)\nWor
+ kshop on Analytics\, Telemetry\, and Cybersecurity for HPCC\nEvent: 15 Nov
+  2026 · The Hague\, Netherlands\nCFP: https://watch-miniconf.github.io\nD
+ etails: https://mpc-deadlines.github.io/venue/watch-2026/
+URL:https://mpc-deadlines.github.io/venue/watch-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:WATCH 2026 · Notification
+DESCRIPTION:Notification: 21 Aug 2026\nWorkshop on Analytics\, Telemetry\, 
+ and Cybersecurity for HPCC\nEvent: 15 Nov 2026 · The Hague\, Netherlands\
+ nCFP: https://watch-miniconf.github.io\nDetails: https://mpc-deadlines.git
+ hub.io/venue/watch-2026/
+URL:https://mpc-deadlines.github.io/venue/watch-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:WATCH 2026
+DESCRIPTION:WATCH 2026 (Workshop on Analytics\, Telemetry\, and Cybersecuri
+ ty for HPCC)\nWorkshop on Analytics\, Telemetry\, and Cybersecurity for HP
+ CC\nEvent: 15 Nov 2026 · The Hague\, Netherlands\nCFP: https://watch-mini
+ conf.github.io\nDetails: https://mpc-deadlines.github.io/venue/watch-2026/
+LOCATION:The Hague\, Netherlands
+URL:https://mpc-deadlines.github.io/venue/watch-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

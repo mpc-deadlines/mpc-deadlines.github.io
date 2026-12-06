@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACNS 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:acns-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20260925T115900Z
+DTEND:20260925T115900Z
+SUMMARY:ACNS 2027 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-09-24 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Applied Cryptography and Network Security\nEvent:
+  28 Jun – 1 Jul 2027 · Royal Holloway\, University of London\, UK\nCFP:
+  https://acns2027.isg.rhul.ac.uk\nDetails: https://mpc-deadlines.github.io
+ /venue/acns-2027/
+URL:https://mpc-deadlines.github.io/venue/acns-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acns-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:ACNS 2027 · Notification (round 1/2)
+DESCRIPTION:Notification: 26 Nov 2026\nInternational Conference on Applied 
+ Cryptography and Network Security\nEvent: 28 Jun – 1 Jul 2027 · Royal H
+ olloway\, University of London\, UK\nCFP: https://acns2027.isg.rhul.ac.uk\
+ nDetails: https://mpc-deadlines.github.io/venue/acns-2027/
+URL:https://mpc-deadlines.github.io/venue/acns-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acns-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20270122T115900Z
+DTEND:20270122T115900Z
+SUMMARY:ACNS 2027 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2027-01-21 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Applied Cryptography and Network Security\nEvent:
+  28 Jun – 1 Jul 2027 · Royal Holloway\, University of London\, UK\nCFP:
+  https://acns2027.isg.rhul.ac.uk\nDetails: https://mpc-deadlines.github.io
+ /venue/acns-2027/
+URL:https://mpc-deadlines.github.io/venue/acns-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acns-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:ACNS 2027 · Notification (round 2/2)
+DESCRIPTION:Notification: 25 Mar 2027\nInternational Conference on Applied 
+ Cryptography and Network Security\nEvent: 28 Jun – 1 Jul 2027 · Royal H
+ olloway\, University of London\, UK\nCFP: https://acns2027.isg.rhul.ac.uk\
+ nDetails: https://mpc-deadlines.github.io/venue/acns-2027/
+URL:https://mpc-deadlines.github.io/venue/acns-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acns-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270702
+SUMMARY:ACNS 2027
+DESCRIPTION:ACNS 2027 (International Conference on Applied Cryptography and
+  Network Security)\nInternational Conference on Applied Cryptography and N
+ etwork Security\nEvent: 28 Jun – 1 Jul 2027 · Royal Holloway\, Universi
+ ty of London\, UK\nCFP: https://acns2027.isg.rhul.ac.uk\nDetails: https://
+ mpc-deadlines.github.io/venue/acns-2027/
+LOCATION:Royal Holloway\, University of London\, UK
+URL:https://mpc-deadlines.github.io/venue/acns-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

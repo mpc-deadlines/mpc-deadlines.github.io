@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MPC Deadlines — Journals
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+URL:https://mpc-deadlines.github.io/calendar/type/journals.ics
+BEGIN:VEVENT
+UID:iacr-cic-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20270203T115900Z
+DTEND:20270203T115900Z
+SUMMARY:IACR CiC 2027 · Paper deadline (round 1/4)
+DESCRIPTION:Paper submission deadline: 2027-02-02 23:59 AoE (UTC−12)\nCom
+ munications in Cryptology\nCFP: https://cic.iacr.org\nDetails: https://mpc
+ -deadlines.github.io/venue/iacr-cic-2027/
+URL:https://mpc-deadlines.github.io/venue/iacr-cic-2027/
+CATEGORIES:Journals
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iacr-cic-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20270428T115900Z
+DTEND:20270428T115900Z
+SUMMARY:IACR CiC 2027 · Paper deadline (round 2/4)
+DESCRIPTION:Paper submission deadline: 2027-04-27 23:59 AoE (UTC−12)\nCom
+ munications in Cryptology\nCFP: https://cic.iacr.org\nDetails: https://mpc
+ -deadlines.github.io/venue/iacr-cic-2027/
+URL:https://mpc-deadlines.github.io/venue/iacr-cic-2027/
+CATEGORIES:Journals
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iacr-cic-2027-paper-r3@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20270728T115900Z
+DTEND:20270728T115900Z
+SUMMARY:IACR CiC 2027 · Paper deadline (round 3/4)
+DESCRIPTION:Paper submission deadline: 2027-07-27 23:59 AoE (UTC−12)\nCom
+ munications in Cryptology\nCFP: https://cic.iacr.org\nDetails: https://mpc
+ -deadlines.github.io/venue/iacr-cic-2027/
+URL:https://mpc-deadlines.github.io/venue/iacr-cic-2027/
+CATEGORIES:Journals
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iacr-cic-2027-paper-r4@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20271027T115900Z
+DTEND:20271027T115900Z
+SUMMARY:IACR CiC 2027 · Paper deadline (round 4/4)
+DESCRIPTION:Paper submission deadline: 2027-10-26 23:59 AoE (UTC−12)\nCom
+ munications in Cryptology\nCFP: https://cic.iacr.org\nDetails: https://mpc
+ -deadlines.github.io/venue/iacr-cic-2027/
+URL:https://mpc-deadlines.github.io/venue/iacr-cic-2027/
+CATEGORIES:Journals
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

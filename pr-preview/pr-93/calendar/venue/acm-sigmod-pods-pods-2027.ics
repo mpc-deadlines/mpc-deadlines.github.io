@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACM SIGMOD+PODS (PODS) 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:acm-sigmod-pods-pods-2027-abstract-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20260524T115900Z
+DTEND:20260524T115900Z
+SUMMARY:ACM SIGMOD+PODS (PODS) 2027 · Abstract deadline (round 1/2)
+DESCRIPTION:Abstract registration deadline: 2026-05-23 23:59 AoE (UTC−12)
+ \nPrinciples of Database Systems Symposium\nEvent: 13–19 Jun 2027 · Hun
+ tington Beach\, CA\, USA\nCFP: https://2027.sigmod.org\nDetails: https://m
+ pc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-pods-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20260531T115900Z
+DTEND:20260531T115900Z
+SUMMARY:ACM SIGMOD+PODS (PODS) 2027 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-05-30 23:59 AoE (UTC−12)\nPri
+ nciples of Database Systems Symposium\nEvent: 13–19 Jun 2027 · Huntingt
+ on Beach\, CA\, USA\nCFP: https://2027.sigmod.org\nDetails: https://mpc-de
+ adlines.github.io/venue/acm-sigmod-pods-pods-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-pods-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:ACM SIGMOD+PODS (PODS) 2027 · Notification (round 1/2)
+DESCRIPTION:Notification: 1 Sep 2026\nPrinciples of Database Systems Sympos
+ ium\nEvent: 13–19 Jun 2027 · Huntington Beach\, CA\, USA\nCFP: https://
+ 2027.sigmod.org\nDetails: https://mpc-deadlines.github.io/venue/acm-sigmod
+ -pods-pods-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-pods-2027-abstract-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20261204T115900Z
+DTEND:20261204T115900Z
+SUMMARY:ACM SIGMOD+PODS (PODS) 2027 · Abstract deadline (round 2/2)
+DESCRIPTION:Abstract registration deadline: 2026-12-03 23:59 AoE (UTC−12)
+ \nPrinciples of Database Systems Symposium\nEvent: 13–19 Jun 2027 · Hun
+ tington Beach\, CA\, USA\nCFP: https://2027.sigmod.org\nDetails: https://m
+ pc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-pods-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART:20261211T115900Z
+DTEND:20261211T115900Z
+SUMMARY:ACM SIGMOD+PODS (PODS) 2027 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2026-12-10 23:59 AoE (UTC−12)\nPri
+ nciples of Database Systems Symposium\nEvent: 13–19 Jun 2027 · Huntingt
+ on Beach\, CA\, USA\nCFP: https://2027.sigmod.org\nDetails: https://mpc-de
+ adlines.github.io/venue/acm-sigmod-pods-pods-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-pods-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ACM SIGMOD+PODS (PODS) 2027 · Notification (round 2/2)
+DESCRIPTION:Notification: 1 Mar 2027\nPrinciples of Database Systems Sympos
+ ium\nEvent: 13–19 Jun 2027 · Huntington Beach\, CA\, USA\nCFP: https://
+ 2027.sigmod.org\nDetails: https://mpc-deadlines.github.io/venue/acm-sigmod
+ -pods-pods-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-pods-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T153122Z
+SEQUENCE:29942851
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270620
+SUMMARY:ACM SIGMOD+PODS (PODS) 2027
+DESCRIPTION:ACM SIGMOD+PODS (PODS) 2027 (Principles of Database Systems Sym
+ posium)\nPrinciples of Database Systems Symposium\nEvent: 13–19 Jun 2027
+  · Huntington Beach\, CA\, USA\nCFP: https://2027.sigmod.org\nDetails: ht
+ tps://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+LOCATION:Huntington Beach\, CA\, USA
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
