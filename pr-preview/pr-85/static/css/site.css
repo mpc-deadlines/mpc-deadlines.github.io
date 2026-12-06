@@ -242,7 +242,9 @@ button { cursor: pointer; }
 .v-rounds.is-multi .round { padding: 4px 0 4px 10px; border-left: 2px solid var(--line); }
 .v-rounds.is-multi .round.is-next { border-left-color: var(--accent); }
 .round.is-closed { color: var(--ink-3); }
-.round.is-closed time { text-decoration: line-through; text-decoration-color: var(--line-2); }
+.round.is-closed time,
+.r-ms.is-past time, .r-ms.is-past .r-v { text-decoration: line-through; text-decoration-color: var(--line-2); }
+.r-ms.is-past time, .r-ms.is-past .r-v, .r-ms.is-past .r-k { color: var(--ink-3); }
 .r-label { font: 500 11px var(--mono); color: var(--ink-3); min-width: 22px; }
 .round.is-next .r-label { color: var(--accent); }
 .r-ms { display: inline-flex; gap: 6px; align-items: baseline; }

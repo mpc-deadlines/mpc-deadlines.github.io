@@ -312,12 +312,32 @@ function renderTimes() {
       sib.className = "r-conv";
       t.after(sib);
     }
-    // Closed milestones keep only the published time.
-    const txt = same || d.getTime() < now ? "" : conv;
+    // A milestone is past once its own cutoff passes (HH:59 runs to HH:59:59),
+    // even while the round's later milestones are still open.
+    const past = d.getTime() + (src && src.includes(":59") ? 59000 : 0) <= now;
+    markPast(t.closest(".r-ms") || t, past);
+    // Past milestones keep only the published time.
+    const txt = same || past ? "" : conv;
     if (sib.textContent !== txt) sib.textContent = txt;
     sib.hidden = !txt;
     t.title = `Published as ${t.textContent.trim()}`;
   });
+  // Date-only milestones (rebuttal, early reject, notification) pass once
+  // their last day has ended everywhere, i.e. at the end of that day AoE.
+  $$(".r-ms[data-until]").forEach((ms) => {
+    markPast(ms, Date.parse(`${ms.dataset.until}T23:59:59-12:00`) <= now);
+  });
+}
+
+function markPast(ms, past) {
+  ms.classList.toggle("is-past", past);
+  let sr = ms.querySelector(".r-past");
+  if (past && !sr) {
+    sr = document.createElement("span");
+    sr.className = "r-past sr-only";
+    sr.textContent = " (passed)";
+    ms.append(sr);
+  } else if (!past && sr) sr.remove();
 }
 
 /* ------------------------------------------------------------ list + FLIP */
@@ -1017,8 +1037,11 @@ function bind() {
   reduceMotion.addEventListener?.("change", () => {});
 }
 
+let lastMinute = 0;
 function tick() {
   const now = Date.now();
+  const minute = Math.floor(now / 60000);
+  if (minute !== lastMinute) { lastMinute = minute; if (initialised) renderTimes(); }
   let changed = false;
   for (const v of venues) {
     v._st = statusOf(v, now);
