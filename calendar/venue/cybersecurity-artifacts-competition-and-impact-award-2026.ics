@@ -10,8 +10,8 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cybersecurity-artifacts-competition-and-impact-award-2026-paper@mpc-dea
  dlines.github.io
-DTSTAMP:20261206T153618Z
-SEQUENCE:29942856
+DTSTAMP:20261206T154752Z
+SEQUENCE:29942867
 DTSTART:20261018T115900Z
 DTEND:20261018T115900Z
 SUMMARY:Cybersecurity Artifacts Competition and Impact Award 2026 · Paper 
@@ -29,8 +29,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cybersecurity-artifacts-competition-and-impact-award-2026-notification@
  mpc-deadlines.github.io
-DTSTAMP:20261206T153618Z
-SEQUENCE:29942856
+DTSTAMP:20261206T154752Z
+SEQUENCE:29942867
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Cybersecurity Artifacts Competition and Impact Award 2026 · Notifi
@@ -48,8 +48,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cybersecurity-artifacts-competition-and-impact-award-2026-event@mpc-dea
  dlines.github.io
-DTSTAMP:20261206T153618Z
-SEQUENCE:29942856
+DTSTAMP:20261206T154752Z
+SEQUENCE:29942867
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261212
 SUMMARY:Cybersecurity Artifacts Competition and Impact Award 2026
