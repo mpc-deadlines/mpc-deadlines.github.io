@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACM WiSec 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:acm-wisec-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T143249Z
+SEQUENCE:29942792
+DTSTART:20261201T115900Z
+DTEND:20261201T115900Z
+SUMMARY:ACM WiSec 2027 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-11-30 23:59 AoE (UTC−12)\nSec
+ urity and Privacy in Wireless and Mobile Networks\nEvent: 29 Jun – 2 Jul
+  2027 · Singapore\nCFP: https://ntu-dtc.github.io/wisec2027/\nDetails: ht
+ tps://mpc-deadlines.github.io/venue/acm-wisec-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-wisec-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-wisec-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T143249Z
+SEQUENCE:29942792
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:ACM WiSec 2027 · Notification (round 1/2)
+DESCRIPTION:Notification: 11 Jan 2027\nSecurity and Privacy in Wireless and
+  Mobile Networks\nEvent: 29 Jun – 2 Jul 2027 · Singapore\nCFP: https://
+ ntu-dtc.github.io/wisec2027/\nDetails: https://mpc-deadlines.github.io/ven
+ ue/acm-wisec-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-wisec-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-wisec-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T143249Z
+SEQUENCE:29942792
+DTSTART:20270216T115900Z
+DTEND:20270216T115900Z
+SUMMARY:ACM WiSec 2027 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2027-02-15 23:59 AoE (UTC−12)\nSec
+ urity and Privacy in Wireless and Mobile Networks\nEvent: 29 Jun – 2 Jul
+  2027 · Singapore\nCFP: https://ntu-dtc.github.io/wisec2027/\nDetails: ht
+ tps://mpc-deadlines.github.io/venue/acm-wisec-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-wisec-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-wisec-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T143249Z
+SEQUENCE:29942792
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:ACM WiSec 2027 · Notification (round 2/2)
+DESCRIPTION:Notification: 12 Apr 2027\nSecurity and Privacy in Wireless and
+  Mobile Networks\nEvent: 29 Jun – 2 Jul 2027 · Singapore\nCFP: https://
+ ntu-dtc.github.io/wisec2027/\nDetails: https://mpc-deadlines.github.io/ven
+ ue/acm-wisec-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-wisec-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-wisec-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T143249Z
+SEQUENCE:29942792
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270703
+SUMMARY:ACM WiSec 2027
+DESCRIPTION:ACM WiSec 2027 (Security and Privacy in Wireless and Mobile Net
+ works)\nSecurity and Privacy in Wireless and Mobile Networks\nEvent: 29 Ju
+ n – 2 Jul 2027 · Singapore\nCFP: https://ntu-dtc.github.io/wisec2027/\n
+ Details: https://mpc-deadlines.github.io/venue/acm-wisec-2027/
+LOCATION:Singapore
+URL:https://mpc-deadlines.github.io/venue/acm-wisec-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

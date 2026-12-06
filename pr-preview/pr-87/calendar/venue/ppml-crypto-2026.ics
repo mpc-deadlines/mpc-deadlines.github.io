@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PPML CRYPTO 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ppml-crypto-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T143249Z
+SEQUENCE:29942792
+DTSTART:20260611T115900Z
+DTEND:20260611T115900Z
+SUMMARY:PPML CRYPTO 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-06-10 23:59 AoE (UTC−12)\nPri
+ vacy-Preserving Machine Learning Workshop\nEvent: 16 Aug 2026 · Santa Bar
+ bara\, USA\nCFP: https://crypto-ppml.github.io/2026/\nDetails: https://mpc
+ -deadlines.github.io/venue/ppml-crypto-2026/
+URL:https://mpc-deadlines.github.io/venue/ppml-crypto-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ppml-crypto-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T143249Z
+SEQUENCE:29942792
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:PPML CRYPTO 2026 · Notification
+DESCRIPTION:Notification: 19 Jun 2026\nPrivacy-Preserving Machine Learning 
+ Workshop\nEvent: 16 Aug 2026 · Santa Barbara\, USA\nCFP: https://crypto-p
+ pml.github.io/2026/\nDetails: https://mpc-deadlines.github.io/venue/ppml-c
+ rypto-2026/
+URL:https://mpc-deadlines.github.io/venue/ppml-crypto-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ppml-crypto-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T143249Z
+SEQUENCE:29942792
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:PPML CRYPTO 2026
+DESCRIPTION:PPML CRYPTO 2026 (Privacy-Preserving Machine Learning Workshop)
+ \nPrivacy-Preserving Machine Learning Workshop\nEvent: 16 Aug 2026 · Sant
+ a Barbara\, USA\nCFP: https://crypto-ppml.github.io/2026/\nDetails: https:
+ //mpc-deadlines.github.io/venue/ppml-crypto-2026/
+LOCATION:Santa Barbara\, USA
+URL:https://mpc-deadlines.github.io/venue/ppml-crypto-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
