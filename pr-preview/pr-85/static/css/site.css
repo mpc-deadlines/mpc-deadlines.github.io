@@ -138,10 +138,12 @@ button { cursor: pointer; }
 /* ---------- intro ---------- */
 .intro { border-bottom: 1px solid var(--line); }
 .intro-in { max-width: var(--maxw); margin: 0 auto; padding: 28px 20px 22px; }
-.intro-h { font-size: clamp(22px, 2.6vw, 30px); font-weight: 600; letter-spacing: -0.02em; max-width: 28ch; }
+.intro-h { font-size: clamp(22px, 2.6vw, 30px); font-weight: 600; letter-spacing: -0.02em; max-width: 38ch; text-wrap: balance; }
 .intro-p { margin-top: 8px; color: var(--ink-2); max-width: 72ch; }
 .intro-row { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between; }
-.intro-meta { display: flex; flex-wrap: wrap; gap: 4px 8px; color: var(--ink-3); font-size: 13px; }
+.intro-meta { display: grid; gap: 4px; color: var(--ink-3); font-size: 13px; }
+.intro-stats > span { white-space: nowrap; }
+.intro-stats .sep { margin: 0 2px 0 8px; }
 .intro-meta time { font-size: 12.5px; }
 .intro-social { display: flex; gap: 10px; align-items: center; }
 .gh-star { padding-right: 0; }
