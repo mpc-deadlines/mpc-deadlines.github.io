@@ -1,5 +1,6 @@
 title: MPC Deadlines Hub
 description: "Upcoming submission deadlines for cryptography, security and privacy venues, including MPC, FHE and privacy-preserving ML, across conferences, journals and workshops."
+tagline: "Covering MPC, FHE, privacy-preserving ML and more, across conferences, journals and workshops."  # shown under the headline; description is for search and shares
 author: Ajith Suresh
 
 domain: "mpc-deadlines.github.io"
