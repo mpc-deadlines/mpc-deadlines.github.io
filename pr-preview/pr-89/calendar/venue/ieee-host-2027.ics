@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IEEE HOST 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ieee-host-2027-abstract-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART:20260716T115900Z
+DTEND:20260716T115900Z
+SUMMARY:IEEE HOST 2027 · Abstract deadline (round 1/2)
+DESCRIPTION:Abstract registration deadline: 2026-07-15 23:59 AoE (UTC−12)
+ \nIEEE International Symposium on Hardware Oriented Security and Trust\nEv
+ ent: May · Washington DC\, USA\nCFP: https://host.conferences.computer.or
+ g/2027/call-for-papers/\nDetails: https://mpc-deadlines.github.io/venue/ie
+ ee-host-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-host-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-host-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART:20260723T115900Z
+DTEND:20260723T115900Z
+SUMMARY:IEEE HOST 2027 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-07-22 23:59 AoE (UTC−12)\nIEE
+ E International Symposium on Hardware Oriented Security and Trust\nEvent: 
+ May · Washington DC\, USA\nCFP: https://host.conferences.computer.org/202
+ 7/call-for-papers/\nDetails: https://mpc-deadlines.github.io/venue/ieee-ho
+ st-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-host-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-host-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:IEEE HOST 2027 · Notification (round 1/2)
+DESCRIPTION:Notification: 22 Oct 2026\nIEEE International Symposium on Hard
+ ware Oriented Security and Trust\nEvent: May · Washington DC\, USA\nCFP: 
+ https://host.conferences.computer.org/2027/call-for-papers/\nDetails: http
+ s://mpc-deadlines.github.io/venue/ieee-host-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-host-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-host-2027-abstract-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART:20261102T115900Z
+DTEND:20261102T115900Z
+SUMMARY:IEEE HOST 2027 · Abstract deadline (round 2/2)
+DESCRIPTION:Abstract registration deadline: 2026-11-01 23:59 AoE (UTC−12)
+ \nIEEE International Symposium on Hardware Oriented Security and Trust\nEv
+ ent: May · Washington DC\, USA\nCFP: https://host.conferences.computer.or
+ g/2027/call-for-papers/\nDetails: https://mpc-deadlines.github.io/venue/ie
+ ee-host-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-host-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-host-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART:20261109T115900Z
+DTEND:20261109T115900Z
+SUMMARY:IEEE HOST 2027 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2026-11-08 23:59 AoE (UTC−12)\nIEE
+ E International Symposium on Hardware Oriented Security and Trust\nEvent: 
+ May · Washington DC\, USA\nCFP: https://host.conferences.computer.org/202
+ 7/call-for-papers/\nDetails: https://mpc-deadlines.github.io/venue/ieee-ho
+ st-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-host-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-host-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:IEEE HOST 2027 · Notification (round 2/2)
+DESCRIPTION:Notification: 9 Feb 2027\nIEEE International Symposium on Hardw
+ are Oriented Security and Trust\nEvent: May · Washington DC\, USA\nCFP: h
+ ttps://host.conferences.computer.org/2027/call-for-papers/\nDetails: https
+ ://mpc-deadlines.github.io/venue/ieee-host-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-host-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

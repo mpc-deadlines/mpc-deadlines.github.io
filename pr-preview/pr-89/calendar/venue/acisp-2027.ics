@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACISP 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:acisp-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART:20261201T115900Z
+DTEND:20261201T115900Z
+SUMMARY:ACISP 2027 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-11-30 23:59 AoE (UTC−12)\nAus
+ tralasian Conference on Information Security and Privacy\nEvent: 7–10 Ju
+ l 2027 · Melbourne\, Australia\nCFP: https://acisp.org\nDetails: https://
+ mpc-deadlines.github.io/venue/acisp-2027/
+URL:https://mpc-deadlines.github.io/venue/acisp-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acisp-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:ACISP 2027 · Notification (round 1/2)
+DESCRIPTION:Notification: 15 Jan 2027\nAustralasian Conference on Informati
+ on Security and Privacy\nEvent: 7–10 Jul 2027 · Melbourne\, Australia\n
+ CFP: https://acisp.org\nDetails: https://mpc-deadlines.github.io/venue/aci
+ sp-2027/
+URL:https://mpc-deadlines.github.io/venue/acisp-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acisp-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART:20270302T115900Z
+DTEND:20270302T115900Z
+SUMMARY:ACISP 2027 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2027-03-01 23:59 AoE (UTC−12)\nAus
+ tralasian Conference on Information Security and Privacy\nEvent: 7–10 Ju
+ l 2027 · Melbourne\, Australia\nCFP: https://acisp.org\nDetails: https://
+ mpc-deadlines.github.io/venue/acisp-2027/
+URL:https://mpc-deadlines.github.io/venue/acisp-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acisp-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:ACISP 2027 · Notification (round 2/2)
+DESCRIPTION:Notification: 16 Apr 2027\nAustralasian Conference on Informati
+ on Security and Privacy\nEvent: 7–10 Jul 2027 · Melbourne\, Australia\n
+ CFP: https://acisp.org\nDetails: https://mpc-deadlines.github.io/venue/aci
+ sp-2027/
+URL:https://mpc-deadlines.github.io/venue/acisp-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acisp-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270711
+SUMMARY:ACISP 2027
+DESCRIPTION:ACISP 2027 (Australasian Conference on Information Security and
+  Privacy)\nAustralasian Conference on Information Security and Privacy\nEv
+ ent: 7–10 Jul 2027 · Melbourne\, Australia\nCFP: https://acisp.org\nDet
+ ails: https://mpc-deadlines.github.io/venue/acisp-2027/
+LOCATION:Melbourne\, Australia
+URL:https://mpc-deadlines.github.io/venue/acisp-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

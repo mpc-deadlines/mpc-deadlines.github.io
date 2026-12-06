@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EUROCRYPT 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:eurocrypt-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART:20260918T115900Z
+DTEND:20260918T115900Z
+SUMMARY:EUROCRYPT 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-09-17 23:59 AoE (UTC−12)\nEur
+ opean Cryptology Conference\nEvent: 11–15 Apr 2027 · Eindhoven\nCFP: ht
+ tps://eurocrypt.iacr.org/2027/callforpapers.php\nDetails: https://mpc-dead
+ lines.github.io/venue/eurocrypt-2027/
+URL:https://mpc-deadlines.github.io/venue/eurocrypt-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurocrypt-2027-early-reject@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:EUROCRYPT 2027 · Early reject
+DESCRIPTION:Early reject: 30 Nov 2026\nEuropean Cryptology Conference\nEven
+ t: 11–15 Apr 2027 · Eindhoven\nCFP: https://eurocrypt.iacr.org/2027/cal
+ lforpapers.php\nDetails: https://mpc-deadlines.github.io/venue/eurocrypt-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/eurocrypt-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurocrypt-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:EUROCRYPT 2027 · Notification
+DESCRIPTION:Notification: 18 Jan 2027\nEuropean Cryptology Conference\nEven
+ t: 11–15 Apr 2027 · Eindhoven\nCFP: https://eurocrypt.iacr.org/2027/cal
+ lforpapers.php\nDetails: https://mpc-deadlines.github.io/venue/eurocrypt-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/eurocrypt-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurocrypt-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270416
+SUMMARY:EUROCRYPT 2027
+DESCRIPTION:EUROCRYPT 2027 (European Cryptology Conference)\nEuropean Crypt
+ ology Conference\nEvent: 11–15 Apr 2027 · Eindhoven\nCFP: https://euroc
+ rypt.iacr.org/2027/callforpapers.php\nDetails: https://mpc-deadlines.githu
+ b.io/venue/eurocrypt-2027/
+LOCATION:Eindhoven
+URL:https://mpc-deadlines.github.io/venue/eurocrypt-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

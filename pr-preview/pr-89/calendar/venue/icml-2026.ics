@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ICML 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:icml-2026-abstract@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART:20260124T115900Z
+DTEND:20260124T115900Z
+SUMMARY:ICML 2026 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2026-01-23 23:59 AoE (UTC−12)
+ \nInternational Conference on Machine Learning\nEvent: 7–12 Jul 2026 · 
+ COEX Convention & Exhibition Center\, Seoul Korea\nCFP: https://icml.cc/Co
+ nferences/2026\nDetails: https://mpc-deadlines.github.io/venue/icml-2026/
+URL:https://mpc-deadlines.github.io/venue/icml-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icml-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART:20260129T115900Z
+DTEND:20260129T115900Z
+SUMMARY:ICML 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-01-28 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Machine Learning\nEvent: 7–12 Jul 2026 · COEX 
+ Convention & Exhibition Center\, Seoul Korea\nCFP: https://icml.cc/Confere
+ nces/2026\nDetails: https://mpc-deadlines.github.io/venue/icml-2026/
+URL:https://mpc-deadlines.github.io/venue/icml-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icml-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T145236Z
+SEQUENCE:29942812
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260713
+SUMMARY:ICML 2026
+DESCRIPTION:ICML 2026 (International Conference on Machine Learning)\nInter
+ national Conference on Machine Learning\nEvent: 7–12 Jul 2026 · COEX Co
+ nvention & Exhibition Center\, Seoul Korea\nCFP: https://icml.cc/Conferenc
+ es/2026\nDetails: https://mpc-deadlines.github.io/venue/icml-2026/
+LOCATION:COEX Convention & Exhibition Center\, Seoul Korea
+URL:https://mpc-deadlines.github.io/venue/icml-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
