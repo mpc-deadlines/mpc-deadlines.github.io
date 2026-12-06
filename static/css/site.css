@@ -476,7 +476,8 @@ body.has-bulk .toast-region { bottom: 92px; }
     gap: 6px 10px; padding: 16px 4px;
   }
   .venue::before { left: -8px; }
-  .v-when { flex-direction: row; gap: 8px; align-items: baseline; }
+  .v-when { flex-direction: row; flex-wrap: wrap; gap: 0 8px; align-items: baseline; min-width: 0; }
+  .w-kind { white-space: nowrap; }
   .w-date { font-size: 15px; }
   .v-status { align-items: flex-end; }
   .count { min-width: 0; font-size: 14px; }
