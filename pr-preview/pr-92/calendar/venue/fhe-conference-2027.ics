@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FHE Conference 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:fhe-conference-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T152450Z
+SEQUENCE:29942844
+DTSTART:20261102T115900Z
+DTEND:20261102T115900Z
+SUMMARY:FHE Conference 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-11-01 23:59 AoE (UTC−12)\nAnn
+ ual FHE.org Conference on Fully Homomorphic Encryption\nEvent: 7 Apr 2027 
+ · Seattle\, USA\nCFP: https://fhe.org/conferences/conference-2027\nDetail
+ s: https://mpc-deadlines.github.io/venue/fhe-conference-2027/
+URL:https://mpc-deadlines.github.io/venue/fhe-conference-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fhe-conference-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T152450Z
+SEQUENCE:29942844
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:FHE Conference 2027 · Notification
+DESCRIPTION:Notification: 18 Dec 2026\nAnnual FHE.org Conference on Fully H
+ omomorphic Encryption\nEvent: 7 Apr 2027 · Seattle\, USA\nCFP: https://fh
+ e.org/conferences/conference-2027\nDetails: https://mpc-deadlines.github.i
+ o/venue/fhe-conference-2027/
+URL:https://mpc-deadlines.github.io/venue/fhe-conference-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fhe-conference-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T152450Z
+SEQUENCE:29942844
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:FHE Conference 2027
+DESCRIPTION:FHE Conference 2027 (Annual FHE.org Conference on Fully Homomor
+ phic Encryption)\nAnnual FHE.org Conference on Fully Homomorphic Encryptio
+ n\nEvent: 7 Apr 2027 · Seattle\, USA\nCFP: https://fhe.org/conferences/co
+ nference-2027\nDetails: https://mpc-deadlines.github.io/venue/fhe-conferen
+ ce-2027/
+LOCATION:Seattle\, USA
+URL:https://mpc-deadlines.github.io/venue/fhe-conference-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

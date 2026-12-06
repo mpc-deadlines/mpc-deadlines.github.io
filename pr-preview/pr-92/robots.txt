@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /pr-assets/
+
+Sitemap: https://mpc-deadlines.github.io/pr-preview/pr-92/sitemap.xml

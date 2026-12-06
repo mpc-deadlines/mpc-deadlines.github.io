@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ICLR 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:iclr-2027-abstract@mpc-deadlines.github.io
+DTSTAMP:20261206T152450Z
+SEQUENCE:29942844
+DTSTART:20260919T115900Z
+DTEND:20260919T115900Z
+SUMMARY:ICLR 2027 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2026-09-18 23:59 AoE (UTC−12)
+ \nInternational Conference on Learning Representations\nEvent: 26–30 Apr
+  2027 · California\, USA\nCFP: https://iclr.cc/Conferences/2027\nDetails:
+  https://mpc-deadlines.github.io/venue/iclr-2027/
+URL:https://mpc-deadlines.github.io/venue/iclr-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iclr-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T152450Z
+SEQUENCE:29942844
+DTSTART:20260926T115900Z
+DTEND:20260926T115900Z
+SUMMARY:ICLR 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-09-25 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Learning Representations\nEvent: 26–30 Apr 2027
+  · California\, USA\nCFP: https://iclr.cc/Conferences/2027\nDetails: http
+ s://mpc-deadlines.github.io/venue/iclr-2027/
+URL:https://mpc-deadlines.github.io/venue/iclr-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iclr-2027-rebuttal@mpc-deadlines.github.io
+DTSTAMP:20261206T152450Z
+SEQUENCE:29942844
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261119
+SUMMARY:ICLR 2027 · Rebuttal window
+DESCRIPTION:Rebuttal window: 5–18 Nov 2026\nInternational Conference on L
+ earning Representations\nEvent: 26–30 Apr 2027 · California\, USA\nCFP:
+  https://iclr.cc/Conferences/2027\nDetails: https://mpc-deadlines.github.i
+ o/venue/iclr-2027/
+URL:https://mpc-deadlines.github.io/venue/iclr-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iclr-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T152450Z
+SEQUENCE:29942844
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:ICLR 2027 · Notification
+DESCRIPTION:Notification: 16 Dec 2026\nInternational Conference on Learning
+  Representations\nEvent: 26–30 Apr 2027 · California\, USA\nCFP: https:
+ //iclr.cc/Conferences/2027\nDetails: https://mpc-deadlines.github.io/venue
+ /iclr-2027/
+URL:https://mpc-deadlines.github.io/venue/iclr-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iclr-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T152450Z
+SEQUENCE:29942844
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270501
+SUMMARY:ICLR 2027
+DESCRIPTION:ICLR 2027 (International Conference on Learning Representations
+ )\nInternational Conference on Learning Representations\nEvent: 26–30 Ap
+ r 2027 · California\, USA\nCFP: https://iclr.cc/Conferences/2027\nDetails
+ : https://mpc-deadlines.github.io/venue/iclr-2027/
+LOCATION:California\, USA
+URL:https://mpc-deadlines.github.io/venue/iclr-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
