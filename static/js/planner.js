@@ -210,7 +210,7 @@ export function optionRow(o, hidden = false, choose = null) {
   return `<li class="pl-opt${choose?.chosen ? " is-chosen" : ""}" data-id="${esc(v.id)}" data-at="${o.at}"${hidden ? " hidden" : ""}>
     <div class="pl-when"><time class="pl-date" datetime="${new Date(o.at).toISOString()}">${esc(fmtDay(o.at))}</time><span class="pl-time">${esc(fmtTime(o.at))}</span><span class="pl-time">${KIND[o.kind]}${round}</span></div>
     <div class="pl-main"><a class="pl-name" href="${venueHref(v)}">${esc(title(v))}</a>${est}${badges(v)}${eventLine(v)}</div>
-    <div class="pl-side">${slackOf(o.slack)}${choose ? `<button type="button" class="btn-sm pl-choose" aria-pressed="${choose.chosen}" data-level="${choose.level}" data-id="${esc(v.id)}" data-r="${o.r.n}" data-after="${choose.after}">${choose.chosen ? "In your plan" : "Plan next"}<span class="sr-only">: ${esc(title(v))}</span></button>` : ""}</div>
+    <div class="pl-side">${slackOf(o.slack)}${choose ? `<button type="button" class="btn-sm pl-choose" aria-pressed="${choose.chosen}" data-level="${choose.level}" data-id="${esc(v.id)}" data-r="${o.r.n}" data-after="${choose.after}"${choose.from ? ` data-from="${choose.from.side}" data-from-id="${esc(choose.from.v.id)}" data-from-r="${choose.from.r.n}"` : ""}>${choose.chosen ? "In your plan" : "Plan next"}<span class="sr-only">: ${esc(title(v))}${choose.from ? ` after ${esc(title(choose.from.v))}` : ""}</span></button>` : ""}</div>
   </li>`;
 }
 
@@ -258,7 +258,8 @@ function stepsHTML(level, path, ctx) {
   const { v, r } = path[level];
   const root = path[0].v;
   const chosen = path[level + 1];
-  const canChoose = !ctx.compare && level < MAX_VENUES - 1;
+  const canChoose = level < MAX_VENUES - 1;
+  const origin = ctx.compare ? { side: ctx.side, v, r } : null;
   const steps = [], counts = [];
   for (const d of decisionsOf(r)) {
     const head = `<h3 class="pl-h2"><span class="pl-k">${d.label}</span> <time datetime="${d.date}">${esc(fmtDate(d.date))}</time></h3>`;
@@ -273,7 +274,7 @@ function stepsHTML(level, path, ctx) {
     const sub = `<p class="pl-step-sub">${opt.length} ${opt.length === 1 ? "venue" : "venues"} with a deadline between ${esc(from)} and ${esc(to)}</p>`;
     const listId = `${ns}-list-${level}-${d.key}`;
     const isChosen = (o) => chosen && chosen.after === d.key && chosen.v.id === o.v.id && chosen.r.n === o.r.n;
-    const rows = opt.map((o, i) => optionRow(o, i >= show && !isChosen(o), canChoose ? { level, after: d.key, chosen: isChosen(o) } : null));
+    const rows = opt.map((o, i) => optionRow(o, i >= show && !isChosen(o), canChoose ? { level, after: d.key, chosen: isChosen(o), from: origin } : null));
     const more = opt.length > show
       ? `<button type="button" class="btn-sm pl-more" aria-expanded="false" aria-controls="${listId}">Show all ${opt.length}</button>`
       : "";
@@ -416,7 +417,7 @@ function glanceHTML(a, b, ns) {
 export function compareHTML(a, b, ctx) {
   const A = sideOf(a.v, a.r, ctx), B = sideOf(b.v, b.r, ctx);
   const col = (s, ns) => {
-    const c = { ...ctx, ns, compare: true, show: COMPARE_SHOW };
+    const c = { ...ctx, ns, compare: true, side: ns === "pla" ? "a" : "b", show: COMPARE_SHOW };
     return `<section class="pl-col" aria-labelledby="${ns}-start-h">
       <h2 class="pl-h2" id="${ns}-start-h"><span class="pl-k">If you submit to ${esc(title(s.v))}</span></h2>
       ${startCard(s.v, s.r)}${stepsHTML(0, [{ v: s.v, r: s.r }], c).html}
@@ -424,7 +425,7 @@ export function compareHTML(a, b, ctx) {
   };
   const n = (s) => s.decisions.find((d) => d.key === "notify")?.opts?.length ?? 0;
   return {
-    html: `${glanceHTML(A, B, "plc")}<p class="pl-note pl-cmp-note">${ctx.hasPlan ? "Your plan is kept. Remove the comparison to see it again." : "Plans are built from one venue. Remove the comparison to plan what comes next."}</p><div class="pl-compare">${col(A, "pla")}${col(B, "plb")}</div>`,
+    html: `${glanceHTML(A, B, "plc")}<p class="pl-note pl-cmp-note">${ctx.hasPlan ? "Your plan is kept: remove the comparison to see it again. <strong>Plan next</strong> in a column starts a new plan from that venue and ends the comparison." : "<strong>Plan next</strong> in a column starts a plan from that venue and ends the comparison."}</p><div class="pl-compare">${col(A, "pla")}${col(B, "plb")}</div>`,
     summary: `Comparing ${title(a.v)} and ${title(b.v)}: ${n(A)} and ${n(B)} options after notification`,
   };
 }
@@ -472,13 +473,13 @@ async function main() {
 
   // State from the URL.
   const p = new URLSearchParams(location.search);
-  const pick = (s, want) => {
+  const selectVenue = (s, want) => {
     if (!want || !byId.has(want)) return;
     if (!s.querySelector(`option[value="${CSS.escape(want)}"]`)) s.insertAdjacentHTML("beforeend", `<optgroup label="Closed">${optHTML(byId.get(want), "closed")}</optgroup>`);
     s.value = want;
   };
-  pick(sel, p.get("v"));
-  pick(vsel, p.get("vs"));
+  selectVenue(sel, p.get("v"));
+  selectVenue(vsel, p.get("vs"));
   if (p.get("buffer")) $("#pl-buffer").value = p.get("buffer");
   if (p.get("horizon")) $("#pl-horizon").value = p.get("horizon");
   if (p.get("core") !== null) $("#pl-core").value = p.get("core") || "";
@@ -586,6 +587,20 @@ async function main() {
       return;
     }
     const pick = e.target.closest(".pl-choose");
+    if (pick?.dataset.from) {
+      // From a comparison column: plan from that column's venue.
+      const fromId = pick.dataset.fromId;
+      selectVenue(sel, fromId);
+      fillRounds(pick.dataset.fromR);
+      vsel.value = "";
+      fillVsRounds();
+      wanted = [{ id: pick.dataset.id, r: pick.dataset.r, after: pick.dataset.after }];
+      render(false);
+      const name = byId.get(pick.dataset.id)?.title || catalog.find((c) => c.v.id === pick.dataset.id)?.v.title || "";
+      live.textContent = `Comparison closed. Plan from ${byId.get(fromId)?.title || ""}: ${name} added.`;
+      $("#pl-level-1-h")?.focus();
+      return;
+    }
     if (pick) {
       const level = Number(pick.dataset.level);
       const on = pick.getAttribute("aria-pressed") !== "true";
