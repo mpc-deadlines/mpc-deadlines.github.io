@@ -32,12 +32,12 @@
   <link rel="alternate" type="text/calendar" title="All deadlines (iCalendar)" href="/pr-preview/pr-91/calendar/all.ics">
   <link rel="preload" href="/pr-preview/pr-91/static/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/pr-preview/pr-91/static/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/pr-preview/pr-91/static/css/site.css?v=1796571227">
+  <link rel="stylesheet" href="/pr-preview/pr-91/static/css/site.css?v=1796571249">
   <script>
     /* Theme before first paint (no flash). Stored choice: light | dark | auto. */
     (function () { try { var t = localStorage.getItem("mpc:theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {} })();
   </script>
-  <script type="module" src="/pr-preview/pr-91/static/js/app.js?v=1796571227"></script>
+  <script type="module" src="/pr-preview/pr-91/static/js/app.js?v=1796571249"></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
@@ -121,7 +121,7 @@
 
   <header class="pl-head">
     <h1 class="pl-h">Plan a submission</h1>
-    <p class="pl-lead">Pick the venue you are submitting to. The planner lists the venues you can still reach after each decision it makes: early reject, notification, and acceptance.</p>
+    <p class="pl-lead">Pick the venue you are submitting to. The planner lists the venues you can still reach after each decision it makes: early reject, notification, and acceptance. Add a second venue to compare the two side by side.</p>
   </header>
 
   <form class="pl-form" id="pl-form" aria-describedby="pl-form-note">
@@ -134,6 +134,16 @@
     <div class="pl-field" id="pl-round-wrap" hidden>
       <label class="field-l" for="pl-round">Round</label>
       <select class="field" id="pl-round" name="r"></select>
+    </div>
+    <div class="pl-field pl-field-venue">
+      <label class="field-l" for="pl-vs">Compare with <span class="pl-opt-l">(optional)</span></label>
+      <select class="field" id="pl-vs" name="vs">
+        <option value="">No comparison</option>
+      </select>
+    </div>
+    <div class="pl-field" id="pl-vs-round-wrap" hidden>
+      <label class="field-l" for="pl-vs-round">Round</label>
+      <select class="field" id="pl-vs-round" name="vsr"></select>
     </div>
     <div class="pl-field">
       <label class="field-l" for="pl-buffer">Time to revise</label>
@@ -183,7 +193,7 @@
   </div>
   <noscript><p class="empty">The planner needs JavaScript.</p></noscript>
 </main>
-<script type="module" src="/pr-preview/pr-91/static/js/planner.js?v=1796571227"></script>
+<script type="module" src="/pr-preview/pr-91/static/js/planner.js?v=1796571249"></script>
 
 
   <footer class="footer">
