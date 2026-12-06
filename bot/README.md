@@ -6,7 +6,10 @@ Watches the [@mpc_deadlines](https://t.me/mpc_deadlines) channel. When anyone po
 2. Looks up any prior-year entry in `conferences.yml` (to inherit stable tags)
 3. Asks Groq (Llama 3.3 70B) to extract structured data and assign tags
 4. Scope-checks the event (CFP + MPC topics + peer review)
-5. Inserts or upgrades the entry (EXP → EXPCFP → FULL) in alphabetical order, using the
+5. Inserts or upgrades the entry (EXP → EXPCFP → FULL). A new edition replaces the previous one only
+   once that edition is finished (deadlines passed, event over, no open track), and its tracks are
+   removed with it. Otherwise both are kept ([rules](../_data/SCHEMA.md#rolling-to-a-new-edition)).
+   Entries are written in alphabetical order, using the
    structured schema in [`_data/SCHEMA.md`](../_data/SCHEMA.md) (stable `id`, per-round
    `abstract` / `rebuttal` / `notification` dates, IANA `timezone`, `start`/`end`)
 6. Opens a GitHub PR for human review; the *Validate data* workflow checks the entry
@@ -100,6 +103,7 @@ bot/
 ├── extractor.py      # Claude-powered structured extraction
 ├── yaml_handler.py   # conferences.yml read / insert / update
 ├── github_pr.py      # GitHub branch + commit + PR creation
+├── tests/            # unittest suite (python -m unittest discover -s tests)
 ├── config.py         # Environment variable loading
 ├── requirements.txt
 ├── Dockerfile

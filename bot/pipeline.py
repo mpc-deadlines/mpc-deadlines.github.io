@@ -119,7 +119,7 @@ async def process_url(url: str, message_link: str = "") -> str:
         return f"⚠️ YAML updated but PR creation failed ({e(exc)}). Check bot logs."
 
     # ── 8. Build reply ────────────────────────────────────────────────────────
-    action_verb = "Added" if action == "insert" else f"Updated ({action.replace('upgrade ', '')})"
+    action_verb = "Added" if action.startswith("insert") else f"Updated ({action.replace('upgrade ', '')})"
     tags_str = " · ".join(entry.get("tags", []))
 
     return (

@@ -38,3 +38,8 @@ jobs:
             if LC_ALL=C grep -n "$(printf '[^\r]$')" "$f" >/dev/null; then echo "::error file=$f::lines must end with CRLF"; exit 1; fi
           done
           echo "$(ls _site/calendar/*/*.ics | wc -l) feeds OK"
+
+      - name: Test the bot's YAML handling
+        run: |
+          python3 -m pip install --quiet "PyYAML>=6.0.1"
+          cd bot && python3 -m unittest discover -s tests -v
