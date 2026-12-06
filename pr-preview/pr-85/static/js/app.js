@@ -447,7 +447,7 @@ function renderTable(now, list) {
     const left = st.nx ? countdown(st.left) : st.s === "closed" ? "Closed" : "—";
     return `<tr class="${st.s === "closed" ? "t-closed" : ""}" data-id="${v.id}">
       <td><input type="checkbox" class="js-select" value="${v.id}" ${selected.has(v.id) ? "checked" : ""} aria-label="Select ${esc(v.title)}"></td>
-      <td class="t-venue"><a href="#${v.id}" class="js-jump">${esc(v.title)}</a><span class="t-sub">${esc(v.description)}</span></td>
+      <td class="t-venue"><a href="#${v.id}" class="js-jump">${esc(v.title)}</a><span class="t-sub">${esc(v.description)}</span><a class="t-details" href="${BASE}/venue/${v.id}/">Details<span class="sr-only"> for ${esc(v.title)}</span></a></td>
       <td><span class="b b-type">${esc(v.type.short)}</span></td>
       <td class="t-mono">${v.core ? esc(v.core.short) : "—"}</td>
       <td class="t-mono">${esc(next)}</td>
