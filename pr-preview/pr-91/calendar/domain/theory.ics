@@ -1,0 +1,2988 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MPC Deadlines — Theory
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+URL:https://mpc-deadlines.github.io/calendar/domain/theory.ics
+BEGIN:VEVENT
+UID:acm-sigmod-pods-pods-2027-abstract-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260524T115900Z
+DTEND:20260524T115900Z
+SUMMARY:ACM SIGMOD+PODS (PODS) 2027 · Abstract deadline (round 1/2)
+DESCRIPTION:Abstract registration deadline: 2026-05-23 23:59 AoE (UTC−12)
+ \nPrinciples of Database Systems Symposium\nEvent: 13–19 Jun 2027 · Hun
+ tington Beach\, CA\, USA\nCFP: https://2027.sigmod.org\nDetails: https://m
+ pc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-pods-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260531T115900Z
+DTEND:20260531T115900Z
+SUMMARY:ACM SIGMOD+PODS (PODS) 2027 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-05-30 23:59 AoE (UTC−12)\nPri
+ nciples of Database Systems Symposium\nEvent: 13–19 Jun 2027 · Huntingt
+ on Beach\, CA\, USA\nCFP: https://2027.sigmod.org\nDetails: https://mpc-de
+ adlines.github.io/venue/acm-sigmod-pods-pods-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-pods-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:ACM SIGMOD+PODS (PODS) 2027 · Notification (round 1/2)
+DESCRIPTION:Notification: 1 Sep 2026\nPrinciples of Database Systems Sympos
+ ium\nEvent: 13–19 Jun 2027 · Huntington Beach\, CA\, USA\nCFP: https://
+ 2027.sigmod.org\nDetails: https://mpc-deadlines.github.io/venue/acm-sigmod
+ -pods-pods-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-pods-2027-abstract-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261204T115900Z
+DTEND:20261204T115900Z
+SUMMARY:ACM SIGMOD+PODS (PODS) 2027 · Abstract deadline (round 2/2)
+DESCRIPTION:Abstract registration deadline: 2026-12-03 23:59 AoE (UTC−12)
+ \nPrinciples of Database Systems Symposium\nEvent: 13–19 Jun 2027 · Hun
+ tington Beach\, CA\, USA\nCFP: https://2027.sigmod.org\nDetails: https://m
+ pc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-pods-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261211T115900Z
+DTEND:20261211T115900Z
+SUMMARY:ACM SIGMOD+PODS (PODS) 2027 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2026-12-10 23:59 AoE (UTC−12)\nPri
+ nciples of Database Systems Symposium\nEvent: 13–19 Jun 2027 · Huntingt
+ on Beach\, CA\, USA\nCFP: https://2027.sigmod.org\nDetails: https://mpc-de
+ adlines.github.io/venue/acm-sigmod-pods-pods-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-pods-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ACM SIGMOD+PODS (PODS) 2027 · Notification (round 2/2)
+DESCRIPTION:Notification: 1 Mar 2027\nPrinciples of Database Systems Sympos
+ ium\nEvent: 13–19 Jun 2027 · Huntington Beach\, CA\, USA\nCFP: https://
+ 2027.sigmod.org\nDetails: https://mpc-deadlines.github.io/venue/acm-sigmod
+ -pods-pods-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-pods-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270620
+SUMMARY:ACM SIGMOD+PODS (PODS) 2027
+DESCRIPTION:ACM SIGMOD+PODS (PODS) 2027 (Principles of Database Systems Sym
+ posium)\nPrinciples of Database Systems Symposium\nEvent: 13–19 Jun 2027
+  · Huntington Beach\, CA\, USA\nCFP: https://2027.sigmod.org\nDetails: ht
+ tps://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+LOCATION:Huntington Beach\, CA\, USA
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wice-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261219T115900Z
+DTEND:20261219T115900Z
+SUMMARY:WICE 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-12-18 23:59 AoE (UTC−12)\n1st
+  Workshop on Incentives and Contribution Evaluation\nEvent: 3 May 2027 · 
+ Reykjavik\, Iceland\nCFP: https://wice-satml.github.io\nDetails: https://m
+ pc-deadlines.github.io/venue/wice-2027/
+URL:https://mpc-deadlines.github.io/venue/wice-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wice-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:WICE 2027 · Notification
+DESCRIPTION:Notification: 31 Jan 2027\n1st Workshop on Incentives and Contr
+ ibution Evaluation\nEvent: 3 May 2027 · Reykjavik\, Iceland\nCFP: https:/
+ /wice-satml.github.io\nDetails: https://mpc-deadlines.github.io/venue/wice
+ -2027/
+URL:https://mpc-deadlines.github.io/venue/wice-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wice-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:WICE 2027
+DESCRIPTION:WICE 2027 (1st Workshop on Incentives and Contribution Evaluati
+ on)\n1st Workshop on Incentives and Contribution Evaluation\nEvent: 3 May 
+ 2027 · Reykjavik\, Iceland\nCFP: https://wice-satml.github.io\nDetails: h
+ ttps://mpc-deadlines.github.io/venue/wice-2027/
+LOCATION:Reykjavik\, Iceland
+URL:https://mpc-deadlines.github.io/venue/wice-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-abstract-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260326T000000Z
+DTEND:20260326T000000Z
+SUMMARY:VLDB 2027 · Abstract deadline (round 1/12)
+DESCRIPTION:Abstract registration deadline: 2026-03-25 17:00 UTC (UTC+0)\nI
+ nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
+ · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
+ lines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260402T000000Z
+DTEND:20260402T000000Z
+SUMMARY:VLDB 2027 · Paper deadline (round 1/12)
+DESCRIPTION:Paper submission deadline: 2026-04-01 17:00 UTC (UTC+0)\nIntern
+ ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
+ hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
+ .github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:VLDB 2027 · Notification (round 1/12)
+DESCRIPTION:Notification: 15 May 2026\nInternational Conference on Very Lar
+ ge Data Bases\nEvent: 23–27 Aug 2027 · Athens\, Greece\nCFP: https://vl
+ db.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-abstract-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260426T000000Z
+DTEND:20260426T000000Z
+SUMMARY:VLDB 2027 · Abstract deadline (round 2/12)
+DESCRIPTION:Abstract registration deadline: 2026-04-25 17:00 UTC (UTC+0)\nI
+ nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
+ · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
+ lines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260502T000000Z
+DTEND:20260502T000000Z
+SUMMARY:VLDB 2027 · Paper deadline (round 2/12)
+DESCRIPTION:Paper submission deadline: 2026-05-01 17:00 UTC (UTC+0)\nIntern
+ ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
+ hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
+ .github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:VLDB 2027 · Notification (round 2/12)
+DESCRIPTION:Notification: 15 Jun 2026\nInternational Conference on Very Lar
+ ge Data Bases\nEvent: 23–27 Aug 2027 · Athens\, Greece\nCFP: https://vl
+ db.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-abstract-r3@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260526T000000Z
+DTEND:20260526T000000Z
+SUMMARY:VLDB 2027 · Abstract deadline (round 3/12)
+DESCRIPTION:Abstract registration deadline: 2026-05-25 17:00 UTC (UTC+0)\nI
+ nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
+ · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
+ lines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-paper-r3@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260602T000000Z
+DTEND:20260602T000000Z
+SUMMARY:VLDB 2027 · Paper deadline (round 3/12)
+DESCRIPTION:Paper submission deadline: 2026-06-01 17:00 UTC (UTC+0)\nIntern
+ ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
+ hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
+ .github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-notification-r3@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:VLDB 2027 · Notification (round 3/12)
+DESCRIPTION:Notification: 15 Jul 2026\nInternational Conference on Very Lar
+ ge Data Bases\nEvent: 23–27 Aug 2027 · Athens\, Greece\nCFP: https://vl
+ db.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-abstract-r4@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260626T000000Z
+DTEND:20260626T000000Z
+SUMMARY:VLDB 2027 · Abstract deadline (round 4/12)
+DESCRIPTION:Abstract registration deadline: 2026-06-25 17:00 UTC (UTC+0)\nI
+ nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
+ · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
+ lines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-paper-r4@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260702T000000Z
+DTEND:20260702T000000Z
+SUMMARY:VLDB 2027 · Paper deadline (round 4/12)
+DESCRIPTION:Paper submission deadline: 2026-07-01 17:00 UTC (UTC+0)\nIntern
+ ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
+ hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
+ .github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-notification-r4@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:VLDB 2027 · Notification (round 4/12)
+DESCRIPTION:Notification: 15 Aug 2026\nInternational Conference on Very Lar
+ ge Data Bases\nEvent: 23–27 Aug 2027 · Athens\, Greece\nCFP: https://vl
+ db.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-abstract-r5@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260726T000000Z
+DTEND:20260726T000000Z
+SUMMARY:VLDB 2027 · Abstract deadline (round 5/12)
+DESCRIPTION:Abstract registration deadline: 2026-07-25 17:00 UTC (UTC+0)\nI
+ nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
+ · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
+ lines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-paper-r5@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260802T000000Z
+DTEND:20260802T000000Z
+SUMMARY:VLDB 2027 · Paper deadline (round 5/12)
+DESCRIPTION:Paper submission deadline: 2026-08-01 17:00 UTC (UTC+0)\nIntern
+ ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
+ hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
+ .github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-notification-r5@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:VLDB 2027 · Notification (round 5/12)
+DESCRIPTION:Notification: 15 Sep 2026\nInternational Conference on Very Lar
+ ge Data Bases\nEvent: 23–27 Aug 2027 · Athens\, Greece\nCFP: https://vl
+ db.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-abstract-r6@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260826T000000Z
+DTEND:20260826T000000Z
+SUMMARY:VLDB 2027 · Abstract deadline (round 6/12)
+DESCRIPTION:Abstract registration deadline: 2026-08-25 17:00 UTC (UTC+0)\nI
+ nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
+ · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
+ lines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-paper-r6@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260902T000000Z
+DTEND:20260902T000000Z
+SUMMARY:VLDB 2027 · Paper deadline (round 6/12)
+DESCRIPTION:Paper submission deadline: 2026-09-01 17:00 UTC (UTC+0)\nIntern
+ ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
+ hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
+ .github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-notification-r6@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:VLDB 2027 · Notification (round 6/12)
+DESCRIPTION:Notification: 15 Oct 2026\nInternational Conference on Very Lar
+ ge Data Bases\nEvent: 23–27 Aug 2027 · Athens\, Greece\nCFP: https://vl
+ db.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-abstract-r7@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260926T000000Z
+DTEND:20260926T000000Z
+SUMMARY:VLDB 2027 · Abstract deadline (round 7/12)
+DESCRIPTION:Abstract registration deadline: 2026-09-25 17:00 UTC (UTC+0)\nI
+ nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
+ · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
+ lines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-paper-r7@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261002T000000Z
+DTEND:20261002T000000Z
+SUMMARY:VLDB 2027 · Paper deadline (round 7/12)
+DESCRIPTION:Paper submission deadline: 2026-10-01 17:00 UTC (UTC+0)\nIntern
+ ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
+ hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
+ .github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-notification-r7@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:VLDB 2027 · Notification (round 7/12)
+DESCRIPTION:Notification: 15 Nov 2026\nInternational Conference on Very Lar
+ ge Data Bases\nEvent: 23–27 Aug 2027 · Athens\, Greece\nCFP: https://vl
+ db.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-abstract-r8@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261026T000000Z
+DTEND:20261026T000000Z
+SUMMARY:VLDB 2027 · Abstract deadline (round 8/12)
+DESCRIPTION:Abstract registration deadline: 2026-10-25 17:00 UTC (UTC+0)\nI
+ nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
+ · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
+ lines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-paper-r8@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261102T010000Z
+DTEND:20261102T010000Z
+SUMMARY:VLDB 2027 · Paper deadline (round 8/12)
+DESCRIPTION:Paper submission deadline: 2026-11-01 17:00 UTC (UTC+0)\nIntern
+ ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
+ hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
+ .github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-notification-r8@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:VLDB 2027 · Notification (round 8/12)
+DESCRIPTION:Notification: 15 Dec 2026\nInternational Conference on Very Lar
+ ge Data Bases\nEvent: 23–27 Aug 2027 · Athens\, Greece\nCFP: https://vl
+ db.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-abstract-r9@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261126T010000Z
+DTEND:20261126T010000Z
+SUMMARY:VLDB 2027 · Abstract deadline (round 9/12)
+DESCRIPTION:Abstract registration deadline: 2026-11-25 17:00 UTC (UTC+0)\nI
+ nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
+ · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
+ lines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-paper-r9@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261202T010000Z
+DTEND:20261202T010000Z
+SUMMARY:VLDB 2027 · Paper deadline (round 9/12)
+DESCRIPTION:Paper submission deadline: 2026-12-01 17:00 UTC (UTC+0)\nIntern
+ ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
+ hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
+ .github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-notification-r9@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:VLDB 2027 · Notification (round 9/12)
+DESCRIPTION:Notification: 15 Jan 2027\nInternational Conference on Very Lar
+ ge Data Bases\nEvent: 23–27 Aug 2027 · Athens\, Greece\nCFP: https://vl
+ db.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-abstract-r10@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261226T010000Z
+DTEND:20261226T010000Z
+SUMMARY:VLDB 2027 · Abstract deadline (round 10/12)
+DESCRIPTION:Abstract registration deadline: 2026-12-25 17:00 UTC (UTC+0)\nI
+ nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
+ · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
+ lines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-paper-r10@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20270102T010000Z
+DTEND:20270102T010000Z
+SUMMARY:VLDB 2027 · Paper deadline (round 10/12)
+DESCRIPTION:Paper submission deadline: 2027-01-01 17:00 UTC (UTC+0)\nIntern
+ ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
+ hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
+ .github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-notification-r10@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:VLDB 2027 · Notification (round 10/12)
+DESCRIPTION:Notification: 15 Feb 2027\nInternational Conference on Very Lar
+ ge Data Bases\nEvent: 23–27 Aug 2027 · Athens\, Greece\nCFP: https://vl
+ db.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-abstract-r11@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20270126T010000Z
+DTEND:20270126T010000Z
+SUMMARY:VLDB 2027 · Abstract deadline (round 11/12)
+DESCRIPTION:Abstract registration deadline: 2027-01-25 17:00 UTC (UTC+0)\nI
+ nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
+ · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
+ lines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-paper-r11@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20270202T010000Z
+DTEND:20270202T010000Z
+SUMMARY:VLDB 2027 · Paper deadline (round 11/12)
+DESCRIPTION:Paper submission deadline: 2027-02-01 17:00 UTC (UTC+0)\nIntern
+ ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
+ hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
+ .github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-notification-r11@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:VLDB 2027 · Notification (round 11/12)
+DESCRIPTION:Notification: 15 Mar 2027\nInternational Conference on Very Lar
+ ge Data Bases\nEvent: 23–27 Aug 2027 · Athens\, Greece\nCFP: https://vl
+ db.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-abstract-r12@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20270226T010000Z
+DTEND:20270226T010000Z
+SUMMARY:VLDB 2027 · Abstract deadline (round 12/12)
+DESCRIPTION:Abstract registration deadline: 2027-02-25 17:00 UTC (UTC+0)\nI
+ nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
+ · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
+ lines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-paper-r12@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20270302T010000Z
+DTEND:20270302T010000Z
+SUMMARY:VLDB 2027 · Paper deadline (round 12/12)
+DESCRIPTION:Paper submission deadline: 2027-03-01 17:00 UTC (UTC+0)\nIntern
+ ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
+ hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
+ .github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-notification-r12@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:VLDB 2027 · Notification (round 12/12)
+DESCRIPTION:Notification: 15 Apr 2027\nInternational Conference on Very Lar
+ ge Data Bases\nEvent: 23–27 Aug 2027 · Athens\, Greece\nCFP: https://vl
+ db.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/vldb-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270828
+SUMMARY:VLDB 2027
+DESCRIPTION:VLDB 2027 (International Conference on Very Large Data Bases)\n
+ International Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027
+  · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dea
+ dlines.github.io/venue/vldb-2027/
+LOCATION:Athens\, Greece
+URL:https://mpc-deadlines.github.io/venue/vldb-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-csf-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260804T115900Z
+DTEND:20260804T115900Z
+SUMMARY:IEEE CSF 2027 · Paper deadline (round 1/3)
+DESCRIPTION:Paper submission deadline: 2026-08-03 23:59 AoE (UTC−12)\nIEE
+ E Computer Security Foundations Symposium\nEvent: 26–29 Jul 2027 · Toky
+ o\, Japan\nCFP: https://www.ieee-security.org/TC/CSF2027/\nDetails: https:
+ //mpc-deadlines.github.io/venue/ieee-csf-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-csf-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-csf-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:IEEE CSF 2027 · Notification (round 1/3)
+DESCRIPTION:Notification: 7 Oct 2026\nIEEE Computer Security Foundations Sy
+ mposium\nEvent: 26–29 Jul 2027 · Tokyo\, Japan\nCFP: https://www.ieee-s
+ ecurity.org/TC/CSF2027/\nDetails: https://mpc-deadlines.github.io/venue/ie
+ ee-csf-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-csf-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-csf-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261016T115900Z
+DTEND:20261016T115900Z
+SUMMARY:IEEE CSF 2027 · Paper deadline (round 2/3)
+DESCRIPTION:Paper submission deadline: 2026-10-15 23:59 AoE (UTC−12)\nIEE
+ E Computer Security Foundations Symposium\nEvent: 26–29 Jul 2027 · Toky
+ o\, Japan\nCFP: https://www.ieee-security.org/TC/CSF2027/\nDetails: https:
+ //mpc-deadlines.github.io/venue/ieee-csf-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-csf-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-csf-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:IEEE CSF 2027 · Notification (round 2/3)
+DESCRIPTION:Notification: 14 Dec 2026\nIEEE Computer Security Foundations S
+ ymposium\nEvent: 26–29 Jul 2027 · Tokyo\, Japan\nCFP: https://www.ieee-
+ security.org/TC/CSF2027/\nDetails: https://mpc-deadlines.github.io/venue/i
+ eee-csf-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-csf-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-csf-2027-paper-r3@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20270129T115900Z
+DTEND:20270129T115900Z
+SUMMARY:IEEE CSF 2027 · Paper deadline (round 3/3)
+DESCRIPTION:Paper submission deadline: 2027-01-28 23:59 AoE (UTC−12)\nIEE
+ E Computer Security Foundations Symposium\nEvent: 26–29 Jul 2027 · Toky
+ o\, Japan\nCFP: https://www.ieee-security.org/TC/CSF2027/\nDetails: https:
+ //mpc-deadlines.github.io/venue/ieee-csf-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-csf-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-csf-2027-notification-r3@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:IEEE CSF 2027 · Notification (round 3/3)
+DESCRIPTION:Notification: 5 Apr 2027\nIEEE Computer Security Foundations Sy
+ mposium\nEvent: 26–29 Jul 2027 · Tokyo\, Japan\nCFP: https://www.ieee-s
+ ecurity.org/TC/CSF2027/\nDetails: https://mpc-deadlines.github.io/venue/ie
+ ee-csf-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-csf-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-csf-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270730
+SUMMARY:IEEE CSF 2027
+DESCRIPTION:IEEE CSF 2027 (IEEE Computer Security Foundations Symposium)\nI
+ EEE Computer Security Foundations Symposium\nEvent: 26–29 Jul 2027 · To
+ kyo\, Japan\nCFP: https://www.ieee-security.org/TC/CSF2027/\nDetails: http
+ s://mpc-deadlines.github.io/venue/ieee-csf-2027/
+LOCATION:Tokyo\, Japan
+URL:https://mpc-deadlines.github.io/venue/ieee-csf-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iacr-cic-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20270203T115900Z
+DTEND:20270203T115900Z
+SUMMARY:IACR CiC 2027 · Paper deadline (round 1/4)
+DESCRIPTION:Paper submission deadline: 2027-02-02 23:59 AoE (UTC−12)\nCom
+ munications in Cryptology\nCFP: https://cic.iacr.org\nDetails: https://mpc
+ -deadlines.github.io/venue/iacr-cic-2027/
+URL:https://mpc-deadlines.github.io/venue/iacr-cic-2027/
+CATEGORIES:Journals
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iacr-cic-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20270428T115900Z
+DTEND:20270428T115900Z
+SUMMARY:IACR CiC 2027 · Paper deadline (round 2/4)
+DESCRIPTION:Paper submission deadline: 2027-04-27 23:59 AoE (UTC−12)\nCom
+ munications in Cryptology\nCFP: https://cic.iacr.org\nDetails: https://mpc
+ -deadlines.github.io/venue/iacr-cic-2027/
+URL:https://mpc-deadlines.github.io/venue/iacr-cic-2027/
+CATEGORIES:Journals
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iacr-cic-2027-paper-r3@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20270728T115900Z
+DTEND:20270728T115900Z
+SUMMARY:IACR CiC 2027 · Paper deadline (round 3/4)
+DESCRIPTION:Paper submission deadline: 2027-07-27 23:59 AoE (UTC−12)\nCom
+ munications in Cryptology\nCFP: https://cic.iacr.org\nDetails: https://mpc
+ -deadlines.github.io/venue/iacr-cic-2027/
+URL:https://mpc-deadlines.github.io/venue/iacr-cic-2027/
+CATEGORIES:Journals
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iacr-cic-2027-paper-r4@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20271027T115900Z
+DTEND:20271027T115900Z
+SUMMARY:IACR CiC 2027 · Paper deadline (round 4/4)
+DESCRIPTION:Paper submission deadline: 2027-10-26 23:59 AoE (UTC−12)\nCom
+ munications in Cryptology\nCFP: https://cic.iacr.org\nDetails: https://mpc
+ -deadlines.github.io/venue/iacr-cic-2027/
+URL:https://mpc-deadlines.github.io/venue/iacr-cic-2027/
+CATEGORIES:Journals
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forc-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261112T115900Z
+DTEND:20261112T115900Z
+SUMMARY:FORC 2027 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-11-11 23:59 AoE (UTC−12)\nSym
+ posium on Foundations of Responsible Computing\nEvent: 2–4 Jun 2027 · S
+ tanford University\nCFP: https://responsiblecomputing.org/forc-2027-call-f
+ or-papers/\nDetails: https://mpc-deadlines.github.io/venue/forc-2027/
+URL:https://mpc-deadlines.github.io/venue/forc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forc-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:FORC 2027 · Notification (round 1/2)
+DESCRIPTION:Notification: 23 Dec 2026\nSymposium on Foundations of Responsi
+ ble Computing\nEvent: 2–4 Jun 2027 · Stanford University\nCFP: https://
+ responsiblecomputing.org/forc-2027-call-for-papers/\nDetails: https://mpc-
+ deadlines.github.io/venue/forc-2027/
+URL:https://mpc-deadlines.github.io/venue/forc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forc-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20270218T115900Z
+DTEND:20270218T115900Z
+SUMMARY:FORC 2027 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2027-02-17 23:59 AoE (UTC−12)\nSym
+ posium on Foundations of Responsible Computing\nEvent: 2–4 Jun 2027 · S
+ tanford University\nCFP: https://responsiblecomputing.org/forc-2027-call-f
+ or-papers/\nDetails: https://mpc-deadlines.github.io/venue/forc-2027/
+URL:https://mpc-deadlines.github.io/venue/forc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forc-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:FORC 2027 · Notification (round 2/2)
+DESCRIPTION:Notification: 31 Mar 2027\nSymposium on Foundations of Responsi
+ ble Computing\nEvent: 2–4 Jun 2027 · Stanford University\nCFP: https://
+ responsiblecomputing.org/forc-2027-call-for-papers/\nDetails: https://mpc-
+ deadlines.github.io/venue/forc-2027/
+URL:https://mpc-deadlines.github.io/venue/forc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forc-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:FORC 2027
+DESCRIPTION:FORC 2027 (Symposium on Foundations of Responsible Computing)\n
+ Symposium on Foundations of Responsible Computing\nEvent: 2–4 Jun 2027 
+ · Stanford University\nCFP: https://responsiblecomputing.org/forc-2027-ca
+ ll-for-papers/\nDetails: https://mpc-deadlines.github.io/venue/forc-2027/
+LOCATION:Stanford University
+URL:https://mpc-deadlines.github.io/venue/forc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-industrial-track-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20270303T115900Z
+DTEND:20270303T115900Z
+SUMMARY:VLDB (Industrial Track) 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-03-02 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 ·
+  Athens\, Greece\nStatus: expected (CFP not yet published)\nCFP: https://v
+ ldb.org/2027/call-for-industrial-track.html\nDetails: https://mpc-deadline
+ s.github.io/venue/vldb-industrial-track-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-industrial-track-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-industrial-track-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:VLDB (Industrial Track) 2027 · Notification
+DESCRIPTION:Notification: 27 Apr 2027\nInternational Conference on Very Lar
+ ge Data Bases\nEvent: 23–27 Aug 2027 · Athens\, Greece\nStatus: expecte
+ d (CFP not yet published)\nCFP: https://vldb.org/2027/call-for-industrial-
+ track.html\nDetails: https://mpc-deadlines.github.io/venue/vldb-industrial
+ -track-2027/
+URL:https://mpc-deadlines.github.io/venue/vldb-industrial-track-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-industrial-track-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270828
+SUMMARY:VLDB (Industrial Track) 2027
+DESCRIPTION:VLDB (Industrial Track) 2027 (International Conference on Very 
+ Large Data Bases)\nInternational Conference on Very Large Data Bases\nEven
+ t: 23–27 Aug 2027 · Athens\, Greece\nStatus: expected (CFP not yet publ
+ ished)\nCFP: https://vldb.org/2027/call-for-industrial-track.html\nDetails
+ : https://mpc-deadlines.github.io/venue/vldb-industrial-track-2027/
+LOCATION:Athens\, Greece
+URL:https://mpc-deadlines.github.io/venue/vldb-industrial-track-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-itw-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20270504T115900Z
+DTEND:20270504T115900Z
+SUMMARY:IEEE ITW 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-05-03 23:59 AoE (UTC−12)\nIEE
+ E Information Theory Workshop\nEvent: 10–13 Nov 2027 · Arizona\, USA\nS
+ tatus: expected (CFP not yet published)\nCFP: https://2027.ieee-itw.org\nD
+ etails: https://mpc-deadlines.github.io/venue/ieee-itw-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-itw-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-itw-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:IEEE ITW 2027 · Notification
+DESCRIPTION:Notification: 27 Jun 2027\nIEEE Information Theory Workshop\nEv
+ ent: 10–13 Nov 2027 · Arizona\, USA\nStatus: expected (CFP not yet publ
+ ished)\nCFP: https://2027.ieee-itw.org\nDetails: https://mpc-deadlines.git
+ hub.io/venue/ieee-itw-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-itw-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-itw-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271114
+SUMMARY:IEEE ITW 2027
+DESCRIPTION:IEEE ITW 2027 (IEEE Information Theory Workshop)\nIEEE Informat
+ ion Theory Workshop\nEvent: 10–13 Nov 2027 · Arizona\, USA\nStatus: exp
+ ected (CFP not yet published)\nCFP: https://2027.ieee-itw.org\nDetails: ht
+ tps://mpc-deadlines.github.io/venue/ieee-itw-2027/
+LOCATION:Arizona\, USA
+URL:https://mpc-deadlines.github.io/venue/ieee-itw-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:latincrypt-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20270517T115900Z
+DTEND:20270517T115900Z
+SUMMARY:LATINCRYPT 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-05-16 23:59 AoE (UTC−12)\nInt
+ ernational Conference On Cryptology And Information Security In Latin Amer
+ ica\nEvent: 1–3 Oct 2027 · Medellín\, Colombia\nStatus: expected (CFP 
+ not yet published)\nCFP: https://ciencias.medellin.unal.edu.co/eventos/lat
+ incrypt/\nDetails: https://mpc-deadlines.github.io/venue/latincrypt-2027/
+URL:https://mpc-deadlines.github.io/venue/latincrypt-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:latincrypt-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:LATINCRYPT 2027 · Notification
+DESCRIPTION:Notification: 18 Jul 2027\nInternational Conference On Cryptolo
+ gy And Information Security In Latin America\nEvent: 1–3 Oct 2027 · Med
+ ellín\, Colombia\nStatus: expected (CFP not yet published)\nCFP: https://
+ ciencias.medellin.unal.edu.co/eventos/latincrypt/\nDetails: https://mpc-de
+ adlines.github.io/venue/latincrypt-2027/
+URL:https://mpc-deadlines.github.io/venue/latincrypt-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:latincrypt-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:LATINCRYPT 2027
+DESCRIPTION:LATINCRYPT 2027 (International Conference On Cryptology And Inf
+ ormation Security In Latin America)\nInternational Conference On Cryptolog
+ y And Information Security In Latin America\nEvent: 1–3 Oct 2027 · Mede
+ llín\, Colombia\nStatus: expected (CFP not yet published)\nCFP: https://c
+ iencias.medellin.unal.edu.co/eventos/latincrypt/\nDetails: https://mpc-dea
+ dlines.github.io/venue/latincrypt-2027/
+LOCATION:Medellín\, Colombia
+URL:https://mpc-deadlines.github.io/venue/latincrypt-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arcticcrypt-2025-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20240914T115900Z
+DTEND:20240914T115900Z
+SUMMARY:ArcticCrypt 2025 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2024-09-13 23:59 AoE (UTC−12)\nArc
+ tic Cryptography Conference (Svalbard)\nEvent: 6–11 Jul 2025 · Longyear
+ byen\nCFP: https://simula-uib.com/arcticcrypt2025/\nDetails: https://mpc-d
+ eadlines.github.io/venue/arcticcrypt-2025/
+URL:https://mpc-deadlines.github.io/venue/arcticcrypt-2025/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arcticcrypt-2025-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20241023
+DTEND;VALUE=DATE:20241024
+SUMMARY:ArcticCrypt 2025 · Notification
+DESCRIPTION:Notification: 23 Oct 2024\nArctic Cryptography Conference (Sval
+ bard)\nEvent: 6–11 Jul 2025 · Longyearbyen\nCFP: https://simula-uib.com
+ /arcticcrypt2025/\nDetails: https://mpc-deadlines.github.io/venue/arcticcr
+ ypt-2025/
+URL:https://mpc-deadlines.github.io/venue/arcticcrypt-2025/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arcticcrypt-2025-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20250706
+DTEND;VALUE=DATE:20250712
+SUMMARY:ArcticCrypt 2025
+DESCRIPTION:ArcticCrypt 2025 (Arctic Cryptography Conference (Svalbard))\nA
+ rctic Cryptography Conference (Svalbard)\nEvent: 6–11 Jul 2025 · Longye
+ arbyen\nCFP: https://simula-uib.com/arcticcrypt2025/\nDetails: https://mpc
+ -deadlines.github.io/venue/arcticcrypt-2025/
+LOCATION:Longyearbyen
+URL:https://mpc-deadlines.github.io/venue/arcticcrypt-2025/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-icdcs-2026-abstract@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260108T115900Z
+DTEND:20260108T115900Z
+SUMMARY:IEEE ICDCS 2026 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2026-01-07 23:59 AoE (UTC−12)
+ \nIEEE International Conference on Distributed Computing Systems\nEvent: 2
+ 2–25 Jul 2026 · South Korea\nCFP: https://icdcs2026.icdcs.org\nDetails:
+  https://mpc-deadlines.github.io/venue/ieee-icdcs-2026/
+URL:https://mpc-deadlines.github.io/venue/ieee-icdcs-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-icdcs-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260115T115900Z
+DTEND:20260115T115900Z
+SUMMARY:IEEE ICDCS 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-01-14 23:59 AoE (UTC−12)\nIEE
+ E International Conference on Distributed Computing Systems\nEvent: 22–2
+ 5 Jul 2026 · South Korea\nCFP: https://icdcs2026.icdcs.org\nDetails: http
+ s://mpc-deadlines.github.io/venue/ieee-icdcs-2026/
+URL:https://mpc-deadlines.github.io/venue/ieee-icdcs-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-icdcs-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:IEEE ICDCS 2026 · Notification
+DESCRIPTION:Notification: 2 Apr 2026\nIEEE International Conference on Dist
+ ributed Computing Systems\nEvent: 22–25 Jul 2026 · South Korea\nCFP: ht
+ tps://icdcs2026.icdcs.org\nDetails: https://mpc-deadlines.github.io/venue/
+ ieee-icdcs-2026/
+URL:https://mpc-deadlines.github.io/venue/ieee-icdcs-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-icdcs-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260726
+SUMMARY:IEEE ICDCS 2026
+DESCRIPTION:IEEE ICDCS 2026 (IEEE International Conference on Distributed C
+ omputing Systems)\nIEEE International Conference on Distributed Computing 
+ Systems\nEvent: 22–25 Jul 2026 · South Korea\nCFP: https://icdcs2026.ic
+ dcs.org\nDetails: https://mpc-deadlines.github.io/venue/ieee-icdcs-2026/
+LOCATION:South Korea
+URL:https://mpc-deadlines.github.io/venue/ieee-icdcs-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-isit-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260117T115900Z
+DTEND:20260117T115900Z
+SUMMARY:IEEE ISIT 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-01-16 23:59 AoE (UTC−12)\nIEE
+ E International Symposium on Information Theory\nEvent: 28 Jun – 3 Jul 2
+ 026 · Guangzhou\, China\nCFP: https://2026.ieee-isit.org\nDetails: https:
+ //mpc-deadlines.github.io/venue/ieee-isit-2026/
+URL:https://mpc-deadlines.github.io/venue/ieee-isit-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-isit-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:IEEE ISIT 2026 · Notification
+DESCRIPTION:Notification: 1 Apr 2026\nIEEE International Symposium on Infor
+ mation Theory\nEvent: 28 Jun – 3 Jul 2026 · Guangzhou\, China\nCFP: htt
+ ps://2026.ieee-isit.org\nDetails: https://mpc-deadlines.github.io/venue/ie
+ ee-isit-2026/
+URL:https://mpc-deadlines.github.io/venue/ieee-isit-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-isit-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260704
+SUMMARY:IEEE ISIT 2026
+DESCRIPTION:IEEE ISIT 2026 (IEEE International Symposium on Information The
+ ory)\nIEEE International Symposium on Information Theory\nEvent: 28 Jun 
+ – 3 Jul 2026 · Guangzhou\, China\nCFP: https://2026.ieee-isit.org\nDeta
+ ils: https://mpc-deadlines.github.io/venue/ieee-isit-2026/
+LOCATION:Guangzhou\, China
+URL:https://mpc-deadlines.github.io/venue/ieee-isit-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apkc-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260121T115900Z
+DTEND:20260121T115900Z
+SUMMARY:APKC 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-01-20 23:59 AoE (UTC−12)\nACM
+  ASIA Public-Key Cryptography Workshop\nEvent: 2 Jun 2026 · Bangalore\, I
+ ndia\nCFP: https://iseclab.ec.t.kanazawa-u.ac.jp/en/APKC2026.html\nDetails
+ : https://mpc-deadlines.github.io/venue/apkc-2026/
+URL:https://mpc-deadlines.github.io/venue/apkc-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apkc-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260330
+DTEND;VALUE=DATE:20260331
+SUMMARY:APKC 2026 · Notification
+DESCRIPTION:Notification: 30 Mar 2026\nACM ASIA Public-Key Cryptography Wor
+ kshop\nEvent: 2 Jun 2026 · Bangalore\, India\nCFP: https://iseclab.ec.t.k
+ anazawa-u.ac.jp/en/APKC2026.html\nDetails: https://mpc-deadlines.github.io
+ /venue/apkc-2026/
+URL:https://mpc-deadlines.github.io/venue/apkc-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apkc-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260603
+SUMMARY:APKC 2026
+DESCRIPTION:APKC 2026 (ACM ASIA Public-Key Cryptography Workshop)\nACM ASIA
+  Public-Key Cryptography Workshop\nEvent: 2 Jun 2026 · Bangalore\, India\
+ nCFP: https://iseclab.ec.t.kanazawa-u.ac.jp/en/APKC2026.html\nDetails: htt
+ ps://mpc-deadlines.github.io/venue/apkc-2026/
+LOCATION:Bangalore\, India
+URL:https://mpc-deadlines.github.io/venue/apkc-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260213T075900Z
+DTEND:20260213T075900Z
+SUMMARY:CRYPTO 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-02-12 23:59 UTC (UTC+0)\nIntern
+ ational Cryptology Conference\nEvent: 17–20 Aug 2026 · Santa Barbara\, 
+ USA\nCFP: https://crypto.iacr.org/2026\nDetails: https://mpc-deadlines.git
+ hub.io/venue/crypto-2026/
+URL:https://mpc-deadlines.github.io/venue/crypto-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-2026-rebuttal@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260414
+SUMMARY:CRYPTO 2026 · Rebuttal window
+DESCRIPTION:Rebuttal window: 7–13 Apr 2026\nInternational Cryptology Conf
+ erence\nEvent: 17–20 Aug 2026 · Santa Barbara\, USA\nCFP: https://crypt
+ o.iacr.org/2026\nDetails: https://mpc-deadlines.github.io/venue/crypto-202
+ 6/
+URL:https://mpc-deadlines.github.io/venue/crypto-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-2026-early-reject@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:CRYPTO 2026 · Early reject
+DESCRIPTION:Early reject: 7 Apr 2026\nInternational Cryptology Conference\n
+ Event: 17–20 Aug 2026 · Santa Barbara\, USA\nCFP: https://crypto.iacr.o
+ rg/2026\nDetails: https://mpc-deadlines.github.io/venue/crypto-2026/
+URL:https://mpc-deadlines.github.io/venue/crypto-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:CRYPTO 2026 · Notification
+DESCRIPTION:Notification: 4 May 2026\nInternational Cryptology Conference\n
+ Event: 17–20 Aug 2026 · Santa Barbara\, USA\nCFP: https://crypto.iacr.o
+ rg/2026\nDetails: https://mpc-deadlines.github.io/venue/crypto-2026/
+URL:https://mpc-deadlines.github.io/venue/crypto-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260821
+SUMMARY:CRYPTO 2026
+DESCRIPTION:CRYPTO 2026 (International Cryptology Conference)\nInternationa
+ l Cryptology Conference\nEvent: 17–20 Aug 2026 · Santa Barbara\, USA\nC
+ FP: https://crypto.iacr.org/2026\nDetails: https://mpc-deadlines.github.io
+ /venue/crypto-2026/
+LOCATION:Santa Barbara\, USA
+URL:https://mpc-deadlines.github.io/venue/crypto-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-podc-2026-abstract@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260212T115900Z
+DTEND:20260212T115900Z
+SUMMARY:ACM PODC 2026 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2026-02-11 23:59 AoE (UTC−12)
+ \nACM Symposium on Principles of Distributed Computing\nEvent: 6–10 Jun 
+ 2026 · Egham\, England\nCFP: https://www.podc.org/podc2026/\nDetails: htt
+ ps://mpc-deadlines.github.io/venue/acm-podc-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-podc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-podc-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260217T115900Z
+DTEND:20260217T115900Z
+SUMMARY:ACM PODC 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-02-16 23:59 AoE (UTC−12)\nACM
+  Symposium on Principles of Distributed Computing\nEvent: 6–10 Jun 2026 
+ · Egham\, England\nCFP: https://www.podc.org/podc2026/\nDetails: https://
+ mpc-deadlines.github.io/venue/acm-podc-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-podc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-podc-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:ACM PODC 2026 · Notification
+DESCRIPTION:Notification: 29 Apr 2026\nACM Symposium on Principles of Distr
+ ibuted Computing\nEvent: 6–10 Jun 2026 · Egham\, England\nCFP: https://
+ www.podc.org/podc2026/\nDetails: https://mpc-deadlines.github.io/venue/acm
+ -podc-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-podc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-podc-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260611
+SUMMARY:ACM PODC 2026
+DESCRIPTION:ACM PODC 2026 (ACM Symposium on Principles of Distributed Compu
+ ting)\nACM Symposium on Principles of Distributed Computing\nEvent: 6–10
+  Jun 2026 · Egham\, England\nCFP: https://www.podc.org/podc2026/\nDetails
+ : https://mpc-deadlines.github.io/venue/acm-podc-2026/
+LOCATION:Egham\, England
+URL:https://mpc-deadlines.github.io/venue/acm-podc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:africacrypt-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260302T115900Z
+DTEND:20260302T115900Z
+SUMMARY:AfricaCrypt 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-03-01 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Cryptology\nEvent: 8–10 Jul 2026 · Hammamet\, 
+ Tunisia\nCFP: https://www.africacrypt2026.tn\nDetails: https://mpc-deadlin
+ es.github.io/venue/africacrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/africacrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:africacrypt-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:AfricaCrypt 2026 · Notification
+DESCRIPTION:Notification: 20 Apr 2026\nInternational Conference on Cryptolo
+ gy\nEvent: 8–10 Jul 2026 · Hammamet\, Tunisia\nCFP: https://www.africac
+ rypt2026.tn\nDetails: https://mpc-deadlines.github.io/venue/africacrypt-20
+ 26/
+URL:https://mpc-deadlines.github.io/venue/africacrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:africacrypt-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260711
+SUMMARY:AfricaCrypt 2026
+DESCRIPTION:AfricaCrypt 2026 (International Conference on Cryptology)\nInte
+ rnational Conference on Cryptology\nEvent: 8–10 Jul 2026 · Hammamet\, T
+ unisia\nCFP: https://www.africacrypt2026.tn\nDetails: https://mpc-deadline
+ s.github.io/venue/africacrypt-2026/
+LOCATION:Hammamet\, Tunisia
+URL:https://mpc-deadlines.github.io/venue/africacrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itc-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260317T115900Z
+DTEND:20260317T115900Z
+SUMMARY:ITC 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-03-16 23:59 AoE (UTC−12)\nInf
+ ormation-Theoretic Cryptography\nEvent: 15–16 Aug 2026 · Santa Barbara\
+ , CA\, USA\nCFP: https://itcrypto.github.io/2026/index.html\nDetails: http
+ s://mpc-deadlines.github.io/venue/itc-2026/
+URL:https://mpc-deadlines.github.io/venue/itc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itc-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:ITC 2026 · Notification
+DESCRIPTION:Notification: 8 May 2026\nInformation-Theoretic Cryptography\nE
+ vent: 15–16 Aug 2026 · Santa Barbara\, CA\, USA\nCFP: https://itcrypto.
+ github.io/2026/index.html\nDetails: https://mpc-deadlines.github.io/venue/
+ itc-2026/
+URL:https://mpc-deadlines.github.io/venue/itc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itc-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260817
+SUMMARY:ITC 2026
+DESCRIPTION:ITC 2026 (Information-Theoretic Cryptography)\nInformation-Theo
+ retic Cryptography\nEvent: 15–16 Aug 2026 · Santa Barbara\, CA\, USA\nC
+ FP: https://itcrypto.github.io/2026/index.html\nDetails: https://mpc-deadl
+ ines.github.io/venue/itc-2026/
+LOCATION:Santa Barbara\, CA\, USA
+URL:https://mpc-deadlines.github.io/venue/itc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-focs-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260401T210000Z
+DTEND:20260401T210000Z
+SUMMARY:IEEE FOCS 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-04-01 17:00 UTC (UTC+0)\nIEEE S
+ ymposium on Foundations of Computer Science\nEvent: 8–11 Nov 2026 · New
+  York\, USA\nCFP: https://focs.computer.org/2026/\nDetails: https://mpc-de
+ adlines.github.io/venue/ieee-focs-2026/
+URL:https://mpc-deadlines.github.io/venue/ieee-focs-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-focs-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:IEEE FOCS 2026 · Notification
+DESCRIPTION:Notification: 3 Jul 2026\nIEEE Symposium on Foundations of Comp
+ uter Science\nEvent: 8–11 Nov 2026 · New York\, USA\nCFP: https://focs.
+ computer.org/2026/\nDetails: https://mpc-deadlines.github.io/venue/ieee-fo
+ cs-2026/
+URL:https://mpc-deadlines.github.io/venue/ieee-focs-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-focs-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261112
+SUMMARY:IEEE FOCS 2026
+DESCRIPTION:IEEE FOCS 2026 (IEEE Symposium on Foundations of Computer Scien
+ ce)\nIEEE Symposium on Foundations of Computer Science\nEvent: 8–11 Nov 
+ 2026 · New York\, USA\nCFP: https://focs.computer.org/2026/\nDetails: htt
+ ps://mpc-deadlines.github.io/venue/ieee-focs-2026/
+LOCATION:New York\, USA
+URL:https://mpc-deadlines.github.io/venue/ieee-focs-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:secrypt-2026-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260324T115900Z
+DTEND:20260324T115900Z
+SUMMARY:SECRYPT 2026 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-03-23 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Information Security and Cryptography\nEvent: 16
+ –18 Jul 2026 · Porto\, Portugal\nCFP: https://secrypt.scitevents.org\nD
+ etails: https://mpc-deadlines.github.io/venue/secrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/secrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:secrypt-2026-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:SECRYPT 2026 · Notification (round 1/2)
+DESCRIPTION:Notification: 30 Apr 2026\nInternational Conference on Informat
+ ion Security and Cryptography\nEvent: 16–18 Jul 2026 · Porto\, Portugal
+ \nCFP: https://secrypt.scitevents.org\nDetails: https://mpc-deadlines.gith
+ ub.io/venue/secrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/secrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:secrypt-2026-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260417T115900Z
+DTEND:20260417T115900Z
+SUMMARY:SECRYPT 2026 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2026-04-16 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Information Security and Cryptography\nEvent: 16
+ –18 Jul 2026 · Porto\, Portugal\nCFP: https://secrypt.scitevents.org\nD
+ etails: https://mpc-deadlines.github.io/venue/secrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/secrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:secrypt-2026-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+SUMMARY:SECRYPT 2026 · Notification (round 2/2)
+DESCRIPTION:Notification: 22 May 2026\nInternational Conference on Informat
+ ion Security and Cryptography\nEvent: 16–18 Jul 2026 · Porto\, Portugal
+ \nCFP: https://secrypt.scitevents.org\nDetails: https://mpc-deadlines.gith
+ ub.io/venue/secrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/secrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:secrypt-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260719
+SUMMARY:SECRYPT 2026
+DESCRIPTION:SECRYPT 2026 (International Conference on Information Security 
+ and Cryptography)\nInternational Conference on Information Security and Cr
+ yptography\nEvent: 16–18 Jul 2026 · Porto\, Portugal\nCFP: https://secr
+ ypt.scitevents.org\nDetails: https://mpc-deadlines.github.io/venue/secrypt
+ -2026/
+LOCATION:Porto\, Portugal
+URL:https://mpc-deadlines.github.io/venue/secrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sac-2026-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260203T115900Z
+DTEND:20260203T115900Z
+SUMMARY:SAC 2026 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-02-02 23:59 AoE (UTC−12)\nCon
+ ference on Selected Areas in Cryptography\nEvent: 26–28 Aug 2026 · Otta
+ wa\, Ontario\nCFP: https://sacworkshop.org/SAC26/\nDetails: https://mpc-de
+ adlines.github.io/venue/sac-2026/
+URL:https://mpc-deadlines.github.io/venue/sac-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sac-2026-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:SAC 2026 · Notification (round 1/2)
+DESCRIPTION:Notification: 19 Mar 2026\nConference on Selected Areas in Cryp
+ tography\nEvent: 26–28 Aug 2026 · Ottawa\, Ontario\nCFP: https://sacwor
+ kshop.org/SAC26/\nDetails: https://mpc-deadlines.github.io/venue/sac-2026/
+URL:https://mpc-deadlines.github.io/venue/sac-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sac-2026-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260512T115900Z
+DTEND:20260512T115900Z
+SUMMARY:SAC 2026 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2026-05-11 23:59 AoE (UTC−12)\nCon
+ ference on Selected Areas in Cryptography\nEvent: 26–28 Aug 2026 · Otta
+ wa\, Ontario\nCFP: https://sacworkshop.org/SAC26/\nDetails: https://mpc-de
+ adlines.github.io/venue/sac-2026/
+URL:https://mpc-deadlines.github.io/venue/sac-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sac-2026-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:SAC 2026 · Notification (round 2/2)
+DESCRIPTION:Notification: 25 Jun 2026\nConference on Selected Areas in Cryp
+ tography\nEvent: 26–28 Aug 2026 · Ottawa\, Ontario\nCFP: https://sacwor
+ kshop.org/SAC26/\nDetails: https://mpc-deadlines.github.io/venue/sac-2026/
+URL:https://mpc-deadlines.github.io/venue/sac-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sac-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260829
+SUMMARY:SAC 2026
+DESCRIPTION:SAC 2026 (Conference on Selected Areas in Cryptography)\nConfer
+ ence on Selected Areas in Cryptography\nEvent: 26–28 Aug 2026 · Ottawa\
+ , Ontario\nCFP: https://sacworkshop.org/SAC26/\nDetails: https://mpc-deadl
+ ines.github.io/venue/sac-2026/
+LOCATION:Ottawa\, Ontario
+URL:https://mpc-deadlines.github.io/venue/sac-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcc-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260520T115900Z
+DTEND:20260520T115900Z
+SUMMARY:TCC 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-05-19 23:59 AoE (UTC−12)\nThe
+ ory of Cryptography Conference\nEvent: 10–13 Nov 2026 · New York City\,
+  USA\nCFP: https://tcc.iacr.org/2026/\nDetails: https://mpc-deadlines.gith
+ ub.io/venue/tcc-2026/
+URL:https://mpc-deadlines.github.io/venue/tcc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcc-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:TCC 2026 · Notification
+DESCRIPTION:Notification: 20 Aug 2026\nTheory of Cryptography Conference\nE
+ vent: 10–13 Nov 2026 · New York City\, USA\nCFP: https://tcc.iacr.org/2
+ 026/\nDetails: https://mpc-deadlines.github.io/venue/tcc-2026/
+URL:https://mpc-deadlines.github.io/venue/tcc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tcc-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261114
+SUMMARY:TCC 2026
+DESCRIPTION:TCC 2026 (Theory of Cryptography Conference)\nTheory of Cryptog
+ raphy Conference\nEvent: 10–13 Nov 2026 · New York City\, USA\nCFP: htt
+ ps://tcc.iacr.org/2026/\nDetails: https://mpc-deadlines.github.io/venue/tc
+ c-2026/
+LOCATION:New York City\, USA
+URL:https://mpc-deadlines.github.io/venue/tcc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asiacrypt-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260522T115900Z
+DTEND:20260522T115900Z
+SUMMARY:ASIACRYPT 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-05-21 23:59 AoE (UTC−12)\nInt
+ ernational Conference on the Theory and Application of Cryptology and Info
+ rmation Security\nEvent: 7–11 Dec 2026 · Hong Kong\nCFP: https://asiacr
+ ypt.iacr.org/2026/\nDetails: https://mpc-deadlines.github.io/venue/asiacry
+ pt-2026/
+URL:https://mpc-deadlines.github.io/venue/asiacrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asiacrypt-2026-rebuttal@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260723
+SUMMARY:ASIACRYPT 2026 · Rebuttal window
+DESCRIPTION:Rebuttal window: 17–22 Jul 2026\nInternational Conference on 
+ the Theory and Application of Cryptology and Information Security\nEvent: 
+ 7–11 Dec 2026 · Hong Kong\nCFP: https://asiacrypt.iacr.org/2026/\nDetai
+ ls: https://mpc-deadlines.github.io/venue/asiacrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/asiacrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asiacrypt-2026-early-reject@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:ASIACRYPT 2026 · Early reject
+DESCRIPTION:Early reject: 17 Jul 2026\nInternational Conference on the Theo
+ ry and Application of Cryptology and Information Security\nEvent: 7–11 D
+ ec 2026 · Hong Kong\nCFP: https://asiacrypt.iacr.org/2026/\nDetails: http
+ s://mpc-deadlines.github.io/venue/asiacrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/asiacrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asiacrypt-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:ASIACRYPT 2026 · Notification
+DESCRIPTION:Notification: 14 Aug 2026\nInternational Conference on the Theo
+ ry and Application of Cryptology and Information Security\nEvent: 7–11 D
+ ec 2026 · Hong Kong\nCFP: https://asiacrypt.iacr.org/2026/\nDetails: http
+ s://mpc-deadlines.github.io/venue/asiacrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/asiacrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asiacrypt-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261212
+SUMMARY:ASIACRYPT 2026
+DESCRIPTION:ASIACRYPT 2026 (International Conference on the Theory and Appl
+ ication of Cryptology and Information Security)\nInternational Conference 
+ on the Theory and Application of Cryptology and Information Security\nEven
+ t: 7–11 Dec 2026 · Hong Kong\nCFP: https://asiacrypt.iacr.org/2026/\nDe
+ tails: https://mpc-deadlines.github.io/venue/asiacrypt-2026/
+LOCATION:Hong Kong
+URL:https://mpc-deadlines.github.io/venue/asiacrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:disc-2026-abstract@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260528T115900Z
+DTEND:20260528T115900Z
+SUMMARY:DISC 2026 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2026-05-27 23:59 AoE (UTC−12)
+ \nInternational Symposium on Distributed Computing\nEvent: 9–13 Nov 2026
+  · Rome\, Italy\nCFP: https://www.disc-conference.org/wp/disc2026/\nDetai
+ ls: https://mpc-deadlines.github.io/venue/disc-2026/
+URL:https://mpc-deadlines.github.io/venue/disc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:disc-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260602T115900Z
+DTEND:20260602T115900Z
+SUMMARY:DISC 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-06-01 23:59 AoE (UTC−12)\nInt
+ ernational Symposium on Distributed Computing\nEvent: 9–13 Nov 2026 · R
+ ome\, Italy\nCFP: https://www.disc-conference.org/wp/disc2026/\nDetails: h
+ ttps://mpc-deadlines.github.io/venue/disc-2026/
+URL:https://mpc-deadlines.github.io/venue/disc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:disc-2026-rebuttal@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260726
+SUMMARY:DISC 2026 · Rebuttal window
+DESCRIPTION:Rebuttal window: 21–25 Jul 2026\nInternational Symposium on D
+ istributed Computing\nEvent: 9–13 Nov 2026 · Rome\, Italy\nCFP: https:/
+ /www.disc-conference.org/wp/disc2026/\nDetails: https://mpc-deadlines.gith
+ ub.io/venue/disc-2026/
+URL:https://mpc-deadlines.github.io/venue/disc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:disc-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:DISC 2026 · Notification
+DESCRIPTION:Notification: 5 Aug 2026\nInternational Symposium on Distribute
+ d Computing\nEvent: 9–13 Nov 2026 · Rome\, Italy\nCFP: https://www.disc
+ -conference.org/wp/disc2026/\nDetails: https://mpc-deadlines.github.io/ven
+ ue/disc-2026/
+URL:https://mpc-deadlines.github.io/venue/disc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:disc-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261114
+SUMMARY:DISC 2026
+DESCRIPTION:DISC 2026 (International Symposium on Distributed Computing)\nI
+ nternational Symposium on Distributed Computing\nEvent: 9–13 Nov 2026 ·
+  Rome\, Italy\nCFP: https://www.disc-conference.org/wp/disc2026/\nDetails:
+  https://mpc-deadlines.github.io/venue/disc-2026/
+LOCATION:Rome\, Italy
+URL:https://mpc-deadlines.github.io/venue/disc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icdcn-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260731T115900Z
+DTEND:20260731T115900Z
+SUMMARY:ICDCN 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-07-30 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Distributed Computing and Networking\nEvent: 4–
+ 7 Jan 2027 · Surathkal\, Karnataka\, India\nCFP: https://cs3-lab.github.i
+ o/icdcn/index.html\nDetails: https://mpc-deadlines.github.io/venue/icdcn-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/icdcn-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icdcn-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:ICDCN 2027 · Notification
+DESCRIPTION:Notification: 1 Oct 2026\nInternational Conference on Distribut
+ ed Computing and Networking\nEvent: 4–7 Jan 2027 · Surathkal\, Karnatak
+ a\, India\nCFP: https://cs3-lab.github.io/icdcn/index.html\nDetails: https
+ ://mpc-deadlines.github.io/venue/icdcn-2027/
+URL:https://mpc-deadlines.github.io/venue/icdcn-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icdcn-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270108
+SUMMARY:ICDCN 2027
+DESCRIPTION:ICDCN 2027 (International Conference on Distributed Computing a
+ nd Networking)\nInternational Conference on Distributed Computing and Netw
+ orking\nEvent: 4–7 Jan 2027 · Surathkal\, Karnataka\, India\nCFP: https
+ ://cs3-lab.github.io/icdcn/index.html\nDetails: https://mpc-deadlines.gith
+ ub.io/venue/icdcn-2027/
+LOCATION:Surathkal\, Karnataka\, India
+URL:https://mpc-deadlines.github.io/venue/icdcn-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pkc-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260817T115900Z
+DTEND:20260817T115900Z
+SUMMARY:PKC 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-08-16 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Practice and Theory of Public Key Cryptography\nE
+ vent: 1–4 Mar 2027 · Taipei\, Taiwan\nCFP: https://pkc.iacr.org/2027/\n
+ Details: https://mpc-deadlines.github.io/venue/pkc-2027/
+URL:https://mpc-deadlines.github.io/venue/pkc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pkc-2027-rebuttal@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261017
+SUMMARY:PKC 2027 · Rebuttal window
+DESCRIPTION:Rebuttal window: 9–16 Oct 2026\nInternational Conference on P
+ ractice and Theory of Public Key Cryptography\nEvent: 1–4 Mar 2027 · Ta
+ ipei\, Taiwan\nCFP: https://pkc.iacr.org/2027/\nDetails: https://mpc-deadl
+ ines.github.io/venue/pkc-2027/
+URL:https://mpc-deadlines.github.io/venue/pkc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pkc-2027-early-reject@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:PKC 2027 · Early reject
+DESCRIPTION:Early reject: 9 Oct 2026\nInternational Conference on Practice 
+ and Theory of Public Key Cryptography\nEvent: 1–4 Mar 2027 · Taipei\, T
+ aiwan\nCFP: https://pkc.iacr.org/2027/\nDetails: https://mpc-deadlines.git
+ hub.io/venue/pkc-2027/
+URL:https://mpc-deadlines.github.io/venue/pkc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pkc-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:PKC 2027 · Notification
+DESCRIPTION:Notification: 26 Nov 2026\nInternational Conference on Practice
+  and Theory of Public Key Cryptography\nEvent: 1–4 Mar 2027 · Taipei\, 
+ Taiwan\nCFP: https://pkc.iacr.org/2027/\nDetails: https://mpc-deadlines.gi
+ thub.io/venue/pkc-2027/
+URL:https://mpc-deadlines.github.io/venue/pkc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pkc-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:PKC 2027
+DESCRIPTION:PKC 2027 (International Conference on Practice and Theory of Pu
+ blic Key Cryptography)\nInternational Conference on Practice and Theory of
+  Public Key Cryptography\nEvent: 1–4 Mar 2027 · Taipei\, Taiwan\nCFP: h
+ ttps://pkc.iacr.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/
+ pkc-2027/
+LOCATION:Taipei\, Taiwan
+URL:https://mpc-deadlines.github.io/venue/pkc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indocrypt-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260828T115900Z
+DTEND:20260828T115900Z
+SUMMARY:INDOCRYPT 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-08-27 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Cryptology in India\nEvent: 13–16 Dec 2026 · B
+ engaluru\, India\nCFP: https://indocrypt2026.cdacb.in/#home\nDetails: http
+ s://mpc-deadlines.github.io/venue/indocrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/indocrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indocrypt-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:INDOCRYPT 2026 · Notification
+DESCRIPTION:Notification: 10 Oct 2026\nInternational Conference on Cryptolo
+ gy in India\nEvent: 13–16 Dec 2026 · Bengaluru\, India\nCFP: https://in
+ docrypt2026.cdacb.in/#home\nDetails: https://mpc-deadlines.github.io/venue
+ /indocrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/indocrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indocrypt-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261217
+SUMMARY:INDOCRYPT 2026
+DESCRIPTION:INDOCRYPT 2026 (International Conference on Cryptology in India
+ )\nInternational Conference on Cryptology in India\nEvent: 13–16 Dec 202
+ 6 · Bengaluru\, India\nCFP: https://indocrypt2026.cdacb.in/#home\nDetails
+ : https://mpc-deadlines.github.io/venue/indocrypt-2026/
+LOCATION:Bengaluru\, India
+URL:https://mpc-deadlines.github.io/venue/indocrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itcs-2027-abstract@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260902T235900Z
+DTEND:20260902T235900Z
+SUMMARY:ITCS 2027 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2026-09-02 16:59 UTC (UTC+0)\nI
+ nnovations in Theoretical Computer Science\nEvent: 12–15 Jan 2027 · UC 
+ Berkeley\nCFP: http://itcs-conf.org/\nDetails: https://mpc-deadlines.githu
+ b.io/venue/itcs-2027/
+URL:https://mpc-deadlines.github.io/venue/itcs-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itcs-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260904T235900Z
+DTEND:20260904T235900Z
+SUMMARY:ITCS 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-09-04 16:59 UTC (UTC+0)\nInnova
+ tions in Theoretical Computer Science\nEvent: 12–15 Jan 2027 · UC Berke
+ ley\nCFP: http://itcs-conf.org/\nDetails: https://mpc-deadlines.github.io/
+ venue/itcs-2027/
+URL:https://mpc-deadlines.github.io/venue/itcs-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itcs-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:ITCS 2027 · Notification
+DESCRIPTION:Notification: 6 Nov 2026\nInnovations in Theoretical Computer S
+ cience\nEvent: 12–15 Jan 2027 · UC Berkeley\nCFP: http://itcs-conf.org/
+ \nDetails: https://mpc-deadlines.github.io/venue/itcs-2027/
+URL:https://mpc-deadlines.github.io/venue/itcs-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itcs-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:ITCS 2027
+DESCRIPTION:ITCS 2027 (Innovations in Theoretical Computer Science)\nInnova
+ tions in Theoretical Computer Science\nEvent: 12–15 Jan 2027 · UC Berke
+ ley\nCFP: http://itcs-conf.org/\nDetails: https://mpc-deadlines.github.io/
+ venue/itcs-2027/
+LOCATION:UC Berkeley
+URL:https://mpc-deadlines.github.io/venue/itcs-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:space-2026-abstract-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260708T115900Z
+DTEND:20260708T115900Z
+SUMMARY:SPACE 2026 · Abstract deadline (round 1/2)
+DESCRIPTION:Abstract registration deadline: 2026-07-07 23:59 AoE (UTC−12)
+ \nSixteenth International Conference on Security\, Privacy and Applied Cry
+ ptographic Engineering\nEvent: 18–21 Dec 2026 · Bangalore\, India\nCFP:
+  https://space2026.isec.tugraz.at\nDetails: https://mpc-deadlines.github.i
+ o/venue/space-2026/
+URL:https://mpc-deadlines.github.io/venue/space-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:space-2026-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260711T115900Z
+DTEND:20260711T115900Z
+SUMMARY:SPACE 2026 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-07-10 23:59 AoE (UTC−12)\nSix
+ teenth International Conference on Security\, Privacy and Applied Cryptogr
+ aphic Engineering\nEvent: 18–21 Dec 2026 · Bangalore\, India\nCFP: http
+ s://space2026.isec.tugraz.at\nDetails: https://mpc-deadlines.github.io/ven
+ ue/space-2026/
+URL:https://mpc-deadlines.github.io/venue/space-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:space-2026-abstract-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260905T115900Z
+DTEND:20260905T115900Z
+SUMMARY:SPACE 2026 · Abstract deadline (round 2/2)
+DESCRIPTION:Abstract registration deadline: 2026-09-04 23:59 AoE (UTC−12)
+ \nSixteenth International Conference on Security\, Privacy and Applied Cry
+ ptographic Engineering\nEvent: 18–21 Dec 2026 · Bangalore\, India\nCFP:
+  https://space2026.isec.tugraz.at\nDetails: https://mpc-deadlines.github.i
+ o/venue/space-2026/
+URL:https://mpc-deadlines.github.io/venue/space-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:space-2026-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260912T115900Z
+DTEND:20260912T115900Z
+SUMMARY:SPACE 2026 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2026-09-11 23:59 AoE (UTC−12)\nSix
+ teenth International Conference on Security\, Privacy and Applied Cryptogr
+ aphic Engineering\nEvent: 18–21 Dec 2026 · Bangalore\, India\nCFP: http
+ s://space2026.isec.tugraz.at\nDetails: https://mpc-deadlines.github.io/ven
+ ue/space-2026/
+URL:https://mpc-deadlines.github.io/venue/space-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:space-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261222
+SUMMARY:SPACE 2026
+DESCRIPTION:SPACE 2026 (Sixteenth International Conference on Security\, Pr
+ ivacy and Applied Cryptographic Engineering)\nSixteenth International Conf
+ erence on Security\, Privacy and Applied Cryptographic Engineering\nEvent:
+  18–21 Dec 2026 · Bangalore\, India\nCFP: https://space2026.isec.tugraz
+ .at\nDetails: https://mpc-deadlines.github.io/venue/space-2026/
+LOCATION:Bangalore\, India
+URL:https://mpc-deadlines.github.io/venue/space-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wpec-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260915T115900Z
+DTEND:20260915T115900Z
+SUMMARY:WPEC 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-09-14 23:59 AoE (UTC−12)\nNIS
+ T Workshop on Privacy-Enhancing Cryptography 2026\nEvent: 26–29 Oct 2026
+  · Online\nCFP: https://csrc.nist.gov/Events/2026/wpec2026\nDetails: http
+ s://mpc-deadlines.github.io/venue/wpec-2026/
+URL:https://mpc-deadlines.github.io/venue/wpec-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wpec-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:WPEC 2026 · Notification
+DESCRIPTION:Notification: 5 Oct 2026\nNIST Workshop on Privacy-Enhancing Cr
+ yptography 2026\nEvent: 26–29 Oct 2026 · Online\nCFP: https://csrc.nist
+ .gov/Events/2026/wpec2026\nDetails: https://mpc-deadlines.github.io/venue/
+ wpec-2026/
+URL:https://mpc-deadlines.github.io/venue/wpec-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wpec-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261030
+SUMMARY:WPEC 2026
+DESCRIPTION:WPEC 2026 (NIST Workshop on Privacy-Enhancing Cryptography 2026
+ )\nNIST Workshop on Privacy-Enhancing Cryptography 2026\nEvent: 26–29 Oc
+ t 2026 · Online\nCFP: https://csrc.nist.gov/Events/2026/wpec2026\nDetails
+ : https://mpc-deadlines.github.io/venue/wpec-2026/
+LOCATION:Online
+URL:https://mpc-deadlines.github.io/venue/wpec-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurocrypt-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260918T115900Z
+DTEND:20260918T115900Z
+SUMMARY:EUROCRYPT 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-09-17 23:59 AoE (UTC−12)\nEur
+ opean Cryptology Conference\nEvent: 11–15 Apr 2027 · Eindhoven\nCFP: ht
+ tps://eurocrypt.iacr.org/2027/callforpapers.php\nDetails: https://mpc-dead
+ lines.github.io/venue/eurocrypt-2027/
+URL:https://mpc-deadlines.github.io/venue/eurocrypt-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurocrypt-2027-early-reject@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:EUROCRYPT 2027 · Early reject
+DESCRIPTION:Early reject: 30 Nov 2026\nEuropean Cryptology Conference\nEven
+ t: 11–15 Apr 2027 · Eindhoven\nCFP: https://eurocrypt.iacr.org/2027/cal
+ lforpapers.php\nDetails: https://mpc-deadlines.github.io/venue/eurocrypt-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/eurocrypt-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurocrypt-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:EUROCRYPT 2027 · Notification
+DESCRIPTION:Notification: 18 Jan 2027\nEuropean Cryptology Conference\nEven
+ t: 11–15 Apr 2027 · Eindhoven\nCFP: https://eurocrypt.iacr.org/2027/cal
+ lforpapers.php\nDetails: https://mpc-deadlines.github.io/venue/eurocrypt-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/eurocrypt-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurocrypt-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270416
+SUMMARY:EUROCRYPT 2027
+DESCRIPTION:EUROCRYPT 2027 (European Cryptology Conference)\nEuropean Crypt
+ ology Conference\nEvent: 11–15 Apr 2027 · Eindhoven\nCFP: https://euroc
+ rypt.iacr.org/2027/callforpapers.php\nDetails: https://mpc-deadlines.githu
+ b.io/venue/eurocrypt-2027/
+LOCATION:Eindhoven
+URL:https://mpc-deadlines.github.io/venue/eurocrypt-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-abstract-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260508T115900Z
+DTEND:20260508T115900Z
+SUMMARY:EuroSys 2027 · Abstract deadline (round 1/2)
+DESCRIPTION:Abstract registration deadline: 2026-05-07 23:59 AoE (UTC−12)
+ \nThe European Conference on Computer Systems\nEvent: 19–23 Apr 2027 · 
+ Rabat\, Morocco\nCFP: https://2027.eurosys.org\nDetails: https://mpc-deadl
+ ines.github.io/venue/eurosys-2027/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260515T115900Z
+DTEND:20260515T115900Z
+SUMMARY:EuroSys 2027 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-05-14 23:59 AoE (UTC−12)\nThe
+  European Conference on Computer Systems\nEvent: 19–23 Apr 2027 · Rabat
+ \, Morocco\nCFP: https://2027.eurosys.org\nDetails: https://mpc-deadlines.
+ github.io/venue/eurosys-2027/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-rebuttal-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260801
+SUMMARY:EuroSys 2027 · Rebuttal window (round 1/2)
+DESCRIPTION:Rebuttal window: 29–31 Jul 2026\nThe European Conference on C
+ omputer Systems\nEvent: 19–23 Apr 2027 · Rabat\, Morocco\nCFP: https://
+ 2027.eurosys.org\nDetails: https://mpc-deadlines.github.io/venue/eurosys-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:EuroSys 2027 · Notification (round 1/2)
+DESCRIPTION:Notification: 21 Aug 2026\nThe European Conference on Computer 
+ Systems\nEvent: 19–23 Apr 2027 · Rabat\, Morocco\nCFP: https://2027.eur
+ osys.org\nDetails: https://mpc-deadlines.github.io/venue/eurosys-2027/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-abstract-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260918T115900Z
+DTEND:20260918T115900Z
+SUMMARY:EuroSys 2027 · Abstract deadline (round 2/2)
+DESCRIPTION:Abstract registration deadline: 2026-09-17 23:59 AoE (UTC−12)
+ \nThe European Conference on Computer Systems\nEvent: 19–23 Apr 2027 · 
+ Rabat\, Morocco\nCFP: https://2027.eurosys.org\nDetails: https://mpc-deadl
+ ines.github.io/venue/eurosys-2027/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260925T115900Z
+DTEND:20260925T115900Z
+SUMMARY:EuroSys 2027 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2026-09-24 23:59 AoE (UTC−12)\nThe
+  European Conference on Computer Systems\nEvent: 19–23 Apr 2027 · Rabat
+ \, Morocco\nCFP: https://2027.eurosys.org\nDetails: https://mpc-deadlines.
+ github.io/venue/eurosys-2027/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-rebuttal-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270109
+SUMMARY:EuroSys 2027 · Rebuttal window (round 2/2)
+DESCRIPTION:Rebuttal window: 6–8 Jan 2027\nThe European Conference on Com
+ puter Systems\nEvent: 19–23 Apr 2027 · Rabat\, Morocco\nCFP: https://20
+ 27.eurosys.org\nDetails: https://mpc-deadlines.github.io/venue/eurosys-202
+ 7/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:EuroSys 2027 · Notification (round 2/2)
+DESCRIPTION:Notification: 29 Jan 2027\nThe European Conference on Computer 
+ Systems\nEvent: 19–23 Apr 2027 · Rabat\, Morocco\nCFP: https://2027.eur
+ osys.org\nDetails: https://mpc-deadlines.github.io/venue/eurosys-2027/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270424
+SUMMARY:EuroSys 2027
+DESCRIPTION:EuroSys 2027 (The European Conference on Computer Systems)\nThe
+  European Conference on Computer Systems\nEvent: 19–23 Apr 2027 · Rabat
+ \, Morocco\nCFP: https://2027.eurosys.org\nDetails: https://mpc-deadlines.
+ github.io/venue/eurosys-2027/
+LOCATION:Rabat\, Morocco
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-sigmod-2027-abstract-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260111T115900Z
+DTEND:20260111T115900Z
+SUMMARY:ACM SIGMOD+PODS (SIGMOD) 2027 · Abstract deadline (round 1/4)
+DESCRIPTION:Abstract registration deadline: 2026-01-10 23:59 AoE (UTC−12)
+ \nACM Special Interest Group on Management of Data Conference\nEvent: 13
+ –19 Jun 2027 · Huntington Beach\, CA\, USA\nCFP: https://2027.sigmod.or
+ g\nDetails: https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-sigmod-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260118T115900Z
+DTEND:20260118T115900Z
+SUMMARY:ACM SIGMOD+PODS (SIGMOD) 2027 · Paper deadline (round 1/4)
+DESCRIPTION:Paper submission deadline: 2026-01-17 23:59 AoE (UTC−12)\nACM
+  Special Interest Group on Management of Data Conference\nEvent: 13–19 J
+ un 2027 · Huntington Beach\, CA\, USA\nCFP: https://2027.sigmod.org\nDeta
+ ils: https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-sigmod-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260603
+SUMMARY:ACM SIGMOD+PODS (SIGMOD) 2027 · Notification (round 1/4)
+DESCRIPTION:Notification: 2 Jun 2026\nACM Special Interest Group on Managem
+ ent of Data Conference\nEvent: 13–19 Jun 2027 · Huntington Beach\, CA\,
+  USA\nCFP: https://2027.sigmod.org\nDetails: https://mpc-deadlines.github.
+ io/venue/acm-sigmod-pods-sigmod-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-sigmod-2027-abstract-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260411T115900Z
+DTEND:20260411T115900Z
+SUMMARY:ACM SIGMOD+PODS (SIGMOD) 2027 · Abstract deadline (round 2/4)
+DESCRIPTION:Abstract registration deadline: 2026-04-10 23:59 AoE (UTC−12)
+ \nACM Special Interest Group on Management of Data Conference\nEvent: 13
+ –19 Jun 2027 · Huntington Beach\, CA\, USA\nCFP: https://2027.sigmod.or
+ g\nDetails: https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-sigmod-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260418T115900Z
+DTEND:20260418T115900Z
+SUMMARY:ACM SIGMOD+PODS (SIGMOD) 2027 · Paper deadline (round 2/4)
+DESCRIPTION:Paper submission deadline: 2026-04-17 23:59 AoE (UTC−12)\nACM
+  Special Interest Group on Management of Data Conference\nEvent: 13–19 J
+ un 2027 · Huntington Beach\, CA\, USA\nCFP: https://2027.sigmod.org\nDeta
+ ils: https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-sigmod-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:ACM SIGMOD+PODS (SIGMOD) 2027 · Notification (round 2/4)
+DESCRIPTION:Notification: 2 Sep 2026\nACM Special Interest Group on Managem
+ ent of Data Conference\nEvent: 13–19 Jun 2027 · Huntington Beach\, CA\,
+  USA\nCFP: https://2027.sigmod.org\nDetails: https://mpc-deadlines.github.
+ io/venue/acm-sigmod-pods-sigmod-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-sigmod-2027-abstract-r3@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260711T115900Z
+DTEND:20260711T115900Z
+SUMMARY:ACM SIGMOD+PODS (SIGMOD) 2027 · Abstract deadline (round 3/4)
+DESCRIPTION:Abstract registration deadline: 2026-07-10 23:59 AoE (UTC−12)
+ \nACM Special Interest Group on Management of Data Conference\nEvent: 13
+ –19 Jun 2027 · Huntington Beach\, CA\, USA\nCFP: https://2027.sigmod.or
+ g\nDetails: https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-sigmod-2027-paper-r3@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260718T115900Z
+DTEND:20260718T115900Z
+SUMMARY:ACM SIGMOD+PODS (SIGMOD) 2027 · Paper deadline (round 3/4)
+DESCRIPTION:Paper submission deadline: 2026-07-17 23:59 AoE (UTC−12)\nACM
+  Special Interest Group on Management of Data Conference\nEvent: 13–19 J
+ un 2027 · Huntington Beach\, CA\, USA\nCFP: https://2027.sigmod.org\nDeta
+ ils: https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-sigmod-2027-notification-r3@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:ACM SIGMOD+PODS (SIGMOD) 2027 · Notification (round 3/4)
+DESCRIPTION:Notification: 2 Dec 2026\nACM Special Interest Group on Managem
+ ent of Data Conference\nEvent: 13–19 Jun 2027 · Huntington Beach\, CA\,
+  USA\nCFP: https://2027.sigmod.org\nDetails: https://mpc-deadlines.github.
+ io/venue/acm-sigmod-pods-sigmod-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-sigmod-2027-abstract-r4@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261011T115900Z
+DTEND:20261011T115900Z
+SUMMARY:ACM SIGMOD+PODS (SIGMOD) 2027 · Abstract deadline (round 4/4)
+DESCRIPTION:Abstract registration deadline: 2026-10-10 23:59 AoE (UTC−12)
+ \nACM Special Interest Group on Management of Data Conference\nEvent: 13
+ –19 Jun 2027 · Huntington Beach\, CA\, USA\nCFP: https://2027.sigmod.or
+ g\nDetails: https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-sigmod-2027-paper-r4@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261018T115900Z
+DTEND:20261018T115900Z
+SUMMARY:ACM SIGMOD+PODS (SIGMOD) 2027 · Paper deadline (round 4/4)
+DESCRIPTION:Paper submission deadline: 2026-10-17 23:59 AoE (UTC−12)\nACM
+  Special Interest Group on Management of Data Conference\nEvent: 13–19 J
+ un 2027 · Huntington Beach\, CA\, USA\nCFP: https://2027.sigmod.org\nDeta
+ ils: https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-sigmod-2027-notification-r4@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:ACM SIGMOD+PODS (SIGMOD) 2027 · Notification (round 4/4)
+DESCRIPTION:Notification: 2 Mar 2027\nACM Special Interest Group on Managem
+ ent of Data Conference\nEvent: 13–19 Jun 2027 · Huntington Beach\, CA\,
+  USA\nCFP: https://2027.sigmod.org\nDetails: https://mpc-deadlines.github.
+ io/venue/acm-sigmod-pods-sigmod-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-sigmod-pods-sigmod-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270620
+SUMMARY:ACM SIGMOD+PODS (SIGMOD) 2027
+DESCRIPTION:ACM SIGMOD+PODS (SIGMOD) 2027 (ACM Special Interest Group on Ma
+ nagement of Data Conference)\nACM Special Interest Group on Management of 
+ Data Conference\nEvent: 13–19 Jun 2027 · Huntington Beach\, CA\, USA\nC
+ FP: https://2027.sigmod.org\nDetails: https://mpc-deadlines.github.io/venu
+ e/acm-sigmod-pods-sigmod-2027/
+LOCATION:Huntington Beach\, CA\, USA
+URL:https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-rsac-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261023T115900Z
+DTEND:20261023T115900Z
+SUMMARY:CT-RSAC 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-10-22 23:59 AoE (UTC−12)\nRSA
+  Conference Cryptographers’ Track\nEvent: 5–8 Apr 2027 · San Francisc
+ o\, CA\, USA\nCFP: https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/\
+ nDetails: https://mpc-deadlines.github.io/venue/ct-rsac-2027/
+URL:https://mpc-deadlines.github.io/venue/ct-rsac-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-rsac-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:CT-RSAC 2027 · Notification
+DESCRIPTION:Notification: 10 Dec 2026\nRSA Conference Cryptographers’ Tra
+ ck\nEvent: 5–8 Apr 2027 · San Francisco\, CA\, USA\nCFP: https://www.es
+ at.kuleuven.be/cosic/events/ct-rsa-2027/\nDetails: https://mpc-deadlines.g
+ ithub.io/venue/ct-rsac-2027/
+URL:https://mpc-deadlines.github.io/venue/ct-rsac-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-rsac-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:CT-RSAC 2027
+DESCRIPTION:CT-RSAC 2027 (RSA Conference Cryptographers’ Track)\nRSA Conf
+ erence Cryptographers’ Track\nEvent: 5–8 Apr 2027 · San Francisco\, C
+ A\, USA\nCFP: https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/\nDeta
+ ils: https://mpc-deadlines.github.io/venue/ct-rsac-2027/
+LOCATION:San Francisco\, CA\, USA
+URL:https://mpc-deadlines.github.io/venue/ct-rsac-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fhe-conference-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261102T115900Z
+DTEND:20261102T115900Z
+SUMMARY:FHE Conference 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-11-01 23:59 AoE (UTC−12)\nAnn
+ ual FHE.org Conference on Fully Homomorphic Encryption\nEvent: 7 Apr 2027 
+ · Seattle\, USA\nCFP: https://fhe.org/conferences/conference-2027\nDetail
+ s: https://mpc-deadlines.github.io/venue/fhe-conference-2027/
+URL:https://mpc-deadlines.github.io/venue/fhe-conference-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fhe-conference-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:FHE Conference 2027 · Notification
+DESCRIPTION:Notification: 18 Dec 2026\nAnnual FHE.org Conference on Fully H
+ omomorphic Encryption\nEvent: 7 Apr 2027 · Seattle\, USA\nCFP: https://fh
+ e.org/conferences/conference-2027\nDetails: https://mpc-deadlines.github.i
+ o/venue/fhe-conference-2027/
+URL:https://mpc-deadlines.github.io/venue/fhe-conference-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fhe-conference-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:FHE Conference 2027
+DESCRIPTION:FHE Conference 2027 (Annual FHE.org Conference on Fully Homomor
+ phic Encryption)\nAnnual FHE.org Conference on Fully Homomorphic Encryptio
+ n\nEvent: 7 Apr 2027 · Seattle\, USA\nCFP: https://fhe.org/conferences/co
+ nference-2027\nDetails: https://mpc-deadlines.github.io/venue/fhe-conferen
+ ce-2027/
+LOCATION:Seattle\, USA
+URL:https://mpc-deadlines.github.io/venue/fhe-conference-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-stoc-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20261103T115900Z
+DTEND:20261103T115900Z
+SUMMARY:ACM STOC 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-11-02 23:59 AoE (UTC−12)\nACM
+  Symposium on Theory of Computing\nEvent: 6–11 Jun 2027 · Atlanta\, Geo
+ rgia\nCFP: https://acm-stoc.org/stoc2027/\nDetails: https://mpc-deadlines.
+ github.io/venue/acm-stoc-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-stoc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-stoc-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:ACM STOC 2027 · Notification
+DESCRIPTION:Notification: 1 Feb 2027\nACM Symposium on Theory of Computing\
+ nEvent: 6–11 Jun 2027 · Atlanta\, Georgia\nCFP: https://acm-stoc.org/st
+ oc2027/\nDetails: https://mpc-deadlines.github.io/venue/acm-stoc-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-stoc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-stoc-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270612
+SUMMARY:ACM STOC 2027
+DESCRIPTION:ACM STOC 2027 (ACM Symposium on Theory of Computing)\nACM Sympo
+ sium on Theory of Computing\nEvent: 6–11 Jun 2027 · Atlanta\, Georgia\n
+ CFP: https://acm-stoc.org/stoc2027/\nDetails: https://mpc-deadlines.github
+ .io/venue/acm-stoc-2027/
+LOCATION:Atlanta\, Georgia
+URL:https://mpc-deadlines.github.io/venue/acm-stoc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

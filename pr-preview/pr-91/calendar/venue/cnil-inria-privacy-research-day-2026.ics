@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CNIL-Inria Privacy Research Day 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:cnil-inria-privacy-research-day-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260323T115900Z
+DTEND:20260323T115900Z
+SUMMARY:CNIL-Inria Privacy Research Day 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-03-22 23:59 AoE (UTC−12)\nCNI
+ L-Inria Privacy Day\nEvent: 24 Jun 2026 · Paris\, France\nCFP: https://ww
+ w.cnil.fr/en/call-papers-privacy-research-day-june-24th-2026-paris\nDetail
+ s: https://mpc-deadlines.github.io/venue/cnil-inria-privacy-research-day-2
+ 026/
+URL:https://mpc-deadlines.github.io/venue/cnil-inria-privacy-research-day-2
+ 026/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cnil-inria-privacy-research-day-2026-notification@mpc-deadlines.github.
+ io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:CNIL-Inria Privacy Research Day 2026 · Notification
+DESCRIPTION:Notification: 4 May 2026\nCNIL-Inria Privacy Day\nEvent: 24 Jun
+  2026 · Paris\, France\nCFP: https://www.cnil.fr/en/call-papers-privacy-r
+ esearch-day-june-24th-2026-paris\nDetails: https://mpc-deadlines.github.io
+ /venue/cnil-inria-privacy-research-day-2026/
+URL:https://mpc-deadlines.github.io/venue/cnil-inria-privacy-research-day-2
+ 026/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cnil-inria-privacy-research-day-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:CNIL-Inria Privacy Research Day 2026
+DESCRIPTION:CNIL-Inria Privacy Research Day 2026 (CNIL-Inria Privacy Day)\n
+ CNIL-Inria Privacy Day\nEvent: 24 Jun 2026 · Paris\, France\nCFP: https:/
+ /www.cnil.fr/en/call-papers-privacy-research-day-june-24th-2026-paris\nDet
+ ails: https://mpc-deadlines.github.io/venue/cnil-inria-privacy-research-da
+ y-2026/
+LOCATION:Paris\, France
+URL:https://mpc-deadlines.github.io/venue/cnil-inria-privacy-research-day-2
+ 026/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

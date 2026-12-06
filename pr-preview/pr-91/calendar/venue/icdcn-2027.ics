@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ICDCN 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:icdcn-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART:20260731T115900Z
+DTEND:20260731T115900Z
+SUMMARY:ICDCN 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-07-30 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Distributed Computing and Networking\nEvent: 4–
+ 7 Jan 2027 · Surathkal\, Karnataka\, India\nCFP: https://cs3-lab.github.i
+ o/icdcn/index.html\nDetails: https://mpc-deadlines.github.io/venue/icdcn-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/icdcn-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icdcn-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:ICDCN 2027 · Notification
+DESCRIPTION:Notification: 1 Oct 2026\nInternational Conference on Distribut
+ ed Computing and Networking\nEvent: 4–7 Jan 2027 · Surathkal\, Karnatak
+ a\, India\nCFP: https://cs3-lab.github.io/icdcn/index.html\nDetails: https
+ ://mpc-deadlines.github.io/venue/icdcn-2027/
+URL:https://mpc-deadlines.github.io/venue/icdcn-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icdcn-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T151827Z
+SEQUENCE:29942838
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270108
+SUMMARY:ICDCN 2027
+DESCRIPTION:ICDCN 2027 (International Conference on Distributed Computing a
+ nd Networking)\nInternational Conference on Distributed Computing and Netw
+ orking\nEvent: 4–7 Jan 2027 · Surathkal\, Karnataka\, India\nCFP: https
+ ://cs3-lab.github.io/icdcn/index.html\nDetails: https://mpc-deadlines.gith
+ ub.io/venue/icdcn-2027/
+LOCATION:Surathkal\, Karnataka\, India
+URL:https://mpc-deadlines.github.io/venue/icdcn-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
