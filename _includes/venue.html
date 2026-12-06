@@ -80,6 +80,9 @@
   <div class="v-actions">
     <button type="button" class="btn-icon js-star" aria-pressed="false" data-id="{{ v.id }}"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span class="sr-only">Star {{ t }}</span></button>
     <button type="button" class="btn-sm js-cal" aria-haspopup="dialog" aria-expanded="false" data-id="{{ v.id }}"{% if v.milestones.size == 0 %} disabled{% endif %}><svg class="ic" aria-hidden="true"><use href="#i-cal-plus"/></svg><span class="btn-label">Calendar</span><span class="sr-only"> for {{ t }}</span></button>
+    {%- if h != 1 %}
+    <a class="btn-sm" href="{{ '/venue/' | append: v.id | append: '/' | prepend: site.baseurl }}"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span class="btn-label">Details</span><span class="sr-only"> for {{ t }}</span></a>
+    {%- endif %}
     <button type="button" class="btn-sm js-share" aria-haspopup="menu" aria-expanded="false" data-id="{{ v.id }}"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg><span class="btn-label">Share</span><span class="sr-only"> {{ t }}</span></button>
     <a class="btn-icon" href="{{ edit_url }}" target="_blank" rel="noopener" title="Suggest an edit"><svg class="ic" aria-hidden="true"><use href="#i-edit"/></svg><span class="sr-only">Suggest an edit to {{ t }}</span></a>
   </div>

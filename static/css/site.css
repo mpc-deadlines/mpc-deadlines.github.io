@@ -323,6 +323,8 @@ details[open] > summary + * { animation: reveal var(--t-med) var(--ease); }
 .tbl .t-mono { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 12.5px; }
 .tbl .t-venue a { font-weight: 600; color: var(--ink); }
 .tbl .t-sub { display: block; color: var(--ink-3); font-size: 12px; }
+.tbl .t-venue .t-details { display: inline-block; margin-top: 2px; font-size: 12px; font-weight: 500; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }
+.tbl .t-venue .t-details:hover { text-decoration-color: currentColor; }
 .tbl .t-closed td { color: var(--ink-3); }
 
 /* ---------- timeline view ---------- */
@@ -476,6 +478,7 @@ body.has-bulk .toast-region { bottom: 92px; }
   .count { min-width: 0; font-size: 14px; }
   .local { display: none; }
   .v-actions { margin-left: -8px; }
+  .v-actions .btn-sm { padding: 0 7px; }
   .w-date { white-space: nowrap; }
   .btn-label { display: inline; }
   .tl-month { grid-template-columns: 1fr; }
