@@ -1,0 +1,204 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MPC Deadlines — C
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+URL:https://mpc-deadlines.github.io/calendar/core/c.ics
+BEGIN:VEVENT
+UID:secrypt-2026-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART:20260324T115900Z
+DTEND:20260324T115900Z
+SUMMARY:SECRYPT 2026 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-03-23 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Information Security and Cryptography\nEvent: 16
+ –18 Jul 2026 · Porto\, Portugal\nCFP: https://secrypt.scitevents.org\nD
+ etails: https://mpc-deadlines.github.io/venue/secrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/secrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:secrypt-2026-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:SECRYPT 2026 · Notification (round 1/2)
+DESCRIPTION:Notification: 30 Apr 2026\nInternational Conference on Informat
+ ion Security and Cryptography\nEvent: 16–18 Jul 2026 · Porto\, Portugal
+ \nCFP: https://secrypt.scitevents.org\nDetails: https://mpc-deadlines.gith
+ ub.io/venue/secrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/secrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:secrypt-2026-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART:20260417T115900Z
+DTEND:20260417T115900Z
+SUMMARY:SECRYPT 2026 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2026-04-16 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Information Security and Cryptography\nEvent: 16
+ –18 Jul 2026 · Porto\, Portugal\nCFP: https://secrypt.scitevents.org\nD
+ etails: https://mpc-deadlines.github.io/venue/secrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/secrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:secrypt-2026-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+SUMMARY:SECRYPT 2026 · Notification (round 2/2)
+DESCRIPTION:Notification: 22 May 2026\nInternational Conference on Informat
+ ion Security and Cryptography\nEvent: 16–18 Jul 2026 · Porto\, Portugal
+ \nCFP: https://secrypt.scitevents.org\nDetails: https://mpc-deadlines.gith
+ ub.io/venue/secrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/secrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:secrypt-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260719
+SUMMARY:SECRYPT 2026
+DESCRIPTION:SECRYPT 2026 (International Conference on Information Security 
+ and Cryptography)\nInternational Conference on Information Security and Cr
+ yptography\nEvent: 16–18 Jul 2026 · Porto\, Portugal\nCFP: https://secr
+ ypt.scitevents.org\nDetails: https://mpc-deadlines.github.io/venue/secrypt
+ -2026/
+LOCATION:Porto\, Portugal
+URL:https://mpc-deadlines.github.io/venue/secrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acml-2026-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART:20260607T115900Z
+DTEND:20260607T115900Z
+SUMMARY:ACML 2026 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-06-06 23:59 AoE (UTC−12)\nAsi
+ an Conference on Machine Learning\nEvent: 1–4 Dec 2026 · Melbourne\, Au
+ stralia\nCFP: https://www.acml-conf.org/2026/\nDetails: https://mpc-deadli
+ nes.github.io/venue/acml-2026/
+URL:https://mpc-deadlines.github.io/venue/acml-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acml-2026-rebuttal-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260816
+SUMMARY:ACML 2026 · Rebuttal window (round 1/2)
+DESCRIPTION:Rebuttal window: 10–15 Aug 2026\nAsian Conference on Machine 
+ Learning\nEvent: 1–4 Dec 2026 · Melbourne\, Australia\nCFP: https://www
+ .acml-conf.org/2026/\nDetails: https://mpc-deadlines.github.io/venue/acml-
+ 2026/
+URL:https://mpc-deadlines.github.io/venue/acml-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acml-2026-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:ACML 2026 · Notification (round 1/2)
+DESCRIPTION:Notification: 15 Sep 2026\nAsian Conference on Machine Learning
+ \nEvent: 1–4 Dec 2026 · Melbourne\, Australia\nCFP: https://www.acml-co
+ nf.org/2026/\nDetails: https://mpc-deadlines.github.io/venue/acml-2026/
+URL:https://mpc-deadlines.github.io/venue/acml-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acml-2026-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART:20260706T115900Z
+DTEND:20260706T115900Z
+SUMMARY:ACML 2026 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2026-07-05 23:59 AoE (UTC−12)\nAsi
+ an Conference on Machine Learning\nEvent: 1–4 Dec 2026 · Melbourne\, Au
+ stralia\nCFP: https://www.acml-conf.org/2026/\nDetails: https://mpc-deadli
+ nes.github.io/venue/acml-2026/
+URL:https://mpc-deadlines.github.io/venue/acml-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acml-2026-rebuttal-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260816
+SUMMARY:ACML 2026 · Rebuttal window (round 2/2)
+DESCRIPTION:Rebuttal window: 10–15 Aug 2026\nAsian Conference on Machine 
+ Learning\nEvent: 1–4 Dec 2026 · Melbourne\, Australia\nCFP: https://www
+ .acml-conf.org/2026/\nDetails: https://mpc-deadlines.github.io/venue/acml-
+ 2026/
+URL:https://mpc-deadlines.github.io/venue/acml-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acml-2026-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:ACML 2026 · Notification (round 2/2)
+DESCRIPTION:Notification: 15 Sep 2026\nAsian Conference on Machine Learning
+ \nEvent: 1–4 Dec 2026 · Melbourne\, Australia\nCFP: https://www.acml-co
+ nf.org/2026/\nDetails: https://mpc-deadlines.github.io/venue/acml-2026/
+URL:https://mpc-deadlines.github.io/venue/acml-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acml-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261205
+SUMMARY:ACML 2026
+DESCRIPTION:ACML 2026 (Asian Conference on Machine Learning)\nAsian Confere
+ nce on Machine Learning\nEvent: 1–4 Dec 2026 · Melbourne\, Australia\nC
+ FP: https://www.acml-conf.org/2026/\nDetails: https://mpc-deadlines.github
+ .io/venue/acml-2026/
+LOCATION:Melbourne\, Australia
+URL:https://mpc-deadlines.github.io/venue/acml-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PET-CON 2026.1 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:pet-con-2026-1-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART:20260410T115900Z
+DTEND:20260410T115900Z
+SUMMARY:PET-CON 2026.1 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-04-09 23:59 AoE (UTC−12)\n15t
+ h Privacy Enhancing Techniques Convention\nEvent: 16–17 Apr 2026 · Karl
+ sruhe Institute for Technology\nCFP: https://fg-pet.gi.de/veranstaltung/15
+ th-privacy-enhancing-techniques-convention\nDetails: https://mpc-deadlines
+ .github.io/venue/pet-con-2026-1/
+URL:https://mpc-deadlines.github.io/venue/pet-con-2026-1/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pet-con-2026-1-event@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260418
+SUMMARY:PET-CON 2026.1 2026
+DESCRIPTION:PET-CON 2026.1 2026 (15th Privacy Enhancing Techniques Conventi
+ on)\n15th Privacy Enhancing Techniques Convention\nEvent: 16–17 Apr 2026
+  · Karlsruhe Institute for Technology\nCFP: https://fg-pet.gi.de/veransta
+ ltung/15th-privacy-enhancing-techniques-convention\nDetails: https://mpc-d
+ eadlines.github.io/venue/pet-con-2026-1/
+LOCATION:Karlsruhe Institute for Technology
+URL:https://mpc-deadlines.github.io/venue/pet-con-2026-1/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

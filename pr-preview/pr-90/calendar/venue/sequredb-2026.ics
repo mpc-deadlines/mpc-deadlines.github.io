@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SeQureDB 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:sequredb-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART:20260313T115900Z
+DTEND:20260313T115900Z
+SUMMARY:SeQureDB 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-03-12 23:59 AoE (UTC−12)\nWor
+ kshop on Secure and Private Data Management\nEvent: 31 May 2026 · Bengalu
+ ru\, India\nCFP: https://sequredb.github.io\nDetails: https://mpc-deadline
+ s.github.io/venue/sequredb-2026/
+URL:https://mpc-deadlines.github.io/venue/sequredb-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sequredb-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:SeQureDB 2026 · Notification
+DESCRIPTION:Notification: 31 Mar 2026\nWorkshop on Secure and Private Data 
+ Management\nEvent: 31 May 2026 · Bengaluru\, India\nCFP: https://sequredb
+ .github.io\nDetails: https://mpc-deadlines.github.io/venue/sequredb-2026/
+URL:https://mpc-deadlines.github.io/venue/sequredb-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sequredb-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+SUMMARY:SeQureDB 2026
+DESCRIPTION:SeQureDB 2026 (Workshop on Secure and Private Data Management)\
+ nWorkshop on Secure and Private Data Management\nEvent: 31 May 2026 · Ben
+ galuru\, India\nCFP: https://sequredb.github.io\nDetails: https://mpc-dead
+ lines.github.io/venue/sequredb-2026/
+LOCATION:Bengaluru\, India
+URL:https://mpc-deadlines.github.io/venue/sequredb-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

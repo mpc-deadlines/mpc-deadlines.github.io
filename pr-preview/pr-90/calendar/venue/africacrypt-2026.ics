@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AfricaCrypt 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:africacrypt-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART:20260302T115900Z
+DTEND:20260302T115900Z
+SUMMARY:AfricaCrypt 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-03-01 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Cryptology\nEvent: 8–10 Jul 2026 · Hammamet\, 
+ Tunisia\nCFP: https://www.africacrypt2026.tn\nDetails: https://mpc-deadlin
+ es.github.io/venue/africacrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/africacrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:africacrypt-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:AfricaCrypt 2026 · Notification
+DESCRIPTION:Notification: 20 Apr 2026\nInternational Conference on Cryptolo
+ gy\nEvent: 8–10 Jul 2026 · Hammamet\, Tunisia\nCFP: https://www.africac
+ rypt2026.tn\nDetails: https://mpc-deadlines.github.io/venue/africacrypt-20
+ 26/
+URL:https://mpc-deadlines.github.io/venue/africacrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:africacrypt-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260711
+SUMMARY:AfricaCrypt 2026
+DESCRIPTION:AfricaCrypt 2026 (International Conference on Cryptology)\nInte
+ rnational Conference on Cryptology\nEvent: 8–10 Jul 2026 · Hammamet\, T
+ unisia\nCFP: https://www.africacrypt2026.tn\nDetails: https://mpc-deadline
+ s.github.io/venue/africacrypt-2026/
+LOCATION:Hammamet\, Tunisia
+URL:https://mpc-deadlines.github.io/venue/africacrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

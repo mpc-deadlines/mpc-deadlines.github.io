@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CNIL-Inria Privacy Award 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:cnil-inria-privacy-award-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART:20260228T115900Z
+DTEND:20260228T115900Z
+SUMMARY:CNIL-Inria Privacy Award 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-02-27 23:59 AoE (UTC−12)\nCNI
+ L-Inria Privacy Award\nEvent: 24 Jun 2026 · Paris\, France\nCFP: https://
+ www.cnil.fr/en/launch-10th-edition-cnil-inria-privacy-award\nDetails: http
+ s://mpc-deadlines.github.io/venue/cnil-inria-privacy-award-2026/
+URL:https://mpc-deadlines.github.io/venue/cnil-inria-privacy-award-2026/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cnil-inria-privacy-award-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:CNIL-Inria Privacy Award 2026 · Notification
+DESCRIPTION:Notification: 1 Jun 2026\nCNIL-Inria Privacy Award\nEvent: 24 J
+ un 2026 · Paris\, France\nCFP: https://www.cnil.fr/en/launch-10th-edition
+ -cnil-inria-privacy-award\nDetails: https://mpc-deadlines.github.io/venue/
+ cnil-inria-privacy-award-2026/
+URL:https://mpc-deadlines.github.io/venue/cnil-inria-privacy-award-2026/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cnil-inria-privacy-award-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T150637Z
+SEQUENCE:29942826
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:CNIL-Inria Privacy Award 2026
+DESCRIPTION:CNIL-Inria Privacy Award 2026 (CNIL-Inria Privacy Award)\nCNIL-
+ Inria Privacy Award\nEvent: 24 Jun 2026 · Paris\, France\nCFP: https://ww
+ w.cnil.fr/en/launch-10th-edition-cnil-inria-privacy-award\nDetails: https:
+ //mpc-deadlines.github.io/venue/cnil-inria-privacy-award-2026/
+LOCATION:Paris\, France
+URL:https://mpc-deadlines.github.io/venue/cnil-inria-privacy-award-2026/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
