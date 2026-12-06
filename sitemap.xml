@@ -2,9 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mpc-deadlines.github.io/</loc>
-    <lastmod>2026-12-06T15:09:47+00:00</lastmod>
+    <lastmod>2026-12-06T15:36:18+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://mpc-deadlines.github.io/planner/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/aaai-2027/</loc>

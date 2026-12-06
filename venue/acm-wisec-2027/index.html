@@ -31,7 +31,7 @@
   <link rel="alternate" type="text/calendar" title="All deadlines (iCalendar)" href="/calendar/all.ics">
   <link rel="preload" href="/static/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/static/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/static/css/site.css?v=1796569787">
+  <link rel="stylesheet" href="/static/css/site.css?v=1796571378">
   <script>
     /* Theme before first paint (no flash). Stored choice: light | dark | auto. */
     (function () { try { var t = localStorage.getItem("mpc:theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {} })();
@@ -59,7 +59,7 @@
 }
 </script>
 
-  <script type="module" src="/static/js/app.js?v=1796569787"></script>
+  <script type="module" src="/static/js/app.js?v=1796571378"></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
@@ -92,6 +92,7 @@
     <symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9.5h18M3 15h18M9 9.5V20"/></symbol>
     <symbol id="i-timeline" viewBox="0 0 24 24"><path d="M6 3v18"/><circle cx="6" cy="7" r="2"/><circle cx="6" cy="16" r="2"/><path d="M10 7h10M10 16h7"/></symbol>
     <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8.5V19l-4 2v-7.5z"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="12" r="2"/><circle cx="6" cy="19" r="2"/><path d="M6 7v10M6 12h5a5 5 0 0 0 5-5V7M8 12h8"/></symbol>
     <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5v.01"/></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
     <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3" fill="currentColor"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/><circle cx="19" cy="12" r="1.3" fill="currentColor"/></symbol>
@@ -120,6 +121,9 @@
           </select>
         </label>
         <span id="tz-hint" class="sr-only">Changes the time zone used for every deadline on the page.</span>
+        <a class="btn nav-planner" href="/planner/" title="Submission planner">
+          <svg class="ic" aria-hidden="true"><use href="#i-route"/></svg><span>Planner</span>
+        </a>
         <button type="button" class="btn-icon theme-toggle" id="theme-toggle" aria-label="Theme: auto">
           <svg class="ic" aria-hidden="true"><use href="#i-auto"/></svg>
         </button>
@@ -179,6 +183,7 @@
   </div>
   <p class="venue-page-links">
     <a class="btn" href="/#acm-wisec-2027">See it in the full list</a>
+    <a class="btn" href="/planner/?v=acm-wisec-2027"><svg class="ic" aria-hidden="true"><use href="#i-route"/></svg>Plan around this venue</a>
     <a class="btn" href="/calendar/venue/acm-wisec-2027.ics" download><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>All milestones (.ics)</a>
   </p>
 </main>
