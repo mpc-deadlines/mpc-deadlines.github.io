@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WAHC 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wahc-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART:20260720T115900Z
+DTEND:20260720T115900Z
+SUMMARY:WAHC 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-07-19 23:59 AoE (UTC−12)\n14t
+ h Workshop on Encrypted Computing & Applied Homomorphic Cryptography\nEven
+ t: 15 Nov 2026 · The Hague\, Netherlands\nCFP: https://homomorphicencrypt
+ ion.org/wahc-2026-14th-workshop-on-encrypted-computing-applied-homomorphic
+ -cryptography/\nDetails: https://mpc-deadlines.github.io/venue/wahc-2026/
+URL:https://mpc-deadlines.github.io/venue/wahc-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wahc-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:WAHC 2026
+DESCRIPTION:WAHC 2026 (14th Workshop on Encrypted Computing & Applied Homom
+ orphic Cryptography)\n14th Workshop on Encrypted Computing & Applied Homom
+ orphic Cryptography\nEvent: 15 Nov 2026 · The Hague\, Netherlands\nCFP: h
+ ttps://homomorphicencryption.org/wahc-2026-14th-workshop-on-encrypted-comp
+ uting-applied-homomorphic-cryptography/\nDetails: https://mpc-deadlines.gi
+ thub.io/venue/wahc-2026/
+LOCATION:The Hague\, Netherlands
+URL:https://mpc-deadlines.github.io/venue/wahc-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

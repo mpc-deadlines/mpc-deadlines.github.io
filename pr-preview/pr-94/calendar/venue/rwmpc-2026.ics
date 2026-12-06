@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RWMPC 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rwmpc-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART:20260201T115900Z
+DTEND:20260201T115900Z
+SUMMARY:RWMPC 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-01-31 23:59 AoE (UTC−12)\nRea
+ l World MPC\nEvent: 7 Mar 2026 · Taipei\, Taiwan\nCFP: https://www.mpcall
+ iance.org/rwmpc-2026\nDetails: https://mpc-deadlines.github.io/venue/rwmpc
+ -2026/
+URL:https://mpc-deadlines.github.io/venue/rwmpc-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rwmpc-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
+SUMMARY:RWMPC 2026 · Notification
+DESCRIPTION:Notification: 13 Feb 2026\nReal World MPC\nEvent: 7 Mar 2026 ·
+  Taipei\, Taiwan\nCFP: https://www.mpcalliance.org/rwmpc-2026\nDetails: ht
+ tps://mpc-deadlines.github.io/venue/rwmpc-2026/
+URL:https://mpc-deadlines.github.io/venue/rwmpc-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rwmpc-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+SUMMARY:RWMPC 2026
+DESCRIPTION:RWMPC 2026 (Real World MPC)\nReal World MPC\nEvent: 7 Mar 2026 
+ · Taipei\, Taiwan\nCFP: https://www.mpcalliance.org/rwmpc-2026\nDetails: 
+ https://mpc-deadlines.github.io/venue/rwmpc-2026/
+LOCATION:Taipei\, Taiwan
+URL:https://mpc-deadlines.github.io/venue/rwmpc-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ESORICS 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:esorics-2026-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART:20260110T115900Z
+DTEND:20260110T115900Z
+SUMMARY:ESORICS 2026 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-01-09 23:59 AoE (UTC−12)\nEur
+ opean Symposium on Research in Computer Security\nEvent: 14–18 Sep 2026 
+ · Rome\, Italy\nCFP: https://sites.google.com/di.uniroma1.it/esorics2026/
+ \nDetails: https://mpc-deadlines.github.io/venue/esorics-2026/
+URL:https://mpc-deadlines.github.io/venue/esorics-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics-2026-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:ESORICS 2026 · Notification (round 1/2)
+DESCRIPTION:Notification: 24 Mar 2026\nEuropean Symposium on Research in Co
+ mputer Security\nEvent: 14–18 Sep 2026 · Rome\, Italy\nCFP: https://sit
+ es.google.com/di.uniroma1.it/esorics2026/\nDetails: https://mpc-deadlines.
+ github.io/venue/esorics-2026/
+URL:https://mpc-deadlines.github.io/venue/esorics-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics-2026-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART:20260422T115900Z
+DTEND:20260422T115900Z
+SUMMARY:ESORICS 2026 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2026-04-21 23:59 AoE (UTC−12)\nEur
+ opean Symposium on Research in Computer Security\nEvent: 14–18 Sep 2026 
+ · Rome\, Italy\nCFP: https://sites.google.com/di.uniroma1.it/esorics2026/
+ \nDetails: https://mpc-deadlines.github.io/venue/esorics-2026/
+URL:https://mpc-deadlines.github.io/venue/esorics-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics-2026-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:ESORICS 2026 · Notification (round 2/2)
+DESCRIPTION:Notification: 12 Jun 2026\nEuropean Symposium on Research in Co
+ mputer Security\nEvent: 14–18 Sep 2026 · Rome\, Italy\nCFP: https://sit
+ es.google.com/di.uniroma1.it/esorics2026/\nDetails: https://mpc-deadlines.
+ github.io/venue/esorics-2026/
+URL:https://mpc-deadlines.github.io/venue/esorics-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260919
+SUMMARY:ESORICS 2026
+DESCRIPTION:ESORICS 2026 (European Symposium on Research in Computer Securi
+ ty)\nEuropean Symposium on Research in Computer Security\nEvent: 14–18 S
+ ep 2026 · Rome\, Italy\nCFP: https://sites.google.com/di.uniroma1.it/esor
+ ics2026/\nDetails: https://mpc-deadlines.github.io/venue/esorics-2026/
+LOCATION:Rome\, Italy
+URL:https://mpc-deadlines.github.io/venue/esorics-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

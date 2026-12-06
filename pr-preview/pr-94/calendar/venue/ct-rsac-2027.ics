@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CT-RSAC 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ct-rsac-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART:20261023T115900Z
+DTEND:20261023T115900Z
+SUMMARY:CT-RSAC 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-10-22 23:59 AoE (UTC−12)\nRSA
+  Conference Cryptographers’ Track\nEvent: 5–8 Apr 2027 · San Francisc
+ o\, CA\, USA\nCFP: https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/\
+ nDetails: https://mpc-deadlines.github.io/venue/ct-rsac-2027/
+URL:https://mpc-deadlines.github.io/venue/ct-rsac-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-rsac-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:CT-RSAC 2027 · Notification
+DESCRIPTION:Notification: 10 Dec 2026\nRSA Conference Cryptographers’ Tra
+ ck\nEvent: 5–8 Apr 2027 · San Francisco\, CA\, USA\nCFP: https://www.es
+ at.kuleuven.be/cosic/events/ct-rsa-2027/\nDetails: https://mpc-deadlines.g
+ ithub.io/venue/ct-rsac-2027/
+URL:https://mpc-deadlines.github.io/venue/ct-rsac-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-rsac-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:CT-RSAC 2027
+DESCRIPTION:CT-RSAC 2027 (RSA Conference Cryptographers’ Track)\nRSA Conf
+ erence Cryptographers’ Track\nEvent: 5–8 Apr 2027 · San Francisco\, C
+ A\, USA\nCFP: https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/\nDeta
+ ils: https://mpc-deadlines.github.io/venue/ct-rsac-2027/
+LOCATION:San Francisco\, CA\, USA
+URL:https://mpc-deadlines.github.io/venue/ct-rsac-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SAIS 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:sais-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART:20270205T115900Z
+DTEND:20270205T115900Z
+SUMMARY:SAIS 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-02-04 23:59 AoE (UTC−12)\nUSE
+ NIX Conference on Secure Agentic-AI Systems\nEvent: 7–8 Jun 2027 · Hann
+ over\, Germany\nCFP: https://www.usenix.org/conference/sais27/call-for-pap
+ ers\nDetails: https://mpc-deadlines.github.io/venue/sais-2027/
+URL:https://mpc-deadlines.github.io/venue/sais-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sais-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:SAIS 2027 · Notification
+DESCRIPTION:Notification: 16 Mar 2027\nUSENIX Conference on Secure Agentic-
+ AI Systems\nEvent: 7–8 Jun 2027 · Hannover\, Germany\nCFP: https://www.
+ usenix.org/conference/sais27/call-for-papers\nDetails: https://mpc-deadlin
+ es.github.io/venue/sais-2027/
+URL:https://mpc-deadlines.github.io/venue/sais-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sais-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T154450Z
+SEQUENCE:29942864
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270609
+SUMMARY:SAIS 2027
+DESCRIPTION:SAIS 2027 (USENIX Conference on Secure Agentic-AI Systems)\nUSE
+ NIX Conference on Secure Agentic-AI Systems\nEvent: 7–8 Jun 2027 · Hann
+ over\, Germany\nCFP: https://www.usenix.org/conference/sais27/call-for-pap
+ ers\nDetails: https://mpc-deadlines.github.io/venue/sais-2027/
+LOCATION:Hannover\, Germany
+URL:https://mpc-deadlines.github.io/venue/sais-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
