@@ -69,6 +69,9 @@
           </select>
         </label>
         <span id="tz-hint" class="sr-only">Changes the time zone used for every deadline on the page.</span>
+        <a class="btn nav-planner" href="{{ '/planner/' | prepend: site.baseurl }}" title="Submission planner"{% if page.url == "/planner/" %} aria-current="page"{% endif %}>
+          <svg class="ic" aria-hidden="true"><use href="#i-route"/></svg><span>Planner</span>
+        </a>
         <button type="button" class="btn-icon theme-toggle" id="theme-toggle" aria-label="Theme: auto">
           <svg class="ic" aria-hidden="true"><use href="#i-auto"/></svg>
         </button>

@@ -1,0 +1,79 @@
+---
+layout: default
+title: Submission planner
+description: "Plan where a paper can go next. Pick a venue and see which cryptography, security and privacy venues are still open after its early reject and notification dates."
+permalink: /planner/
+sitemap: true
+---
+<main id="main" class="planner" data-planner>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="{{ '/' | prepend: site.baseurl }}">All deadlines</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">Submission planner</span>
+  </nav>
+
+  <header class="pl-head">
+    <h1 class="pl-h">Plan a submission</h1>
+    <p class="pl-lead">Pick the venue you are submitting to. The planner lists the venues you can still reach after each decision it makes: early reject, notification, and acceptance.</p>
+  </header>
+
+  <form class="pl-form" id="pl-form" aria-describedby="pl-form-note">
+    <div class="pl-field pl-field-venue">
+      <label class="field-l" for="pl-venue">Submitting to</label>
+      <select class="field" id="pl-venue" name="v">
+        <option value="">Choose a venue…</option>
+      </select>
+    </div>
+    <div class="pl-field" id="pl-round-wrap" hidden>
+      <label class="field-l" for="pl-round">Round</label>
+      <select class="field" id="pl-round" name="r"></select>
+    </div>
+    <div class="pl-field">
+      <label class="field-l" for="pl-buffer">Time to revise</label>
+      <select class="field" id="pl-buffer" name="buffer">
+        <option value="7">At least 1 week</option>
+        <option value="14" selected>At least 2 weeks</option>
+        <option value="21">At least 3 weeks</option>
+        <option value="30">At least 1 month</option>
+      </select>
+    </div>
+    <div class="pl-field">
+      <label class="field-l" for="pl-horizon">Look ahead</label>
+      <select class="field" id="pl-horizon" name="horizon">
+        <option value="3">3 months</option>
+        <option value="6" selected>6 months</option>
+        <option value="9">9 months</option>
+        <option value="12">12 months</option>
+      </select>
+    </div>
+    <div class="pl-field">
+      <label class="field-l" for="pl-core">CORE rank</label>
+      <select class="field" id="pl-core" name="core">
+        <option value="">Any</option>
+        <option value="COREAS">A* only</option>
+        <option value="COREA">A or better</option>
+        <option value="COREB">B or better</option>
+      </select>
+    </div>
+    <fieldset class="pl-field pl-types">
+      <legend class="field-l">Venue types</legend>
+      <div class="chips">
+        <label class="fchip"><input type="checkbox" name="types" value="CNF" checked><span>Conferences</span></label>
+        <label class="fchip"><input type="checkbox" name="types" value="WK" checked><span>Workshops</span></label>
+        <label class="fchip"><input type="checkbox" name="types" value="JRN" checked><span>Journals</span></label>
+        <label class="fchip"><input type="checkbox" name="types" value="PS"><span>Posters</span></label>
+      </div>
+    </fieldset>
+    <div class="pl-field pl-scope">
+      <label class="pl-check"><input type="checkbox" name="related" id="pl-related" checked><span>Only venues that share a research area with it</span></label>
+    </div>
+  </form>
+  <p class="pl-note" id="pl-form-note">The planner never suggests the same venue again in the same year, including its other rounds and tracks. A paper can only be under review in one place at a time, so options open at a decision, not while it is under review. <strong>Estimated</strong> dates are the last edition's dates moved forward a year, used until the new call for papers is out.</p>
+
+  <p class="sr-only" role="status" aria-live="polite" id="pl-live"></p>
+  <div class="pl-out" id="pl-out">
+    <p class="empty">Choose a venue to see your options.</p>
+  </div>
+  <noscript><p class="empty">The planner needs JavaScript.</p></noscript>
+</main>
+<script type="module" src="{{ '/static/js/planner.js' | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}"></script>
