@@ -1,8 +1,15 @@
 name: PR Preview
 
+# Builds every pull request and publishes it to
+# https://mpc-deadlines.github.io/pr-preview/pr-<number>/ on the gh-pages branch,
+# with a sticky comment linking to it. The preview is removed when the PR closes.
+# Forks are not supported by the action (no write token), so those PRs skip it.
+
 on:
   pull_request:
-    types: [opened, synchronize, reopened]
+    types: [opened, reopened, synchronize, closed]
+
+concurrency: preview-${{ github.ref }}
 
 permissions:
   contents: write
@@ -10,54 +17,41 @@ permissions:
 
 jobs:
   preview:
+    if: github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
 
       - uses: ruby/setup-ruby@v1.345.0
+        if: github.event.action != 'closed'
         with:
           ruby-version: '3.1'
           bundler-cache: true
 
       - name: Build preview
-        run: bundle exec jekyll build --baseurl "/preview/pr-${{ github.event.number }}"
+        if: github.event.action != 'closed'
+        run: bundle exec jekyll build --baseurl "/pr-preview/pr-${{ github.event.number }}"
 
-      - name: Deploy preview to gh-pages
-        uses: peaceiris/actions-gh-pages@v4
+      - name: Deploy or remove preview
+        uses: rossjrw/pr-preview-action@v1.8.2
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./_site
-          destination_dir: preview/pr-${{ github.event.number }}
+          source-dir: ./_site/
+          preview-branch: gh-pages
+          umbrella-dir: pr-preview
+          pages-base-url: mpc-deadlines.github.io
+          action: auto
+          qr-code: true
 
-      - name: Post preview comment
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const url = `https://mpc-deadlines.github.io/preview/pr-${{ github.event.number }}/`;
-            const body = `## Preview deployed\n\n🔍 **${url}**\n\n_Updates automatically on each push to this PR._`;
-
-            const { data: comments } = await github.rest.issues.listComments({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              issue_number: context.issue.number,
-            });
-
-            const existing = comments.find(c =>
-              c.user.type === 'Bot' && c.body.includes('Preview deployed')
-            );
-
-            if (existing) {
-              await github.rest.issues.updateComment({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                comment_id: existing.id,
-                body,
-              });
-            } else {
-              await github.rest.issues.createComment({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                issue_number: context.issue.number,
-                body,
-              });
-            }
+      # Previews made before this action lived under preview/pr-<number>/.
+      - name: Remove legacy preview folder
+        if: github.event.action == 'closed'
+        run: |
+          git fetch --depth=1 origin gh-pages
+          git checkout -q -B gh-pages FETCH_HEAD
+          if [ -d "preview/pr-${{ github.event.number }}" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git rm -rqf "preview/pr-${{ github.event.number }}"
+            git commit -qm "Remove legacy preview for PR #${{ github.event.number }}"
+            git push origin gh-pages
+          fi
