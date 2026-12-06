@@ -15,8 +15,8 @@ layout: default
         <a class="btn btn-sm" href="https://x.com/intent/post?text={{ site.description | url_encode }}&url={{ site.url | url_encode }}&via={{ site.twitter_username }}" target="_blank" rel="noopener">
           <svg class="ic" aria-hidden="true"><use href="#i-xlogo"/></svg>Tweet
         </a>
-        <a class="btn btn-sm gh-star" id="gh-star" href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}" target="_blank" rel="noopener" data-repo="{{ site.github_username }}/{{ site.github_repo }}" data-label="Star {{ site.title }} on GitHub" data-built="{{ site.time | date: '%s' }}" aria-label="Star {{ site.title }} on GitHub{% if site.github_stars %}, {{ site.github_stars }} stars{% endif %}"{% if site.github_stars %} data-stars="{{ site.github_stars }}"{% endif %}>
-          <svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>Star<span class="gh-count" aria-hidden="true"{% unless site.github_stars %} hidden{% endunless %}>{{ site.github_stars }}</span>
+        <a class="btn btn-sm gh-star" id="gh-star" href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}" target="_blank" rel="noopener" data-repo="{{ site.github_username }}/{{ site.github_repo }}" data-built="{{ site.time | date: '%s' }}"{% if site.github_stars %} data-stars="{{ site.github_stars }}"{% endif %}>
+          <svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>Star<span class="sr-only"> {{ site.title }} on GitHub</span><span class="gh-count"{% unless site.github_stars %} hidden{% endunless %}><span class="sr-only"> – </span><span class="gh-n">{{ site.github_stars }}</span><span class="sr-only gh-unit"> {% if site.github_stars == 1 %}star{% else %}stars{% endif %}</span></span>
         </a>
       </div>
     </div>
