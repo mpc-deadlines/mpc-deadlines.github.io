@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ITC 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:itc-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART:20260317T115900Z
+DTEND:20260317T115900Z
+SUMMARY:ITC 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-03-16 23:59 AoE (UTC−12)\nInf
+ ormation-Theoretic Cryptography\nEvent: 15–16 Aug 2026 · Santa Barbara\
+ , CA\, USA\nCFP: https://itcrypto.github.io/2026/index.html\nDetails: http
+ s://mpc-deadlines.github.io/venue/itc-2026/
+URL:https://mpc-deadlines.github.io/venue/itc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itc-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:ITC 2026 · Notification
+DESCRIPTION:Notification: 8 May 2026\nInformation-Theoretic Cryptography\nE
+ vent: 15–16 Aug 2026 · Santa Barbara\, CA\, USA\nCFP: https://itcrypto.
+ github.io/2026/index.html\nDetails: https://mpc-deadlines.github.io/venue/
+ itc-2026/
+URL:https://mpc-deadlines.github.io/venue/itc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itc-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260817
+SUMMARY:ITC 2026
+DESCRIPTION:ITC 2026 (Information-Theoretic Cryptography)\nInformation-Theo
+ retic Cryptography\nEvent: 15–16 Aug 2026 · Santa Barbara\, CA\, USA\nC
+ FP: https://itcrypto.github.io/2026/index.html\nDetails: https://mpc-deadl
+ ines.github.io/venue/itc-2026/
+LOCATION:Santa Barbara\, CA\, USA
+URL:https://mpc-deadlines.github.io/venue/itc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

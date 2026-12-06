@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HybridPETs 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:hybridpets-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART:20270220T115900Z
+DTEND:20270220T115900Z
+SUMMARY:HybridPETs 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-02-19 23:59 AoE (UTC−12)\n1st
+  International Workshop on Hybrid Privacy-Enhancing Technologies\nEvent: 2
+ 8 Jun – 1 Jul 2027 · Egham\, United Kingdom\nCFP: https://hybridpets.gi
+ thub.io\nDetails: https://mpc-deadlines.github.io/venue/hybridpets-2027/
+URL:https://mpc-deadlines.github.io/venue/hybridpets-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hybridpets-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:HybridPETs 2027 · Notification
+DESCRIPTION:Notification: 21 Mar 2027\n1st International Workshop on Hybrid
+  Privacy-Enhancing Technologies\nEvent: 28 Jun – 1 Jul 2027 · Egham\, U
+ nited Kingdom\nCFP: https://hybridpets.github.io\nDetails: https://mpc-dea
+ dlines.github.io/venue/hybridpets-2027/
+URL:https://mpc-deadlines.github.io/venue/hybridpets-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hybridpets-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270702
+SUMMARY:HybridPETs 2027
+DESCRIPTION:HybridPETs 2027 (1st International Workshop on Hybrid Privacy-E
+ nhancing Technologies)\n1st International Workshop on Hybrid Privacy-Enhan
+ cing Technologies\nEvent: 28 Jun – 1 Jul 2027 · Egham\, United Kingdom\
+ nCFP: https://hybridpets.github.io\nDetails: https://mpc-deadlines.github.
+ io/venue/hybridpets-2027/
+LOCATION:Egham\, United Kingdom
+URL:https://mpc-deadlines.github.io/venue/hybridpets-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

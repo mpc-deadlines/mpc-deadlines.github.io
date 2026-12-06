@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NDSS 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ndss-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART:20260121T115900Z
+DTEND:20260121T115900Z
+SUMMARY:NDSS 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-01-20 23:59 AoE (UTC−12)\nNet
+ work and Distributed System Security Symposium\nEvent: 23–27 Feb 2026 ·
+  San Diego\, CA\, USA\nCFP: https://www.ndss-symposium.org/ndss2026/submis
+ sions/call-for-posters/\nDetails: https://mpc-deadlines.github.io/venue/nd
+ ss-2026/
+URL:https://mpc-deadlines.github.io/venue/ndss-2026/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndss-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:NDSS 2026 · Notification
+DESCRIPTION:Notification: 3 Feb 2026\nNetwork and Distributed System Securi
+ ty Symposium\nEvent: 23–27 Feb 2026 · San Diego\, CA\, USA\nCFP: https:
+ //www.ndss-symposium.org/ndss2026/submissions/call-for-posters/\nDetails: 
+ https://mpc-deadlines.github.io/venue/ndss-2026/
+URL:https://mpc-deadlines.github.io/venue/ndss-2026/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndss-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260228
+SUMMARY:NDSS 2026
+DESCRIPTION:NDSS 2026 (Network and Distributed System Security Symposium)\n
+ Network and Distributed System Security Symposium\nEvent: 23–27 Feb 2026
+  · San Diego\, CA\, USA\nCFP: https://www.ndss-symposium.org/ndss2026/sub
+ missions/call-for-posters/\nDetails: https://mpc-deadlines.github.io/venue
+ /ndss-2026/
+LOCATION:San Diego\, CA\, USA
+URL:https://mpc-deadlines.github.io/venue/ndss-2026/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ECMLPKDD (Industrial) 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ecmlpkdd-industrial-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART:20260427T115900Z
+DTEND:20260427T115900Z
+SUMMARY:ECMLPKDD (Industrial) 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-04-26 23:59 AoE (UTC−12)\nEur
+ opean Conference on Machine Learning and Principles and Practice of Knowle
+ dge Discovery in Databases\nEvent: 7–11 Sep 2026 · Naples\, Italy\nCFP:
+  https://ecmlpkdd.org/2026/\nDetails: https://mpc-deadlines.github.io/venu
+ e/ecmlpkdd-industrial-2026/
+URL:https://mpc-deadlines.github.io/venue/ecmlpkdd-industrial-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecmlpkdd-industrial-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:ECMLPKDD (Industrial) 2026 · Notification
+DESCRIPTION:Notification: 27 May 2026\nEuropean Conference on Machine Learn
+ ing and Principles and Practice of Knowledge Discovery in Databases\nEvent
+ : 7–11 Sep 2026 · Naples\, Italy\nCFP: https://ecmlpkdd.org/2026/\nDeta
+ ils: https://mpc-deadlines.github.io/venue/ecmlpkdd-industrial-2026/
+URL:https://mpc-deadlines.github.io/venue/ecmlpkdd-industrial-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecmlpkdd-industrial-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260912
+SUMMARY:ECMLPKDD (Industrial) 2026
+DESCRIPTION:ECMLPKDD (Industrial) 2026 (European Conference on Machine Lear
+ ning and Principles and Practice of Knowledge Discovery in Databases)\nEur
+ opean Conference on Machine Learning and Principles and Practice of Knowle
+ dge Discovery in Databases\nEvent: 7–11 Sep 2026 · Naples\, Italy\nCFP:
+  https://ecmlpkdd.org/2026/\nDetails: https://mpc-deadlines.github.io/venu
+ e/ecmlpkdd-industrial-2026/
+LOCATION:Naples\, Italy
+URL:https://mpc-deadlines.github.io/venue/ecmlpkdd-industrial-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

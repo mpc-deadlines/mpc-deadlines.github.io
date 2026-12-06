@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SCN 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:scn-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART:20260301T115900Z
+DTEND:20260301T115900Z
+SUMMARY:SCN 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-02-28 23:59 AoE (UTC−12)\nCon
+ ference on Security and Cryptography for Networks\nEvent: 14–16 Sep 2026
+  · Amalfy\, Italy\nCFP: https://scn.unisa.it/scn26/\nDetails: https://mpc
+ -deadlines.github.io/venue/scn-2026/
+URL:https://mpc-deadlines.github.io/venue/scn-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:scn-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:SCN 2026 · Notification
+DESCRIPTION:Notification: 28 Apr 2026\nConference on Security and Cryptogra
+ phy for Networks\nEvent: 14–16 Sep 2026 · Amalfy\, Italy\nCFP: https://
+ scn.unisa.it/scn26/\nDetails: https://mpc-deadlines.github.io/venue/scn-20
+ 26/
+URL:https://mpc-deadlines.github.io/venue/scn-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:scn-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T102328Z
+SEQUENCE:29942543
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260917
+SUMMARY:SCN 2026
+DESCRIPTION:SCN 2026 (Conference on Security and Cryptography for Networks)
+ \nConference on Security and Cryptography for Networks\nEvent: 14–16 Sep
+  2026 · Amalfy\, Italy\nCFP: https://scn.unisa.it/scn26/\nDetails: https:
+ //mpc-deadlines.github.io/venue/scn-2026/
+LOCATION:Amalfy\, Italy
+URL:https://mpc-deadlines.github.io/venue/scn-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
