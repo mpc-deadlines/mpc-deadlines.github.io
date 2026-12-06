@@ -510,6 +510,25 @@ body.has-bulk .toast-region { bottom: 92px; }
 .pl-slack[data-s="ok"] { background: var(--s-open-bg); border-color: var(--s-open-line); color: var(--s-open); }
 .pl-empty { padding: 12px 0; }
 .pl-more { margin-top: 10px; }
+.pl-side { display: grid; justify-items: end; gap: 8px; }
+.pl-choose { color: var(--ink-2); }
+.pl-choose[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.pl-opt.is-chosen { background: var(--accent-soft); }
+.pl-plan { border: 1px solid var(--line-2); border-radius: var(--radius-lg); background: var(--surface); padding: 14px 16px; }
+.pl-plan-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-bottom: 8px; }
+.pl-plan-head .pl-h2 { margin: 0; }
+.pl-plan-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.pl-chain { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; counter-reset: none; }
+.pl-chain li { display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 12px; align-items: baseline; font-size: 14px; }
+.pl-chain-d { font: 500 12.5px var(--mono); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.pl-chain li[data-k="submit"] span a { color: var(--ink); font-weight: 600; }
+.pl-chain li[data-k="decision"] { color: var(--ink-3); }
+.pl-chain li[data-k="event"] { color: var(--s-open); }
+.pl-chain .b { margin-left: 6px; vertical-align: 1px; }
+.pl-level { border-top: 1px dashed var(--line-2); padding-top: 20px; display: grid; gap: 12px; }
+.pl-level-h { font-size: 20px; }
+.pl-level-h:focus { outline: none; }
+.pl-level-h:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; border-radius: 4px; }
 .pl-roll { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 14px; }
 .pl-roll a { color: var(--ink); font-weight: 500; }
 .pl-sub-inline { color: var(--ink-3); font-size: 13px; }
@@ -528,6 +547,8 @@ body.has-bulk .toast-region { bottom: 92px; }
   .pl-field-venue, #pl-round-wrap, .pl-types, .pl-scope { grid-column: 1 / -1; }
   .pl-opt { grid-template-columns: minmax(0, 1fr) auto; }
   .pl-when { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0 10px; align-items: baseline; }
+  .pl-side { grid-column: 2; grid-row: 2; align-self: start; }
+  .pl-chain li { grid-template-columns: minmax(0, 1fr); gap: 0; }
 }
 @media (max-width: 640px) {
   .planner { padding: 16px 12px 40px; }

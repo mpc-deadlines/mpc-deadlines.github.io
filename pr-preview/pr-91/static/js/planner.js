@@ -11,9 +11,12 @@
  * - Date-only decisions (notification, early reject) end at 23:59 AoE.
  */
 
+import { buildICS, KIND_LABEL } from "./cal.js";
+
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 const BASE = document.documentElement.dataset.base || "";
+const SITE = "https://mpc-deadlines.github.io";
 const DAY = 86400000;
 const MONTH = 30.44 * DAY;
 const RANK = { COREAS: 0, COREA: 1, COREB: 2, COREC: 3 };
@@ -79,6 +82,7 @@ export function estimateNext(v) {
       early_reject: d(r.early_reject), notification: d(r.notification), rebuttal: d(r.rebuttal),
     })),
     event: v.event && { ...v.event, start: shiftDate(v.event.start, k), end: shiftDate(v.event.end, k), label: rangeLabel(shiftDate(v.event.start, k), shiftDate(v.event.end, k)) },
+    milestones: [],
     estimatedFrom: v,
   };
 }
@@ -99,10 +103,14 @@ export function buildCatalog(venues) {
 
 /* ---------------------------------------------------------------- options */
 // Same venue in the same year (any round or track) is never an option.
-export function blockedBy(start) {
-  const n = norm(start.name), y = start.year;
-  const ids = new Set([start.id, start.parent].filter(Boolean));
-  return (v) => (norm(v.name) === n && v.year === y) || ids.has(v.id) || (v.parent && ids.has(v.parent));
+// Takes one venue or every venue already in the plan.
+export function blockedBy(avoid) {
+  const tests = (Array.isArray(avoid) ? avoid : [avoid]).map((s) => {
+    const n = norm(s.name), y = s.year;
+    const ids = new Set([s.id, s.parent, s.estimatedFrom?.id].filter(Boolean));
+    return (v) => (norm(v.name) === n && v.year === y) || ids.has(v.id) || (v.parent && ids.has(v.parent));
+  });
+  return (v) => tests.some((t) => t(v));
 }
 
 export function passes(v, start, opts) {
@@ -118,10 +126,12 @@ export function passes(v, start, opts) {
 }
 
 // Venues whose next submission step falls between decision + buffer and the horizon.
-export function optionsAfter(decision, start, opts, catalog, now) {
+// `start` is the paper's first venue (its research areas drive the filter);
+// `avoid` lists every venue already in the plan.
+export function optionsAfter(decision, start, opts, catalog, now, avoid = [start]) {
   const lo = Math.max(decision + opts.buffer * DAY, now);
   const hi = decision + opts.horizon * MONTH;
-  const blocked = blockedBy(start);
+  const blocked = blockedBy(avoid);
   const best = new Map();
   for (const { v, key } of catalog) {
     if (v.rolling || blocked(v) || !passes(v, start, opts)) continue;
@@ -136,8 +146,8 @@ export function optionsAfter(decision, start, opts, catalog, now) {
   return [...best.values()].sort((a, b) => a.at - b.at || a.v.title.localeCompare(b.v.title));
 }
 
-export function rollingOptions(start, opts, catalog) {
-  const blocked = blockedBy(start);
+export function rollingOptions(avoid, opts, catalog, start = Array.isArray(avoid) ? avoid[0] : avoid) {
+  const blocked = blockedBy(avoid);
   return catalog.filter(({ v }) => v.rolling && !v.estimatedFrom && !blocked(v) && passes(v, start, opts)).map(({ v }) => v);
 }
 
@@ -193,14 +203,14 @@ function eventLine(v) {
   return bits.length ? `<p class="pl-sub">${esc(bits.join(" · "))}</p>` : "";
 }
 
-export function optionRow(o, hidden = false) {
+export function optionRow(o, hidden = false, choose = null) {
   const v = o.v;
   const est = v.estimatedFrom ? `<span class="sr-only"> (estimated from ${esc(v.estimatedFrom.title)})</span>` : "";
   const round = v.rounds.length > 1 ? ` · round ${o.r.n}` : "";
-  return `<li class="pl-opt" data-id="${esc(v.id)}" data-at="${o.at}"${hidden ? " hidden" : ""}>
+  return `<li class="pl-opt${choose?.chosen ? " is-chosen" : ""}" data-id="${esc(v.id)}" data-at="${o.at}"${hidden ? " hidden" : ""}>
     <div class="pl-when"><time class="pl-date" datetime="${new Date(o.at).toISOString()}">${esc(fmtDay(o.at))}</time><span class="pl-time">${esc(fmtTime(o.at))}</span><span class="pl-time">${KIND[o.kind]}${round}</span></div>
     <div class="pl-main"><a class="pl-name" href="${venueHref(v)}">${esc(title(v))}</a>${est}${badges(v)}${eventLine(v)}</div>
-    ${slackOf(o.slack)}
+    <div class="pl-side">${slackOf(o.slack)}${choose ? `<button type="button" class="btn-sm pl-choose" aria-pressed="${choose.chosen}" data-level="${choose.level}" data-id="${esc(v.id)}" data-r="${o.r.n}" data-after="${choose.after}">${choose.chosen ? "In your plan" : "Plan next"}<span class="sr-only">: ${esc(title(v))}</span></button>` : ""}</div>
   </li>`;
 }
 
@@ -221,47 +231,139 @@ function startCard(v, r) {
   </div>`;
 }
 
-export function planHTML(v, r, opts, catalog, now) {
-  const steps = [];
-  const counts = [];
+/* ------------------------------------------------------------------ plans */
+export const MAX_VENUES = 3; // the submission plus two fallbacks
+const DECISION = { early: "early reject", notify: "notification" };
+
+// Rebuild a plan from wanted steps, keeping each step only while it is still a
+// valid option (filters or dates may have changed since the link was made).
+export function resolvePlan(v, r, wanted, opts, catalog, now) {
+  const path = [{ v, r }];
+  for (const w of wanted) {
+    if (path.length >= MAX_VENUES) break;
+    const prev = path[path.length - 1];
+    const d = decisionsOf(prev.r).find((x) => x.key === w.after);
+    if (!d || d.at < now) break;
+    const hit = optionsAfter(d.at, v, opts, catalog, now, path.map((p) => p.v))
+      .find((o) => o.v.id === w.id && String(o.r.n) === String(w.r));
+    if (!hit) break;
+    path.push({ v: hit.v, r: hit.r, after: w.after, at: hit.at, kind: hit.kind, decision: d });
+  }
+  return path;
+}
+
+function stepsHTML(level, path, ctx) {
+  const { opts, catalog, now, ns } = ctx;
+  const { v, r } = path[level];
+  const root = path[0].v;
+  const chosen = path[level + 1];
+  const canChoose = level < MAX_VENUES - 1;
+  const steps = [], counts = [];
   for (const d of decisionsOf(r)) {
-    const head = `<h2 class="pl-h2"><span class="pl-k">${d.label}</span> <time datetime="${d.date}">${esc(fmtDate(d.date))}</time></h2>`;
+    const head = `<h3 class="pl-h2"><span class="pl-k">${d.label}</span> <time datetime="${d.date}">${esc(fmtDate(d.date))}</time></h3>`;
     if (d.at < now) {
       steps.push(`<li class="pl-step is-past" data-k="${d.key}">${head}<p class="pl-step-sub">This decision has already been made.</p></li>`);
       continue;
     }
-    const opt = optionsAfter(d.at, v, opts, catalog, now);
-    counts.push(`${opt.length} after ${d.key === "early" ? "early reject" : "notification"}`);
+    const opt = optionsAfter(d.at, root, opts, catalog, now, path.slice(0, level + 1).map((p) => p.v));
+    counts.push(`${opt.length} after ${DECISION[d.key]}`);
     const from = fmtDate(new Date(d.at + opts.buffer * DAY).toISOString().slice(0, 10));
     const to = fmtDate(new Date(d.at + opts.horizon * MONTH).toISOString().slice(0, 10));
     const sub = `<p class="pl-step-sub">${opt.length} ${opt.length === 1 ? "venue" : "venues"} with a deadline between ${esc(from)} and ${esc(to)}</p>`;
-    const listId = `pl-list-${d.key}`;
+    const listId = `${ns}-list-${level}-${d.key}`;
+    const isChosen = (o) => chosen && chosen.after === d.key && chosen.v.id === o.v.id && chosen.r.n === o.r.n;
+    const rows = opt.map((o, i) => optionRow(o, i >= SHOW && !isChosen(o), canChoose ? { level, after: d.key, chosen: isChosen(o) } : null));
     const more = opt.length > SHOW
       ? `<button type="button" class="btn-sm pl-more" aria-expanded="false" aria-controls="${listId}">Show all ${opt.length}</button>`
       : "";
     const list = opt.length
-      ? `<ul class="pl-opts" id="${listId}">${opt.map((o, i) => optionRow(o, i >= SHOW)).join("")}</ul>${more}`
+      ? `<ul class="pl-opts" id="${listId}">${rows.join("")}</ul>${more}`
       : `<p class="empty pl-empty">No matching venue has a deadline in this window. Try looking further ahead, or loosen the filters.</p>`;
     steps.push(`<li class="pl-step" data-k="${d.key}">${head}${sub}${list}</li>`);
   }
   if (!decisionsOf(r).length) {
-    steps.push(`<li class="pl-step" data-k="notify"><h2 class="pl-h2"><span class="pl-k">If rejected</span></h2><p class="pl-step-sub">This venue hasn't announced a notification date yet, so the planner can't place the decision. Check back once it is listed.</p></li>`);
+    steps.push(`<li class="pl-step" data-k="notify"><h3 class="pl-h2"><span class="pl-k">If rejected</span></h3><p class="pl-step-sub">${esc(title(v))} hasn't announced a notification date yet, so the planner can't place the decision.</p></li>`);
   }
-  steps.push(`<li class="pl-step" data-k="accepted"><h2 class="pl-h2"><span class="pl-k">If accepted</span>${v.event ? ` <time datetime="${v.event.start}">${esc(v.event.label)}</time>` : ""}</h2><p class="pl-step-sub">${v.event ? `Present it at ${esc(title(v))}${v.place ? ` in ${esc(v.place)}` : ""}.` : "Event dates are not listed yet."}</p></li>`);
+  steps.push(`<li class="pl-step" data-k="accepted"><h3 class="pl-h2"><span class="pl-k">If accepted</span>${v.event ? ` <time datetime="${v.event.start}">${esc(v.event.label)}</time>` : ""}</h3><p class="pl-step-sub">${v.event ? `Present it at ${esc(title(v))}${v.place ? ` in ${esc(v.place)}` : ""}.` : "Event dates are not listed yet."}</p></li>`);
+  return { html: `<ol class="pl-steps">${steps.join("")}</ol>`, counts };
+}
 
-  const rolling = rollingOptions(v, opts, catalog);
-  const roll = rolling.length
-    ? `<section class="pl-rolling" aria-labelledby="pl-roll-h"><h2 class="pl-h2" id="pl-roll-h"><span class="pl-k">Open all year</span></h2><p class="pl-step-sub">Journals that take submissions at any time.</p><ul class="pl-roll">${rolling.map((j) => `<li><a href="${venueHref(j)}">${esc(j.name)}</a> <span class="pl-sub-inline">${esc(j.description || "")}</span></li>`).join("")}</ul></section>`
-    : "";
+function chainHTML(path, ns) {
+  const items = [];
+  path.forEach((p, i) => {
+    const o = roundOpen(p.r);
+    const est = p.v.estimatedFrom ? ` <span class="b b-status">Estimated</span>` : "";
+    if (o) items.push(`<li data-k="submit"><time class="pl-chain-d" datetime="${new Date(o.at).toISOString()}">${esc(fmtDay(o.at))}</time><span>Submit to <a href="${venueHref(p.v)}">${esc(title(p.v))}</a> (${KIND[o.kind].toLowerCase()}${p.v.rounds.length > 1 ? `, round ${p.r.n}` : ""})${est}</span></li>`);
+    const next = path[i + 1];
+    const d = next ? next.decision : decisionsOf(p.r).slice(-1)[0];
+    if (d) items.push(`<li data-k="decision"><time class="pl-chain-d" datetime="${d.date}">${esc(fmtDate(d.date))}</time><span>${esc(title(p.v))} ${d.key === "early" ? "early reject" : "notification"}${next ? ": if rejected, go on to the next venue" : ""}</span></li>`);
+    if (!next && p.v.event) items.push(`<li data-k="event"><time class="pl-chain-d" datetime="${p.v.event.start}">${esc(p.v.event.label)}</time><span>If accepted, ${esc(title(p.v))}${p.v.place ? ` in ${esc(p.v.place)}` : ""}</span></li>`);
+  });
+  return `<section class="pl-plan" aria-labelledby="${ns}-plan-h">
+    <div class="pl-plan-head"><h2 class="pl-h2" id="${ns}-plan-h" tabindex="-1"><span class="pl-k">Your plan</span></h2>
+      <div class="pl-plan-actions">
+        <button type="button" class="btn-sm" data-act="ics"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download plan (.ics)</button>
+        <button type="button" class="btn-sm" data-act="copy"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg>Copy link</button>
+        <button type="button" class="btn-sm" data-act="clear">Clear plan</button>
+      </div></div>
+    <ol class="pl-chain">${items.join("")}</ol>
+  </section>`;
+}
 
-  return {
-    html: `<section class="pl-start" aria-labelledby="pl-start-h"><h2 class="pl-h2" id="pl-start-h"><span class="pl-k">Your submission</span></h2>${startCard(v, r)}</section>
-      <ol class="pl-steps">${steps.join("")}</ol>${roll}`,
-    summary: counts.join(", "),
-  };
+export function planHTML(path, ctx) {
+  const { ns } = ctx;
+  const { v, r } = path[0];
+  const parts = [];
+  if (path.length > 1) parts.push(chainHTML(path, ns));
+  const s0 = stepsHTML(0, path, ctx);
+  parts.push(`<section class="pl-start" aria-labelledby="${ns}-start-h"><h2 class="pl-h2" id="${ns}-start-h"><span class="pl-k">Your submission</span></h2>${startCard(v, r)}</section>${s0.html}`);
+  for (let i = 1; i < path.length; i++) {
+    const p = path[i], prev = path[i - 1];
+    const o = roundOpen(p.r);
+    parts.push(`<section class="pl-level" aria-labelledby="${ns}-level-${i}-h">
+      <h2 class="pl-h2 pl-level-h" id="${ns}-level-${i}-h" tabindex="-1"><span class="pl-k">Then: ${esc(title(p.v))}</span></h2>
+      <p class="pl-step-sub">If ${esc(title(prev.v))} rejects it at ${DECISION[p.after]}, submit to ${esc(title(p.v))} by ${esc(fmtDay(o.at))}.</p>
+      ${startCard(p.v, p.r)}${stepsHTML(i, path, ctx).html}
+    </section>`);
+  }
+  const rolling = rollingOptions(path.map((x) => x.v), ctx.opts, ctx.catalog, v);
+  if (rolling.length) {
+    parts.push(`<section class="pl-rolling" aria-labelledby="${ns}-roll-h"><h2 class="pl-h2" id="${ns}-roll-h"><span class="pl-k">Open all year</span></h2><p class="pl-step-sub">Journals that take submissions at any time.</p><ul class="pl-roll">${rolling.map((j) => `<li><a href="${venueHref(j)}">${esc(j.name)}</a> <span class="pl-sub-inline">${esc(j.description || "")}</span></li>`).join("")}</ul></section>`);
+  }
+  return { html: parts.join(""), summary: s0.counts.join(", ") };
+}
+
+/* ------------------------------------------------------- calendar export */
+const PLAN_KINDS = ["abstract", "paper", "early_reject", "notification"];
+// Submission and decision milestones of one venue round, for the plan's .ics.
+// Real venues keep their published UIDs, so the file and the site's feeds
+// update the same events. Estimated venues get their own UIDs.
+export function planMilestones(v, r) {
+  if (!v.estimatedFrom) return v.milestones.filter((m) => m.round === r.n && PLAN_KINDS.includes(m.kind));
+  const src = v.estimatedFrom;
+  const base = `${src.id}-next`;
+  const note = `Estimated from ${src.title}: the same date a year later. Check the call for papers when it is out.\nDetails: ${SITE}/venue/${src.id}/`;
+  const out = [];
+  for (const kind of PLAN_KINDS) {
+    const x = r[kind];
+    if (!x) continue;
+    const m = { kind, round: r.n, uid: `${base}-${kind}-r${r.n}@mpc-deadlines.github.io`, summary: `${v.title} · ${KIND_LABEL[kind]} (estimated)`, description: note };
+    if (x.utc) m.utc = x.utc; else { m.start = x.date; m.end = x.date; }
+    out.push(m);
+  }
+  return out;
+}
+export function planICS(path) {
+  const venues = path.map(({ v, r }) => ({ ...v, url: `${SITE}/venue/${(v.estimatedFrom || v).id}/`, expected: v.estimatedFrom ? "EST" : v.expected, milestones: planMilestones(v, r) }));
+  return buildICS(venues, { kinds: PLAN_KINDS, name: `Plan: ${path.map((p) => title(p.v)).join(" → ")}` });
 }
 
 /* ------------------------------------------------------------------- page */
+const parsePlan = (s) => (s || "").split(",").filter(Boolean).map((x) => {
+  const [id, r, after] = x.split(":");
+  return { id, r, after };
+}).filter((w) => w.id && w.r && (w.after === "early" || w.after === "notify"));
+
 async function main() {
   const root = $("[data-planner]");
   if (!root) return;
@@ -310,6 +412,8 @@ async function main() {
     $$("input[name=types]").forEach((i) => { i.checked = ts.includes(i.value); });
   }
   if (p.get("related") === "0") $("#pl-related").checked = false;
+  let wanted = parsePlan(p.get("plan"));
+  let path = [];
 
   const fillRounds = (keep) => {
     const v = byId.get(sel.value);
@@ -339,37 +443,77 @@ async function main() {
     if (opts.core) q.set("core", opts.core);
     if (opts.types.join(",") !== DEFAULT_TYPES.join(",")) q.set("types", opts.types.join(","));
     if (!opts.related) q.set("related", "0");
-    const qs = q.toString().replace(/%2C/g, ",");
+    if (wanted.length) q.set("plan", wanted.map((w) => `${w.id}:${w.r}:${w.after}`).join(","));
+    const qs = q.toString().replace(/%2C/g, ",").replace(/%3A/g, ":").replace(/%7E/g, "~");
     history.replaceState(null, "", `${location.pathname}${qs ? `?${qs}` : ""}`);
   };
 
   const render = (announce) => {
     const opts = readOpts();
-    writeURL(opts);
     const v = byId.get(sel.value);
     if (!v) {
+      wanted = []; path = [];
+      writeURL(opts);
       out.innerHTML = `<p class="empty">Choose a venue to see your options.</p>`;
       return;
     }
     const r = (!rwrap.hidden && v.rounds.find((x) => String(x.n) === rsel.value)) || v.rounds.find((x) => plannable(x, now())) || v.rounds[0];
     if (!r) { out.innerHTML = `<p class="empty">${esc(title(v))} has no deadlines listed.</p>`; return; }
-    const { html, summary } = planHTML(v, r, opts, catalog, now());
+    path = resolvePlan(v, r, wanted, opts, catalog, now());
+    wanted = path.slice(1).map((x) => ({ id: x.v.id, r: String(x.r.n), after: x.after }));
+    writeURL(opts);
+    const { html, summary } = planHTML(path, { opts, catalog, now: now(), ns: "pl" });
     out.innerHTML = html;
     if (announce) live.textContent = `Plan for ${title(v)}${summary ? `: ${summary}` : ""}.`;
   };
 
-  sel.addEventListener("change", () => { fillRounds(); render(true); });
-  form.addEventListener("change", (e) => { if (e.target !== sel) render(true); });
+  sel.addEventListener("change", () => { wanted = []; fillRounds(); render(true); });
+  form.addEventListener("change", (e) => {
+    if (e.target === sel) return;
+    if (e.target === rsel) wanted = [];
+    render(true);
+  });
   form.addEventListener("submit", (e) => e.preventDefault());
-  out.addEventListener("click", (e) => {
-    const btn = e.target.closest(".pl-more");
-    if (!btn) return;
-    const list = document.getElementById(btn.getAttribute("aria-controls"));
-    const open = btn.getAttribute("aria-expanded") !== "true";
-    $$(".pl-opt", list).forEach((li, i) => { if (i >= SHOW) li.hidden = !open; });
-    btn.setAttribute("aria-expanded", String(open));
-    btn.textContent = open ? "Show fewer" : `Show all ${list.children.length}`;
-    if (open) $$(".pl-opt", list)[SHOW]?.querySelector("a")?.focus();
+  out.addEventListener("click", async (e) => {
+    const more = e.target.closest(".pl-more");
+    if (more) {
+      const list = document.getElementById(more.getAttribute("aria-controls"));
+      const open = more.getAttribute("aria-expanded") !== "true";
+      $$(".pl-opt", list).forEach((li, i) => { if (i >= SHOW && li.querySelector(".pl-choose")?.getAttribute("aria-pressed") !== "true") li.hidden = !open; });
+      more.setAttribute("aria-expanded", String(open));
+      more.textContent = open ? "Show fewer" : `Show all ${list.children.length}`;
+      if (open) $$(".pl-opt", list)[SHOW]?.querySelector("a")?.focus();
+      return;
+    }
+    const pick = e.target.closest(".pl-choose");
+    if (pick) {
+      const level = Number(pick.dataset.level);
+      const on = pick.getAttribute("aria-pressed") !== "true";
+      wanted = wanted.slice(0, level);
+      if (on) wanted.push({ id: pick.dataset.id, r: pick.dataset.r, after: pick.dataset.after });
+      render(false);
+      const name = byId.get(pick.dataset.id)?.title || catalog.find((c) => c.v.id === pick.dataset.id)?.v.title || "";
+      live.textContent = on ? `${name} added to your plan.` : `${name} removed from your plan.`;
+      if (on) $(`#pl-level-${level + 1}-h`)?.focus();
+      else $(`.pl-choose[data-level="${level}"][data-after="${pick.dataset.after}"][data-id="${CSS.escape(pick.dataset.id)}"]`)?.focus();
+      return;
+    }
+    const act = e.target.closest("[data-act]")?.dataset.act;
+    if (act === "clear") {
+      wanted = [];
+      render(false);
+      live.textContent = "Plan cleared.";
+      $("#pl-start-h")?.scrollIntoView({ block: "start" });
+      sel.focus();
+    } else if (act === "copy") {
+      try { await navigator.clipboard.writeText(location.href); live.textContent = "Link to this plan copied."; } catch { live.textContent = "Couldn't copy the link."; }
+    } else if (act === "ics") {
+      const blob = new Blob([planICS(path)], { type: "text/calendar;charset=utf-8" });
+      const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: `plan-${path[0].v.id}.ics` });
+      document.body.append(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      live.textContent = "Plan calendar downloaded.";
+    }
   });
   document.addEventListener("mpc:tzchange", () => render(false));
   render(false);
