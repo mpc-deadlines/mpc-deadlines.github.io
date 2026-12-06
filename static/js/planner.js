@@ -254,10 +254,11 @@ export function resolvePlan(v, r, wanted, opts, catalog, now) {
 
 function stepsHTML(level, path, ctx) {
   const { opts, catalog, now, ns } = ctx;
+  const show = ctx.show || SHOW;
   const { v, r } = path[level];
   const root = path[0].v;
   const chosen = path[level + 1];
-  const canChoose = level < MAX_VENUES - 1;
+  const canChoose = !ctx.compare && level < MAX_VENUES - 1;
   const steps = [], counts = [];
   for (const d of decisionsOf(r)) {
     const head = `<h3 class="pl-h2"><span class="pl-k">${d.label}</span> <time datetime="${d.date}">${esc(fmtDate(d.date))}</time></h3>`;
@@ -272,12 +273,12 @@ function stepsHTML(level, path, ctx) {
     const sub = `<p class="pl-step-sub">${opt.length} ${opt.length === 1 ? "venue" : "venues"} with a deadline between ${esc(from)} and ${esc(to)}</p>`;
     const listId = `${ns}-list-${level}-${d.key}`;
     const isChosen = (o) => chosen && chosen.after === d.key && chosen.v.id === o.v.id && chosen.r.n === o.r.n;
-    const rows = opt.map((o, i) => optionRow(o, i >= SHOW && !isChosen(o), canChoose ? { level, after: d.key, chosen: isChosen(o) } : null));
-    const more = opt.length > SHOW
+    const rows = opt.map((o, i) => optionRow(o, i >= show && !isChosen(o), canChoose ? { level, after: d.key, chosen: isChosen(o) } : null));
+    const more = opt.length > show
       ? `<button type="button" class="btn-sm pl-more" aria-expanded="false" aria-controls="${listId}">Show all ${opt.length}</button>`
       : "";
     const list = opt.length
-      ? `<ul class="pl-opts" id="${listId}">${rows.join("")}</ul>${more}`
+      ? `<ul class="pl-opts" id="${listId}" data-show="${show}">${rows.join("")}</ul>${more}`
       : `<p class="empty pl-empty">No matching venue has a deadline in this window. Try looking further ahead, or loosen the filters.</p>`;
     steps.push(`<li class="pl-step" data-k="${d.key}">${head}${sub}${list}</li>`);
   }
@@ -357,6 +358,76 @@ export function planICS(path) {
   const venues = path.map(({ v, r }) => ({ ...v, url: `${SITE}/venue/${(v.estimatedFrom || v).id}/`, expected: v.estimatedFrom ? "EST" : v.expected, milestones: planMilestones(v, r) }));
   return buildICS(venues, { kinds: PLAN_KINDS, name: `Plan: ${path.map((p) => title(p.v)).join(" → ")}` });
 }
+/* ---------------------------------------------------------------- compare */
+export const COMPARE_SHOW = 5; // options shown per decision in each column
+
+// What one side of a comparison offers: its decisions and the options after each.
+export function sideOf(v, r, ctx) {
+  const decisions = decisionsOf(r).map((d) => ({
+    ...d,
+    opts: d.at < ctx.now ? null : optionsAfter(d.at, v, ctx.opts, ctx.catalog, ctx.now),
+  }));
+  return { v, r, decisions };
+}
+
+// Series open after the notification of both sides.
+export function sharedAfter(a, b) {
+  const keys = (s) => new Set((s.decisions.find((d) => d.key === "notify")?.opts || []).map((o) => seriesKey(o.v)));
+  const ka = keys(a), kb = keys(b);
+  return [...ka].filter((k) => kb.has(k)).length;
+}
+
+function glanceHTML(a, b, ns) {
+  const cell = (s, f) => `<td>${f(s)}</td>`;
+  const dash = `<span class="pl-none">None</span>`;
+  const sub = (s) => { const o = roundOpen(s.r); return o ? `<time datetime="${new Date(o.at).toISOString()}">${esc(fmtDay(o.at))}</time> <span class="pl-cmp-k">${KIND[o.kind].toLowerCase()}</span>` : dash; };
+  const dec = (key) => (s) => { const d = s.decisions.find((x) => x.key === key); return d ? `<time datetime="${d.date}">${esc(fmtDate(d.date))}</time>` : dash; };
+  const count = (key) => (s) => {
+    const d = s.decisions.find((x) => x.key === key);
+    if (!d) return dash;
+    if (!d.opts) return `<span class="pl-none">Already made</span>`;
+    return `<b class="pl-cmp-n">${d.opts.length}</b> ${d.opts.length === 1 ? "venue" : "venues"}`;
+  };
+  const first = (s) => {
+    const o = s.decisions.find((x) => x.key === "notify")?.opts?.[0];
+    return o ? `<a href="${venueHref(o.v)}">${esc(title(o.v))}</a><br><time datetime="${new Date(o.at).toISOString()}">${esc(fmtDay(o.at))}</time>` : dash;
+  };
+  const ev = (s) => (s.v.event ? `${esc(s.v.event.label)}${s.v.place ? `<br><span class="pl-cmp-k">${esc(s.v.place)}</span>` : ""}` : dash);
+  const rows = [
+    ["Submit by", sub],
+    ["Early reject", dec("early")],
+    ["Notification", dec("notify")],
+    ["Event", ev],
+    ["Options after early reject", count("early")],
+    ["Options after notification", count("notify")],
+    ["Soonest option after notification", first],
+  ];
+  const shared = sharedAfter(a, b);
+  return `<section class="pl-glance" aria-labelledby="${ns}-glance-h">
+    <h2 class="pl-h2" id="${ns}-glance-h"><span class="pl-k">At a glance</span></h2>
+    <div class="pl-table-wrap"><table class="pl-cmp">
+      <thead><tr><td></td><th scope="col">${esc(title(a.v))}${a.v.rounds.length > 1 ? ` <span class="pl-round">Round ${a.r.n}</span>` : ""}</th><th scope="col">${esc(title(b.v))}${b.v.rounds.length > 1 ? ` <span class="pl-round">Round ${b.r.n}</span>` : ""}</th></tr></thead>
+      <tbody>${rows.map(([h, f]) => `<tr><th scope="row">${h}</th>${cell(a, f)}${cell(b, f)}</tr>`).join("")}</tbody>
+    </table></div>
+    <p class="pl-step-sub">${shared} ${shared === 1 ? "venue is" : "venues are"} open after both notifications.</p>
+  </section>`;
+}
+
+export function compareHTML(a, b, ctx) {
+  const A = sideOf(a.v, a.r, ctx), B = sideOf(b.v, b.r, ctx);
+  const col = (s, ns) => {
+    const c = { ...ctx, ns, compare: true, show: COMPARE_SHOW };
+    return `<section class="pl-col" aria-labelledby="${ns}-start-h">
+      <h2 class="pl-h2" id="${ns}-start-h"><span class="pl-k">If you submit to ${esc(title(s.v))}</span></h2>
+      ${startCard(s.v, s.r)}${stepsHTML(0, [{ v: s.v, r: s.r }], c).html}
+    </section>`;
+  };
+  const n = (s) => s.decisions.find((d) => d.key === "notify")?.opts?.length ?? 0;
+  return {
+    html: `${glanceHTML(A, B, "plc")}<p class="pl-note pl-cmp-note">${ctx.hasPlan ? "Your plan is kept. Remove the comparison to see it again." : "Plans are built from one venue. Remove the comparison to plan what comes next."}</p><div class="pl-compare">${col(A, "pla")}${col(B, "plb")}</div>`,
+    summary: `Comparing ${title(a.v)} and ${title(b.v)}: ${n(A)} and ${n(B)} options after notification`,
+  };
+}
 
 /* ------------------------------------------------------------------- page */
 const parsePlan = (s) => (s || "").split(",").filter(Boolean).map((x) => {
@@ -369,6 +440,7 @@ async function main() {
   if (!root) return;
   const out = $("#pl-out"), live = $("#pl-live");
   const sel = $("#pl-venue"), rsel = $("#pl-round"), rwrap = $("#pl-round-wrap");
+  const vsel = $("#pl-vs"), vrsel = $("#pl-vs-round"), vrwrap = $("#pl-vs-round-wrap");
   const form = $("#pl-form");
 
   let data;
@@ -392,18 +464,21 @@ async function main() {
   const review = venues.filter((v) => !v.rolling && nextOpen(v) === Infinity && nextNote(v) < Infinity).sort((a, b) => nextNote(a) - nextNote(b));
   const optHTML = (v, when) => `<option value="${esc(v.id)}">${esc(title(v))} · ${esc(when)}</option>`;
   const short = (ms) => new Date(ms).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
-  sel.insertAdjacentHTML("beforeend",
+  const groups =
     `<optgroup label="Deadline ahead">${ahead.map((v) => optHTML(v, `due ${short(nextOpen(v))}`)).join("")}</optgroup>` +
-    (review.length ? `<optgroup label="Under review now">${review.map((v) => optHTML(v, `decision ${short(nextNote(v))}`)).join("")}</optgroup>` : ""));
+    (review.length ? `<optgroup label="Under review now">${review.map((v) => optHTML(v, `decision ${short(nextNote(v))}`)).join("")}</optgroup>` : "");
+  sel.insertAdjacentHTML("beforeend", groups);
+  vsel.insertAdjacentHTML("beforeend", groups);
 
   // State from the URL.
   const p = new URLSearchParams(location.search);
-  const want = p.get("v");
-  if (want && byId.has(want) && !sel.querySelector(`option[value="${CSS.escape(want)}"]`)) {
-    const v = byId.get(want);
-    sel.insertAdjacentHTML("beforeend", `<optgroup label="Closed">${optHTML(v, "closed")}</optgroup>`);
-  }
-  if (want && byId.has(want)) sel.value = want;
+  const pick = (s, want) => {
+    if (!want || !byId.has(want)) return;
+    if (!s.querySelector(`option[value="${CSS.escape(want)}"]`)) s.insertAdjacentHTML("beforeend", `<optgroup label="Closed">${optHTML(byId.get(want), "closed")}</optgroup>`);
+    s.value = want;
+  };
+  pick(sel, p.get("v"));
+  pick(vsel, p.get("vs"));
   if (p.get("buffer")) $("#pl-buffer").value = p.get("buffer");
   if (p.get("horizon")) $("#pl-horizon").value = p.get("horizon");
   if (p.get("core") !== null) $("#pl-core").value = p.get("core") || "";
@@ -415,8 +490,8 @@ async function main() {
   let wanted = parsePlan(p.get("plan"));
   let path = [];
 
-  const fillRounds = (keep) => {
-    const v = byId.get(sel.value);
+  const fillRounds = (keep, s = sel, rsel = $("#pl-round"), rwrap = $("#pl-round-wrap")) => {
+    const v = byId.get(s.value);
     if (!v || v.rounds.length < 2) { rwrap.hidden = true; rsel.innerHTML = ""; return; }
     const t = now();
     const rounds = v.rounds.filter((r) => plannable(r, t));
@@ -426,6 +501,8 @@ async function main() {
     rwrap.hidden = false;
   };
   fillRounds(p.get("r"));
+  const fillVsRounds = (keep) => fillRounds(keep, vsel, vrsel, vrwrap);
+  fillVsRounds(p.get("vsr"));
 
   const readOpts = () => ({
     buffer: Number($("#pl-buffer").value) || 14,
@@ -443,6 +520,10 @@ async function main() {
     if (opts.core) q.set("core", opts.core);
     if (opts.types.join(",") !== DEFAULT_TYPES.join(",")) q.set("types", opts.types.join(","));
     if (!opts.related) q.set("related", "0");
+    if (vsel.value) {
+      q.set("vs", vsel.value);
+      if (!vrwrap.hidden && vrsel.value) q.set("vsr", vrsel.value);
+    }
     if (wanted.length) q.set("plan", wanted.map((w) => `${w.id}:${w.r}:${w.after}`).join(","));
     const qs = q.toString().replace(/%2C/g, ",").replace(/%3A/g, ":").replace(/%7E/g, "~");
     history.replaceState(null, "", `${location.pathname}${qs ? `?${qs}` : ""}`);
@@ -457,8 +538,25 @@ async function main() {
       out.innerHTML = `<p class="empty">Choose a venue to see your options.</p>`;
       return;
     }
-    const r = (!rwrap.hidden && v.rounds.find((x) => String(x.n) === rsel.value)) || v.rounds.find((x) => plannable(x, now())) || v.rounds[0];
+    const roundOf = (v, wrap, rs) => (!wrap.hidden && v.rounds.find((x) => String(x.n) === rs.value)) || v.rounds.find((x) => plannable(x, now())) || v.rounds[0];
+    const r = roundOf(v, rwrap, rsel);
     if (!r) { out.innerHTML = `<p class="empty">${esc(title(v))} has no deadlines listed.</p>`; return; }
+    const w = byId.get(vsel.value);
+    if (w) {
+      writeURL(opts);
+      if (w.id === v.id) {
+        out.innerHTML = `<p class="empty">Pick a different venue to compare with.</p>`;
+        if (announce) live.textContent = "Pick a different venue to compare with.";
+        return;
+      }
+      const wr = roundOf(w, vrwrap, vrsel);
+      if (!wr) { out.innerHTML = `<p class="empty">${esc(title(w))} has no deadlines listed.</p>`; return; }
+      path = [{ v, r }];
+      const { html, summary } = compareHTML({ v, r }, { v: w, r: wr }, { opts, catalog, now: now(), hasPlan: wanted.length > 0 });
+      out.innerHTML = html;
+      if (announce) live.textContent = `${summary}.`;
+      return;
+    }
     path = resolvePlan(v, r, wanted, opts, catalog, now());
     wanted = path.slice(1).map((x) => ({ id: x.v.id, r: String(x.r.n), after: x.after }));
     writeURL(opts);
@@ -468,8 +566,9 @@ async function main() {
   };
 
   sel.addEventListener("change", () => { wanted = []; fillRounds(); render(true); });
+  vsel.addEventListener("change", () => { fillVsRounds(); render(true); });
   form.addEventListener("change", (e) => {
-    if (e.target === sel) return;
+    if (e.target === sel || e.target === vsel) return;
     if (e.target === rsel) wanted = [];
     render(true);
   });
@@ -479,10 +578,11 @@ async function main() {
     if (more) {
       const list = document.getElementById(more.getAttribute("aria-controls"));
       const open = more.getAttribute("aria-expanded") !== "true";
-      $$(".pl-opt", list).forEach((li, i) => { if (i >= SHOW && li.querySelector(".pl-choose")?.getAttribute("aria-pressed") !== "true") li.hidden = !open; });
+      const n = Number(list.dataset.show) || SHOW;
+      $$(".pl-opt", list).forEach((li, i) => { if (i >= n && li.querySelector(".pl-choose")?.getAttribute("aria-pressed") !== "true") li.hidden = !open; });
       more.setAttribute("aria-expanded", String(open));
       more.textContent = open ? "Show fewer" : `Show all ${list.children.length}`;
-      if (open) $$(".pl-opt", list)[SHOW]?.querySelector("a")?.focus();
+      if (open) $$(".pl-opt", list)[n]?.querySelector("a")?.focus();
       return;
     }
     const pick = e.target.closest(".pl-choose");

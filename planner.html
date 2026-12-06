@@ -14,7 +14,7 @@ sitemap: true
 
   <header class="pl-head">
     <h1 class="pl-h">Plan a submission</h1>
-    <p class="pl-lead">Pick the venue you are submitting to. The planner lists the venues you can still reach after each decision it makes: early reject, notification, and acceptance.</p>
+    <p class="pl-lead">Pick the venue you are submitting to. The planner lists the venues you can still reach after each decision it makes: early reject, notification, and acceptance. Add a second venue to compare the two side by side.</p>
   </header>
 
   <form class="pl-form" id="pl-form" aria-describedby="pl-form-note">
@@ -27,6 +27,16 @@ sitemap: true
     <div class="pl-field" id="pl-round-wrap" hidden>
       <label class="field-l" for="pl-round">Round</label>
       <select class="field" id="pl-round" name="r"></select>
+    </div>
+    <div class="pl-field pl-field-venue">
+      <label class="field-l" for="pl-vs">Compare with <span class="pl-opt-l">(optional)</span></label>
+      <select class="field" id="pl-vs" name="vs">
+        <option value="">No comparison</option>
+      </select>
+    </div>
+    <div class="pl-field" id="pl-vs-round-wrap" hidden>
+      <label class="field-l" for="pl-vs-round">Round</label>
+      <select class="field" id="pl-vs-round" name="vsr"></select>
     </div>
     <div class="pl-field">
       <label class="field-l" for="pl-buffer">Time to revise</label>
