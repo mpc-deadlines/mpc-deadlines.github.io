@@ -1,0 +1,13 @@
+{%- assign home = '/' | prepend: site.baseurl | prepend: site.url -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": {{ site.title | jsonify }},
+  "alternateName": "MPC Deadlines",
+  "url": {{ home | jsonify }},
+  "description": {{ site.description | jsonify }},
+  "inLanguage": "en",
+  "publisher": { "@type": "Person", "name": {{ site.author | jsonify }}, "url": {{ site.maintainer_url | jsonify }} }
+}
+</script>
