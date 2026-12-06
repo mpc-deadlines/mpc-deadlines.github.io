@@ -1,11 +1,13 @@
 {%- assign v = include.v -%}
+{%- assign h = include.h | default: 3 -%}
+{%- if v.parent -%}{%- assign t = v.title | append: " (" | append: v.type.short | append: " track)" -%}{%- else -%}{%- assign t = v.title -%}{%- endif -%}
 {%- assign nr = v.next_round | default: 0 -%}
 {%- assign next = v.rounds[nr] -%}
 {%- capture edit_url -%}https://github.com/{{ site.github_username }}/{{ site.github_repo }}/issues/new?template=update-deadline.yml&labels=update-deadline&title={{ '[Update] ' | append: v.title | url_encode }}&venue_id={{ v.id | url_encode }}&link={{ v.link | url_encode }}{%- endcapture -%}
 <article class="venue{% if v.expected %} is-expected{% endif %}{% if v.rolling %} is-rolling{% endif %}" id="{{ v.id }}" data-id="{{ v.id }}" aria-labelledby="{{ v.id }}-t">
   <div class="v-select">
     <input type="checkbox" class="js-select" id="sel-{{ v.id }}" value="{{ v.id }}">
-    <label for="sel-{{ v.id }}" class="sr-only">Select {{ v.title }} for calendar export</label>
+    <label for="sel-{{ v.id }}" class="sr-only">Select {{ t }} for calendar export</label>
   </div>
 
   <div class="v-when js-when" aria-hidden="true">
@@ -17,10 +19,10 @@
   </div>
 
   <div class="v-main">
-    <h3 class="v-title" id="{{ v.id }}-t"><a href="{{ v.link }}" target="_blank" rel="noopener">{{ v.name }} <span class="v-year">{{ v.year }}</span></a></h3>
+    <h{{ h }} class="v-title" id="{{ v.id }}-t"><a href="{{ v.link }}" target="_blank" rel="noopener" translate="no">{{ v.name }} <span class="v-year">{{ v.year }}</span></a></h{{ h }}>
     {%- if v.description != "" %}<p class="v-desc">{{ v.description }}</p>{% endif %}
 
-    <ul class="v-badges" aria-label="Classification">
+    <ul class="v-badges" aria-label="Classification" translate="no">
       <li class="b b-type" data-t="{{ v.type.tag }}" title="Publication type: {{ v.type.name }}">{{ v.type.short }}</li>
       {%- if v.core %}
       <li class="b b-core" title="CORE ranking: {{ v.core.name }}"><a href="{{ site.core_portal }}" target="_blank" rel="noopener"><span class="b-k">CORE</span> {{ v.core.short }}</a></li>
@@ -39,8 +41,8 @@
       {%- if v.event_text %}<span class="m-item"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg><span class="sr-only">Event dates: </span>{{ v.event_text }}</span>{% endif -%}
       {%- if v.place %}<span class="m-item"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><a href="{{ v.map_url }}" target="_blank" rel="noopener"><span class="sr-only">Location: </span>{{ v.place }}</a></span>{% endif -%}
       {%- if v.conference %}<span class="m-item">Co-located with {% if v.conference_id %}<a href="#{{ v.conference_id }}" class="js-jump">{{ v.conference }}</a>{% else %}{{ v.conference }}{% endif %}</span>{% endif -%}
-      {%- if v.parent_title %}<span class="m-item">{{ v.type.name | remove: "s" }} track of <a href="#{{ v.parent }}" class="js-jump">{{ v.parent_title }}</a></span>{% endif -%}
-      {%- for c in v.children %}<span class="m-item">Also: <a href="#{{ c.id }}" class="js-jump">{{ c.type | remove: "s" }} track</a></span>{% endfor -%}
+      {%- if v.parent_title %}<span class="m-item">{{ v.parent_label }} <a href="#{{ v.parent }}" class="js-jump">{{ v.parent_title }}</a></span>{% endif -%}
+      {%- for c in v.children %}<span class="m-item">Also: <a href="#{{ c.id }}" class="js-jump">{{ c.label }}</a></span>{% endfor -%}
     </p>
 
     {%- if v.rounds.size > 0 %}
@@ -76,9 +78,9 @@
   </div>
 
   <div class="v-actions">
-    <button type="button" class="btn-icon js-star" aria-pressed="false" data-id="{{ v.id }}"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span class="sr-only">Star {{ v.title }}</span></button>
-    <button type="button" class="btn-sm js-cal" aria-haspopup="dialog" aria-expanded="false" data-id="{{ v.id }}"{% if v.milestones.size == 0 %} disabled{% endif %}><svg class="ic" aria-hidden="true"><use href="#i-cal-plus"/></svg><span class="btn-label">Calendar</span><span class="sr-only"> for {{ v.title }}</span></button>
-    <button type="button" class="btn-sm js-share" aria-haspopup="menu" aria-expanded="false" data-id="{{ v.id }}"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg><span class="btn-label">Share</span><span class="sr-only"> {{ v.title }}</span></button>
-    <a class="btn-icon" href="{{ edit_url }}" target="_blank" rel="noopener" title="Suggest an edit"><svg class="ic" aria-hidden="true"><use href="#i-edit"/></svg><span class="sr-only">Suggest an edit to {{ v.title }}</span></a>
+    <button type="button" class="btn-icon js-star" aria-pressed="false" data-id="{{ v.id }}"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span class="sr-only">Star {{ t }}</span></button>
+    <button type="button" class="btn-sm js-cal" aria-haspopup="dialog" aria-expanded="false" data-id="{{ v.id }}"{% if v.milestones.size == 0 %} disabled{% endif %}><svg class="ic" aria-hidden="true"><use href="#i-cal-plus"/></svg><span class="btn-label">Calendar</span><span class="sr-only"> for {{ t }}</span></button>
+    <button type="button" class="btn-sm js-share" aria-haspopup="menu" aria-expanded="false" data-id="{{ v.id }}"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg><span class="btn-label">Share</span><span class="sr-only"> {{ t }}</span></button>
+    <a class="btn-icon" href="{{ edit_url }}" target="_blank" rel="noopener" title="Suggest an edit"><svg class="ic" aria-hidden="true"><use href="#i-edit"/></svg><span class="sr-only">Suggest an edit to {{ t }}</span></a>
   </div>
 </article>

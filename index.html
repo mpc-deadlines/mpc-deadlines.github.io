@@ -62,9 +62,9 @@ layout: default
         {%- endfor %}
 
         <div class="rail-actions">
-          <button type="button" class="btn" id="clear-filters">Clear filters</button>
+          <button type="button" class="btn" id="clear-filters">Clear Filters</button>
           <button type="button" class="btn" id="open-subscribe" aria-haspopup="dialog"><svg class="ic" aria-hidden="true"><use href="#i-rss"/></svg>Subscribe</button>
-          <button type="button" class="btn" id="export-starred" disabled><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>Export starred</button>
+          <button type="button" class="btn" id="export-starred" disabled><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>Export Starred</button>
         </div>
       </form>
     </details>
@@ -72,7 +72,7 @@ layout: default
 
   <main id="main" class="results" tabindex="-1">
     <div class="toolbar">
-      <p class="summary" id="summary" aria-live="polite"><span id="summary-text">{{ site.data.venue_count }} venues</span></p>
+      <p class="summary" id="summary" tabindex="-1"><span id="summary-text">{{ site.data.venue_count }} venues</span></p>
       <div class="toolbar-ctrls">
         <div class="seg" role="group" aria-label="Sort by">
           <span class="seg-k" aria-hidden="true">Sort</span>
@@ -89,6 +89,7 @@ layout: default
     </div>
 
     <div id="view-list" class="view">
+      <h2 class="sr-only">Upcoming deadlines</h2>
       <div class="list" id="list">
         {%- for v in site.data.venues %}
         {%- if v.sort_key[0] < 2 %}{% include venue.html v=v %}{% endif %}
@@ -129,7 +130,7 @@ layout: default
 <dialog class="dialog" id="subscribe" aria-labelledby="sub-h">
   <form method="dialog" class="dialog-in">
     <div class="dialog-head">
-      <h2 id="sub-h">Subscribe to a calendar feed</h2>
+      <h2 id="sub-h">Subscribe to a Calendar Feed</h2>
       <button class="btn-icon" value="close" aria-label="Close"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
     </div>
     <p class="dialog-p">Subscribed feeds update by themselves (usually within 12–24 hours) when a deadline is added or extended. Events keep stable IDs, so updates never duplicate.</p>
@@ -159,7 +160,7 @@ layout: default
       {%- endfor %}
     </div>
     <details class="howto">
-      <summary>How to subscribe</summary>
+      <summary>How to Subscribe</summary>
       <dl>
         <dt>Google Calendar</dt><dd>Other calendars → <b>+</b> → <b>From URL</b>, then paste the feed URL. Google ignores reminders in subscribed feeds; set notifications on the calendar instead.</dd>
         <dt>Apple Calendar</dt><dd>File → <b>New Calendar Subscription…</b>, paste the URL, and set Auto-refresh to every hour or day. On iPhone, tapping <b>Open</b> subscribes directly.</dd>
@@ -172,16 +173,16 @@ layout: default
 <dialog class="dialog" id="tz-dialog" aria-labelledby="tz-h">
   <form method="dialog" class="dialog-in" id="tz-form">
     <div class="dialog-head">
-      <h2 id="tz-h">Show times in another zone</h2>
+      <h2 id="tz-h">Show Times in Another Zone</h2>
       <button class="btn-icon" value="cancel" aria-label="Close"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
     </div>
     <label for="tz-input" class="field-l">Time zone (IANA name)</label>
-    <input id="tz-input" class="field" list="tz-options" placeholder="e.g. Asia/Kolkata" autocomplete="off" spellcheck="false">
+    <input id="tz-input" name="tz" class="field" list="tz-options" placeholder="e.g. Asia/Kolkata…" autocomplete="off" spellcheck="false">
     <datalist id="tz-options"></datalist>
     <p class="field-err" id="tz-err" hidden>Unknown time zone. Pick one from the list.</p>
     <div class="dialog-foot">
       <button class="btn" value="cancel">Cancel</button>
-      <button class="btn btn-primary" value="ok" id="tz-ok">Use this zone</button>
+      <button class="btn btn-primary" value="ok" id="tz-ok">Use This Zone</button>
     </div>
   </form>
 </dialog>

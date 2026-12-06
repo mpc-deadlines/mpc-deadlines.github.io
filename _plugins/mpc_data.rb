@@ -341,8 +341,10 @@ module MPC
       if v["parent"]
         p = by_id[v["parent"]]
         if p
-          (p["children"] ||= []) << { "id" => v["id"], "title" => v["title"], "type" => v["type"]["name"] }
+          label = v["type"]["tag"] == "PS" ? "Poster track" : v["title"]
+          (p["children"] ||= []) << { "id" => v["id"], "title" => v["title"], "label" => label }
           v["parent_title"] = p["title"]
+          v["parent_label"] = v["type"]["tag"] == "PS" ? "Poster track of" : "Track of"
         else
           errors << "#{v['title']}: parent '#{v['parent']}' does not exist"
         end

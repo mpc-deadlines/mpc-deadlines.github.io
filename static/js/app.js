@@ -436,7 +436,7 @@ function renderTable(now, list) {
       <td>${v.place ? esc(v.place) : "—"}</td>
     </tr>`;
   }).join("");
-  host.innerHTML = `<div class="tbl-wrap"><table class="tbl"><caption class="sr-only">Venues, ${rows.length} rows. Column headers sort.</caption>
+  host.innerHTML = `<h2 class="sr-only">Venues table</h2><div class="tbl-wrap"><table class="tbl"><caption class="sr-only">Venues, ${rows.length} rows. Column headers sort.</caption>
     <thead><tr><th scope="col"><span class="sr-only">Select</span></th>${th("venue", "Venue")}<th scope="col">Type</th>${th("core", "CORE")}${th("next", "Next deadline")}<th scope="col">Left</th>${th("event", "Event")}<th scope="col">Location</th></tr></thead>
     <tbody>${body || `<tr><td colspan="8">No venues match.</td></tr>`}</tbody></table></div>`;
 }
@@ -459,13 +459,17 @@ function renderTimeline(now, list) {
   const months = new Map();
   for (const it of items) {
     const d = new Date(it.at);
-    const key = it.m.utc ? fmt("ymKey").format(d) : it.m.start.slice(0, 7);
+    let key = it.m.start ? it.m.start.slice(0, 7) : null;
+    if (it.m.utc) {
+      const parts = fmt("ymKey").formatToParts(d);
+      key = `${parts.find((x) => x.type === "year").value}-${parts.find((x) => x.type === "month").value}`;
+    }
     if (!months.has(key)) months.set(key, { label: it.m.utc ? fmt("ym").format(d) : new Date(`${it.m.start.slice(0, 7)}-15T12:00:00Z`).toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }), items: [] });
     months.get(key).items.push(it);
   }
   const esc = escapeHTML;
   const html = [...months.values()].map((mo) => `
-    <section class="tl-month" aria-label="${esc(mo.label)}">
+    <div class="tl-month">
       <h3 class="tl-mh">${esc(mo.label)}</h3>
       <ol class="tl-items">${mo.items.map(({ v, m, at }) => {
         let date, s = "";
@@ -487,8 +491,8 @@ function renderTimeline(now, list) {
           <span class="tl-what"><a href="#${v.id}" class="js-jump">${esc(v.title)}</a><span class="tl-k">${KIND_LABEL[m.kind]}${rnd}</span></span>
           ${left}</li>`;
       }).join("")}</ol>
-    </section>`).join("");
-  host.innerHTML = `<div class="tl"><p class="tl-today">Today · ${esc(fmt("day").format(new Date(now)))} · times in ${esc(zoneLabel(new Date(now)))}</p>${html || `<p class="empty">No milestones in the next 13 months match.</p>`}</div>`;
+    </div>`).join("");
+  host.innerHTML = `<div class="tl"><h2 class="sr-only">Timeline of milestones</h2><p class="tl-today">Today · ${esc(fmt("day").format(new Date(now)))} · times in ${esc(zoneLabel(new Date(now)))}</p>${html || `<p class="empty">No milestones in the next 13 months match.</p>`}</div>`;
 }
 
 /* --------------------------------------------------------- apply / counts */
@@ -530,6 +534,7 @@ function applyAll() {
   lastStatus = new Map(venues.map((v) => [v.id, v._st.s]));
 }
 
+let announceT;
 function renderSummary() {
   const up = venues.filter((v) => v._show && v._st.s !== "closed").length;
   const totalUp = venues.filter((v) => v._st.s !== "closed").length;
@@ -539,6 +544,10 @@ function renderSummary() {
     ? `<b>${up}</b> of ${totalUp} open venues${state.past === "hide" ? "" : ` · <b>${arch}</b> in the archive`}`
     : `<b>${up}</b> open venues · <b>${arch}</b> in the archive`;
   $("#summary-text").innerHTML = txt;
+  if (initialised) {
+    clearTimeout(announceT);
+    announceT = setTimeout(() => { $("#status-live").textContent = $("#summary-text").textContent; }, 700);
+  }
   const rc = $("#rail-count");
   if (rc) rc.textContent = filtered ? `${activeCount()} active` : "";
   const bf = $("#bulk-filtered");
@@ -608,7 +617,7 @@ function renderStars() {
   const ex = $("#export-starred");
   if (ex) {
     ex.disabled = starred.size === 0;
-    ex.lastChild.textContent = starred.size ? `Export starred (${starred.size})` : "Export starred";
+    ex.lastChild.textContent = starred.size ? `Export Starred (${starred.size})` : "Export Starred";
   }
 }
 

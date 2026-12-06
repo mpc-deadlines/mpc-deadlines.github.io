@@ -9,7 +9,7 @@ layout: default
     <span aria-current="page">{{ v.title }}</span>
   </nav>
   <div class="list" id="list">
-    {% include venue.html v=v %}
+    {% include venue.html v=v h=1 %}
   </div>
   <p class="venue-page-links">
     <a class="btn" href="{{ '/' | prepend: site.baseurl }}#{{ v.id }}">See it in the full list</a>
