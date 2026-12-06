@@ -1057,8 +1057,42 @@ function tick() {
   }
 }
 
+/* GitHub star count for the intro button. The build writes the count into the
+   page; the browser only asks the API when that number is missing or more than
+   3 days old. Results (and failures) are cached so a visitor on a shared,
+   rate-limited IP (60 unauthenticated requests/hour) doesn't retry every load. */
+async function initStar() {
+  const btn = $("#gh-star");
+  if (!btn) return;
+  const out = btn.querySelector(".gh-count");
+  const show = (n) => {
+    out.textContent = n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/, "")}k` : String(n);
+    out.hidden = false;
+    btn.setAttribute("aria-label", `${btn.dataset.label}, ${n} ${n === 1 ? "star" : "stars"}`);
+  };
+  const now = Date.now();
+  const baked = Number(btn.dataset.stars) || 0;
+  const builtAt = Number(btn.dataset.built) * 1000 || 0;
+  const key = "mpc:stars";
+  const hit = store.get(key, null);
+  const best = Math.max(baked, hit?.n || 0);
+  if (best) show(best);
+  if (baked && now - builtAt < 3 * 86400e3) return;
+  if (hit && now - hit.at < (hit.n ? 6 : 1) * 3600e3) return;
+  try {
+    const res = await fetch(`https://api.github.com/repos/${btn.dataset.repo}`, { headers: { Accept: "application/vnd.github+json" } });
+    const n = res.ok ? (await res.json()).stargazers_count : null;
+    if (typeof n !== "number") throw new Error(String(res.status));
+    store.set(key, { n, at: now });
+    show(n);
+  } catch {
+    store.set(key, { n: hit?.n || 0, at: now }); // back off for an hour
+  }
+}
+
 async function main() {
   initTheme();
+  initStar();
   $$(".venue").forEach((el) => els.set(el.dataset.id, el));
   if (!els.size) return;
   readFilterMeta();

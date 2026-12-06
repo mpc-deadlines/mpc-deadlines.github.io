@@ -144,7 +144,9 @@ button { cursor: pointer; }
 .intro-meta { display: flex; flex-wrap: wrap; gap: 4px 8px; color: var(--ink-3); font-size: 13px; }
 .intro-meta time { font-size: 12.5px; }
 .intro-social { display: flex; gap: 10px; align-items: center; }
-.gh-star { border: 0; overflow: hidden; color-scheme: light; }
+.gh-star { padding-right: 0; }
+.gh-star:not(:has(.gh-count:not([hidden]))) { padding-right: 10px; }
+.gh-count { align-self: stretch; display: inline-flex; align-items: center; margin-left: 4px; padding: 0 9px; border-left: 1px solid var(--line); font: 500 12px var(--mono); color: var(--ink-2); font-variant-numeric: tabular-nums; }
 
 /* ---------- layout ---------- */
 .layout { max-width: var(--maxw); margin: 0 auto; padding: 20px; display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); gap: 28px; align-items: start; }

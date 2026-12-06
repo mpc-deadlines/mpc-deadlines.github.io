@@ -31,6 +31,8 @@ jobs:
       - name: Build preview
         if: github.event.action != 'closed'
         run: bundle exec jekyll build --baseurl "/pr-preview/pr-${{ github.event.number }}"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Deploy or remove preview
         uses: rossjrw/pr-preview-action@v1.8.2

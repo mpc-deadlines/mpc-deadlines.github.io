@@ -24,6 +24,8 @@ jobs:
 
       - name: Build site and calendar feeds
         run: bundle exec jekyll build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Check generated feeds
         run: |
