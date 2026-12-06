@@ -10,8 +10,8 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:federated-machine-learning-international-summer-school-2026-paper@mpc-d
  eadlines.github.io
-DTSTAMP:20261206T111733Z
-SEQUENCE:29942597
+DTSTAMP:20261206T113252Z
+SEQUENCE:29942612
 DTSTART:20260816T115900Z
 DTEND:20260816T115900Z
 SUMMARY:Federated Machine Learning International Summer School 2026 · Pape
@@ -30,8 +30,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:federated-machine-learning-international-summer-school-2026-event@mpc-d
  eadlines.github.io
-DTSTAMP:20261206T111733Z
-SEQUENCE:29942597
+DTSTAMP:20261206T113252Z
+SEQUENCE:29942612
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261028
 SUMMARY:Federated Machine Learning International Summer School 2026

@@ -28,6 +28,12 @@ function initTheme() {
   if (!btn) return;
   const apply = (t) => {
     document.documentElement.dataset.theme = t;
+    // Browser toolbar colour follows the chosen theme, not only the OS setting.
+    const [mLight, mDark] = $$('meta[name="theme-color"]');
+    if (mLight && mDark) {
+      mLight.content = t === "dark" ? "#0e0f12" : "#fbfbfa";
+      mDark.content = t === "light" ? "#fbfbfa" : "#0e0f12";
+    }
     btn.setAttribute("aria-label", `Theme: ${t}. Switch theme`);
     btn.title = `Theme: ${t}`;
     btn.querySelector("use").setAttribute("href", t === "light" ? "#i-sun" : t === "dark" ? "#i-moon" : "#i-auto");
@@ -174,7 +180,7 @@ function readURL() {
   state.sort = p.get("sort") === "event" ? "event" : "deadline";
   state.view = ["table", "timeline"].includes(p.get("view")) ? p.get("view") : "list";
   const tz = p.get("tz");
-  if (tz && (tz === "local" || tz === "AoE" || tz === "UTC" || validTz(tz))) { tzMode = tz; store.set("mpc:tz", tz); }
+  if (tz && (tz === "local" || tz === "AoE" || tz === "UTC" || validTz(tz))) { tzMode = tz; fmtCache.clear(); syncTzSelect(); }
   return [...p.keys()].some((k) => k !== "tz");
 }
 function writeURL() {
@@ -283,7 +289,7 @@ function renderEntry(v, now) {
   const key = `${st.s}|${label}`;
   if (box.dataset.k !== key) {
     box.dataset.k = key;
-    box.innerHTML = `<span class="chip" data-s="${st.s}"><svg class="ic" aria-hidden="true"><use href="#${icon}"/></svg>${label}</span>` +
+    box.innerHTML = `<span class="chip" data-s="${st.s}"><svg class="ic" aria-hidden="true"><use href="#${icon}"/></svg>${escapeHTML(label)}</span>` +
       (st.nx ? `<span class="count" aria-hidden="true"></span><span class="local"></span><span class="sr-only js-sr"></span>` : "");
   }
   if (st.nx) {
@@ -496,7 +502,8 @@ function renderTimeline(now, list) {
         if (m.utc) {
           const d = new Date(m.utc);
           date = `${fmt("day").format(d)} ${fmt("time").format(d)}`;
-          const left = at + (m.kind === "paper" || m.kind === "abstract" ? 59000 : 0) - now;
+          const t = v.rounds?.find((r) => r.n === m.round)?.[m.kind];
+          const left = (t?.utc ? cutoff(t) : at) - now;
           if (left > 0 && left < DAY) s = "due24"; else if (left > 0 && left < 7 * DAY) s = "due7";
         } else {
           const a = new Date(`${m.start}T12:00:00Z`);
@@ -863,6 +870,16 @@ function initSubscribe() {
   dlg.addEventListener("close", () => btn.focus());
 }
 
+function syncTzSelect() {
+  const sel = $("#tz-select");
+  if (!sel) return;
+  let opt = $$("option", sel).find((o) => o.value === tzMode);
+  if (!opt) {
+    opt = new Option(tzMode.replace(/_/g, " "), tzMode);
+    sel.insertBefore(opt, sel.lastElementChild);
+  }
+  sel.value = tzMode;
+}
 function initTz() {
   const sel = $("#tz-select");
   if (!sel) return;
@@ -871,14 +888,7 @@ function initTz() {
   const city = LOCAL_TZ.split("/").pop().replace(/_/g, " ");
   sel.options[0].textContent = innerWidth < 640 ? "Local" : `Local · ${city}`;
   sel.options[0].title = `Local time (${LOCAL_TZ})`;
-  const ensure = () => {
-    let opt = $$("option", sel).find((o) => o.value === tzMode);
-    if (!opt) {
-      opt = new Option(tzMode.replace(/_/g, " "), tzMode);
-      sel.insertBefore(opt, sel.lastElementChild);
-    }
-    sel.value = tzMode;
-  };
+  const ensure = syncTzSelect;
   ensure();
   const dlg = $("#tz-dialog"), input = $("#tz-input"), err = $("#tz-err");
   const set = (mode) => {
@@ -1131,7 +1141,12 @@ async function main() {
   if (onHome) handleHash();
   setInterval(() => {
     if (onHome) tick();
-    else { const now = Date.now(); for (const v of venues) { v._st = statusOf(v, now); renderEntry(v, now); } }
+    else {
+      const now = Date.now();
+      for (const v of venues) { v._st = statusOf(v, now); renderEntry(v, now); }
+      const minute = Math.floor(now / 60000);
+      if (minute !== lastMinute) { lastMinute = minute; renderTimes(); }
+    }
   }, 1000);
   document.addEventListener("visibilitychange", () => { if (!document.hidden && onHome) applyAll(); });
 }

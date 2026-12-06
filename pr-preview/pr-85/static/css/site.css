@@ -128,7 +128,10 @@ button { cursor: pointer; }
 .topbar-in { max-width: var(--maxw); margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; gap: 16px; justify-content: space-between; }
 .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 600; font-size: 15px; letter-spacing: -0.01em; }
 .brand:hover { text-decoration: none; }
-.brand-ic { width: 18px; height: 18px; color: var(--accent); }
+.brand-logo { width: 24px; height: 24px; flex: none; }
+.brand-logo .bl-tile { fill: var(--accent); }
+.brand-logo .bl-mark { stroke: var(--accent-ink); fill: var(--accent-ink); }
+.brand-logo .bl-dots { fill: var(--accent-ink); }
 .topbar-tools { display: flex; align-items: center; gap: 8px; }
 .tz { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 4px 0 10px; border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--surface); color: var(--ink-2); }
 .tz:focus-within { outline: 2px solid var(--focus); outline-offset: 2px; }
@@ -463,7 +466,7 @@ body.has-bulk .toast-region { bottom: 92px; }
 @media (max-width: 640px) {
   body { font-size: 15px; }
   .topbar-in { padding: 8px 12px; gap: 8px; }
-  .brand span { display: none; }
+  .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .topbar-tools .btn-primary span { display: none; }
   .topbar-tools .btn-primary { width: 36px; padding: 0; }
   .tz-select { max-width: 132px; }
