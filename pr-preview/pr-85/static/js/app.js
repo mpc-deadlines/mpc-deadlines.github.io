@@ -1064,11 +1064,14 @@ function tick() {
 async function initStar() {
   const btn = $("#gh-star");
   if (!btn) return;
+  // The accessible name is built from visible text plus sr-only words
+  // ("Star MPC Deadlines Hub on GitHub – 30 stars"), so it contains what sighted
+  // and voice-control users see: "Star 30".
   const out = btn.querySelector(".gh-count");
   const show = (n) => {
-    out.textContent = n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/, "")}k` : String(n);
+    btn.querySelector(".gh-n").textContent = n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/, "")}k` : String(n);
+    btn.querySelector(".gh-unit").textContent = n === 1 ? " star" : " stars";
     out.hidden = false;
-    btn.setAttribute("aria-label", `${btn.dataset.label}, ${n} ${n === 1 ? "star" : "stars"}`);
   };
   const now = Date.now();
   const baked = Number(btn.dataset.stars) || 0;
