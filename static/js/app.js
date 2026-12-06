@@ -506,10 +506,14 @@ function renderTimeline(now, list) {
           const left = (t?.utc ? cutoff(t) : at) - now;
           if (left > 0 && left < DAY) s = "due24"; else if (left > 0 && left < 7 * DAY) s = "due7";
         } else {
+          // "Mon 7 – 11 Dec" within a month, "Wed 30 Sept – 2 Oct" across months.
           const a = new Date(`${m.start}T12:00:00Z`);
-          const opt = { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" };
-          date = a.toLocaleDateString("en-GB", opt);
-          if (m.end !== m.start) date += ` – ${new Date(`${m.end}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" })}`;
+          const dm = { day: "numeric", month: "short", timeZone: "UTC" };
+          const sameMonth = m.end.slice(0, 7) === m.start.slice(0, 7);
+          date = m.end === m.start || !sameMonth
+            ? a.toLocaleDateString("en-GB", { weekday: "short", ...dm })
+            : a.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", timeZone: "UTC" });
+          if (m.end !== m.start) date += ` – ${new Date(`${m.end}T12:00:00Z`).toLocaleDateString("en-GB", dm)}`;
         }
         const left = m.utc && at > now ? `<span class="tl-count">${countdown(at - now)}</span>` : `<span class="tl-count"></span>`;
         const rnd = m.round && v.rounds.length > 1 ? ` R${m.round}` : "";
