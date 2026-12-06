@@ -1,34 +1,70 @@
-# 🚀 MPC Deadlines Hub
+<p align="center">
+  <a href="https://mpc-deadlines.github.io"><img src="static/img/logo.svg" width="72" height="72" alt="MPC Deadlines Hub logo"></a>
+</p>
 
-Welcome to the **MPC Deadlines Hub**, your one-stop destination for keeping track of the latest deadlines for top Multi-Party Computation (MPC) conferences, journals, and workshops! 📅✨
+<h1 align="center">MPC Deadlines Hub</h1>
 
-## 🤔 What is MPC?
+<p align="center">
+  Submission deadlines for cryptography, security and privacy venues, including MPC, FHE and privacy-preserving ML, shown in your time zone.
+</p>
 
-Secure Multi-party Computation (MPC) allows a set of mutually distrusting parties to perform a joint computation over their private inputs while preserving the privacy of their individual inputs. Curious to learn more? Check out this **[MPC overview](https://eprint.iacr.org/2020/300)**! 🔍🔐
+<p align="center">
+  <a href="https://mpc-deadlines.github.io"><strong>mpc-deadlines.github.io</strong></a>
+</p>
 
-## 🚀 Adding/updating a conference
+<p align="center">
+  <a href="https://github.com/mpc-deadlines/mpc-deadlines.github.io/actions/workflows/deploy.yml"><img src="https://github.com/mpc-deadlines/mpc-deadlines.github.io/actions/workflows/deploy.yml/badge.svg" alt="Deploy status"></a>
+  <a href="https://github.com/mpc-deadlines/mpc-deadlines.github.io/actions/workflows/validate.yml"><img src="https://github.com/mpc-deadlines/mpc-deadlines.github.io/actions/workflows/validate.yml/badge.svg" alt="Data validation status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/mpc-deadlines/mpc-deadlines.github.io" alt="MIT licence"></a>
+  <a href="https://github.com/mpc-deadlines/mpc-deadlines.github.io/stargazers"><img src="https://img.shields.io/github/stars/mpc-deadlines/mpc-deadlines.github.io?style=flat" alt="GitHub stars"></a>
+</p>
 
-Want to contribute? Awesome! Here’s how:
+---
 
-* **Easiest:** open an issue with one of the [guided forms](https://github.com/mpc-deadlines/mpc-deadlines.github.io/issues/new/choose) (Add a venue, Update/extend a deadline, Report an error). Every entry on the site also has a ✎ **Suggest an edit** link that opens the update form with the venue already filled in.
-* **Pull request:** edit `_data/conferences.yml` following the [data schema](_data/SCHEMA.md), run `bundle exec ruby scripts/validate.rb`, and send a pull request. 🎉 CI validates the data and posts a preview link.
-* Time zones: write times exactly as the CFP states them and set `timezone:` (`AoE` is the default; use IANA names like `America/Los_Angeles`, or `UTC+7`). No more inverted `Etc/GMT` signs. 🙌
+## Features
 
-💡 **Too lazy to create a pull request?** No worries! Drop a message on our **[Telegram Group](https://t.me/+sm414tMmhGhhNTA0)** 📢, and we’ll update the entries for you! 😎🚀
+- **Live countdowns** to the next action for each venue. If the abstract is due before the paper, the countdown follows the abstract.
+- **Any time zone.** Deadlines are stored as the CFP states them (AoE, UTC offsets or IANA zones) and shown in your local time, AoE, UTC or a zone you pick.
+- **Filters** by research domain, publication type and [CORE](https://portal.core.edu.au/conf-ranks/) rank, plus search, quick filters and sorting by deadline or event date.
+- **List, table and timeline** views. Filters, sort, view and time zone are kept in the URL, so every view can be shared.
+- **Calendar export and subscriptions.** Download an `.ics` for one venue with the milestones you need, or subscribe to a feed that updates when dates change.
+- **Watchlist.** Star venues to keep them at hand and export them in one calendar file.
+- **A page per venue** at `/venue/<id>/`, with every round, rebuttal and notification date.
+- **Accessible.** Keyboard support, screen-reader text for countdowns, WCAG AA contrast, and light and dark themes.
 
-### ✅ Is my entry in scope?
+## Calendar feeds
 
-This page is meant to host academic conferences, journals, workshops, and related event deadlines.
+All feeds are generated at build time from [`_data/conferences.yml`](_data/conferences.yml). Event UIDs are stable, so a date change updates the existing event in your calendar instead of adding a copy.
 
-Ask yourself these questions before adding an entry:
+| Feed | URL |
+|---|---|
+| All deadlines | `https://mpc-deadlines.github.io/calendar/all.ics` |
+| Publication type | `/calendar/type/<conferences \| journals \| workshops \| posters \| schools \| misc>.ics` |
+| Research domain | `/calendar/domain/<theory \| practical \| applied \| ml \| hardware \| sok \| position>.ics` |
+| CORE rank | `/calendar/core/<a-star \| a \| b \| c \| national \| unranked \| not-classified>.ics` |
+| Single venue | `/calendar/venue/<id>.ics` |
 
-- 📝 Is there a "Call For Papers"? A submission link? Formatting guidelines (page limits, style guides, etc.)?
-- 🔐 Does it mention 'secure multi-party computation', 'MPC', or 'privacy-preserving computing' in its topics?
-- 🧐 Is there a peer-review process? Are there named general/program chairs or a program committee?
+The **Subscribe** button on the site has copy buttons and instructions for Google Calendar, Apple Calendar and Outlook. Venue data is also available as JSON at [`/data/venues.json`](https://mpc-deadlines.github.io/data/venues.json).
 
-If you answered **YES** to all of the above, congratulations! Your conference/workshop is a great fit! 🎯
+## Scope
 
-### 🏆 Conference entry record
+The hub lists academic conferences, journals, workshops, poster tracks and schools in cryptography, security and privacy, with a focus on secure multi-party computation (MPC) and related areas such as FHE and privacy-preserving machine learning. An entry should have:
+
+- a published call for papers with a submission process and formatting guidelines;
+- topics that include MPC, privacy-preserving computation or a closely related area;
+- peer review, with named chairs or a programme committee.
+
+New to MPC? [A Pragmatic Introduction to Secure Multi-Party Computation](https://eprint.iacr.org/2020/300) is a good starting point.
+
+## Contributing
+
+Additions and corrections are welcome. Pick whichever route suits you.
+
+1. **Open an issue.** The [issue forms](https://github.com/mpc-deadlines/mpc-deadlines.github.io/issues/new/choose) cover adding a venue, updating or extending a deadline, and reporting an error. Each entry on the site has a **Suggest an edit** link that opens the update form with the venue filled in.
+2. **Send a pull request.** Edit [`_data/conferences.yml`](_data/conferences.yml) following the [data schema](_data/SCHEMA.md), then run the validator. Each pull request is validated in CI and gets a preview link.
+3. **Post in the [Telegram group](https://t.me/+sm414tMmhGhhNTA0).** Share the CFP link and a maintainer, helped by the [bot](bot/README.md), will open the pull request.
+
+### Entry format
 
 ```yaml
 - name: ACM CCS
@@ -52,56 +88,44 @@ If you answered **YES** to all of the above, congratulations! Your conference/wo
   tags: [PRACT, APPLIED, CNF, COREAS]
 ```
 
-📌 Every field, the ordering rules and the time-zone formats are documented in **[`_data/SCHEMA.md`](_data/SCHEMA.md)**. Keep entries alphabetical within their `# section` comment, and quote all dates.
+A few rules:
 
-### 📅 Calendar feeds
+- Write times exactly as the CFP gives them and set `timezone` (`AoE` by default, an IANA name such as `America/Los_Angeles`, or `UTC+7`).
+- Quote every date.
+- Keep entries in alphabetical order within their `# section` comment.
+- The `id` is permanent: it is used for deep links and calendar UIDs.
 
-Everything is generated from `conferences.yml` at build time. Never edit `.ics` files by hand.
+### Tags
 
-* All deadlines: `https://mpc-deadlines.github.io/calendar/all.ics`
-* Per publication type / research domain / CORE rank: `/calendar/type/conferences.ics`, `/calendar/domain/theory.ics`, `/calendar/core/a-star.ics`, …
-* Per venue: `/calendar/venue/<id>.ics`
+Every entry has one publication type (`CNF`, `JRN`, `WK`, `PS`, `CRS`, `MISC`). Conferences, journals, workshops and posters also need at least one research domain (`THEORY`, `PRACT`, `APPLIED`, `PPML`, `HW`, `SOK`, `POS`), and conferences need one CORE rank (`COREAS`, `COREA`, `COREB`, `COREC`, `COREN`, `COREU`, `COREO`). Two status tags cover venues without a CFP yet:
 
-Use **Subscribe** on the site for copy buttons and Google/Apple/Outlook instructions.
+- `EXP`: announced, CFP not out yet. Dates follow the previous edition.
+- `EXPCFP`: event confirmed with dates and location, CFP pending.
 
-### 🛠️ Running locally
+The full list is in [`_data/filters.yml`](_data/filters.yml), and every field, ordering rule and validator check is in [`_data/SCHEMA.md`](_data/SCHEMA.md).
+
+## Running locally
+
+Requires Ruby 3.1 or later and Bundler.
 
 ```bash
 bundle install
-bundle exec ruby scripts/validate.rb   # data checks
+bundle exec ruby scripts/validate.rb   # check the data
 bundle exec jekyll serve               # http://localhost:4000
 ```
 
-### 🏷️ Tags - Shortlisting Made Easy! 🚀
+`jekyll serve` does not reload `_plugins/`, so restart it after changing them.
 
-We use three sets of tags that act as filters to help you quickly find relevant entries. 
+## How it is built
 
-- **First filter**: Research Domain (e.g., THEORY, PRACT, APPLIED, etc.)
-- **Second filter**: Publication Type (e.g., CNF, JRN, WK, PS, etc.)
-- **Third filter**: [CORE](https://portal.core.edu.au/conf-ranks/) Ranking (e.g., COREAS, COREA, COREB, etc.)
+- **Static site.** [Jekyll](https://jekyllrb.com/) with custom plugins in [`_plugins/`](_plugins) that normalise the data, convert time zones, and generate venue pages, calendar feeds and JSON. The browser code is plain JavaScript with no framework or dependencies.
+- **Single source of truth.** All content comes from [`_data/conferences.yml`](_data/conferences.yml).
+- **CI.** [`validate.yml`](.github/workflows/validate.yml) runs the validator, the build and an iCalendar check on every pull request. [`preview.yml`](.github/workflows/preview.yml) publishes a preview for each pull request. [`deploy.yml`](.github/workflows/deploy.yml) publishes `main` to GitHub Pages.
 
-For the full list of tags, check out [`/_data/filters.yml`](https://github.com/mpc-deadlines/mpc-deadlines.github.io/blob/main/_data/filters.yml). 🏷️
+## Acknowledgements
 
-#### 🔥 Special Case: `EXP` Tag
+Maintained by [Ajith Suresh](https://ajithsuresh.github.io/). The first version of this hub was inspired by [sec-deadlines](https://sec-deadlines.github.io). Fonts are [IBM Plex](https://github.com/IBM/plex), under the SIL Open Font License.
 
-For an event that has been **announced** but the Call for Papers is **not yet available**, you can still add an entry! Just make sure to:
-- Include the `EXP` tag.
-- Fill in details based on the **previous year’s** event.
-- This will internally set some of the fields to default placeholder values (e.g., `comment: "CFP yet to be announced"`).
+## Licence
 
-#### 🔥 Special Case: `EXPCFP` Tag
-
-Sometimes, an event is already **confirmed** and has public details like **dates, location, and venue**, but the **CFP hasn't been published yet**. In this case, use the `EXPCFP` tag.
-
-- This is a more specific version of the `EXP` tag.
-- Use `EXPCFP` when the event is definitely happening, but the CFP is **not yet available**.
-- As with `EXP`, base your entry on the most recent available details.
-
-This helps signal to others that the event is expected, even though submission details are still pending. 🔍
-
-🔥 **Let's make MPC deadlines easy to track—together!** 🚀
-
-
-## 🙏 Acknowledgements
-
-Thanks to the amazing **[sec-deadlines](https://sec-deadlines.github.io)** page, which inspired the initial version of this hub. 🙌
+[MIT](LICENSE)
