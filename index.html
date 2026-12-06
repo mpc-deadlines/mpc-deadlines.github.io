@@ -4,16 +4,13 @@ layout: default
 {%- assign f = site.data.filters -%}
 <section class="intro" aria-labelledby="intro-h">
   <div class="intro-in">
-    <h1 id="intro-h" class="intro-h">Submission deadlines for cryptography, security &amp; privacy venues</h1>
+    <h1 id="intro-h" class="intro-h">Submission deadlines for cryptography, security&nbsp;&amp; privacy venues</h1>
     <p class="intro-p">{{ site.tagline }}</p>
     <div class="intro-row">
-      <p class="intro-meta">
-        <span>Last update <time datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: "%-d %B %Y" }}</time></span>
-        <span aria-hidden="true">·</span>
-        <span>{{ site.data.venue_count }} venues</span>
-        <span aria-hidden="true">·</span>
-        <span>To add/update a conference, <a target="_blank" rel="noopener" href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}">send in a pull request</a>, <a target="_blank" rel="noopener" href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}/issues/new/choose">open an issue</a> or ask on <a target="_blank" rel="noopener" href="{{ site.telegram_url }}">Telegram</a>.</span>
-      </p>
+      <div class="intro-meta">
+        <p class="intro-stats"><span>Last update <time datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: "%-d %B %Y" }}</time><span class="sep" aria-hidden="true">·</span></span> <span>{{ site.data.venue_count }} venues</span></p>
+        <p>To add/update a conference, <a target="_blank" rel="noopener" href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}">send in a pull request</a>, <a target="_blank" rel="noopener" href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}/issues/new/choose">open an issue</a> or ask on <a target="_blank" rel="noopener" href="{{ site.telegram_url }}">Telegram</a>.</p>
+      </div>
       <div class="intro-social">
         <a class="btn btn-sm" href="https://x.com/intent/post?text={{ site.description | url_encode }}&url={{ site.url | url_encode }}&via={{ site.twitter_username }}" target="_blank" rel="noopener">
           <svg class="ic" aria-hidden="true"><use href="#i-xlogo"/></svg>Tweet
