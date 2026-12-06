@@ -96,7 +96,7 @@ function humanLeft(ms) {
   if (d >= 2) return `${d} days left`;
   if (d === 1) return "1 day left";
   const h = Math.floor(ms / 3600000);
-  return h >= 1 ? `Due in ${h}h` : "Due within the hour";
+  return h >= 1 ? `Due in ${h}h` : "Due in <1h";
 }
 
 /* ---------------------------------------------------------------- status */
