@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto" data-base="{{ site.baseurl }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- assign page_title = page.title | default: site.title -%}
+  {%- if page.title and page.title != site.title %}{% assign page_title = page.title | append: " · " | append: site.title %}{% endif -%}
+  {%- assign page_desc = page.description | default: site.description -%}
+  {%- assign canonical = page.url | replace: "index.html", "" | prepend: site.baseurl | prepend: site.url -%}
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_desc | strip_html | strip_newlines | truncate: 200 }}">
+  <link rel="canonical" href="{{ canonical }}">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f12" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ page_desc | strip_html | strip_newlines | truncate: 200 }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:image" content="{{ '/static/img/og.png' | prepend: site.baseurl | prepend: site.url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@{{ site.twitter_username }}">
+  <meta name="twitter:title" content="{{ page_title }}">
+  <meta name="twitter:description" content="{{ page_desc | strip_html | strip_newlines | truncate: 200 }}">
+
+  <link rel="icon" href="{{ '/static/img/favicon.png' | prepend: site.baseurl }}">
+  <link rel="alternate" type="text/calendar" title="All deadlines (iCalendar)" href="{{ '/calendar/all.ics' | prepend: site.baseurl }}">
+  <link rel="preload" href="{{ '/static/fonts/ibm-plex-sans-latin-400-normal.woff2' | prepend: site.baseurl }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/static/fonts/ibm-plex-mono-latin-400-normal.woff2' | prepend: site.baseurl }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/static/css/site.css' | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}">
+  <script>
+    /* Theme before first paint (no flash). Stored choice: light | dark | auto. */
+    (function () { try { var t = localStorage.getItem("mpc:theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {} })();
+  </script>
+  {%- if page.venue %}{% include venue-jsonld.html v=page.venue %}{% endif %}
+  <script type="module" src="{{ '/static/js/app.js' | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}"></script>
+</head>
+<body>
+  {% include icons.html %}
+  <a class="skip-link" href="#main">Skip to deadlines</a>
+
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="{{ '/' | prepend: site.baseurl }}">
+        <svg class="ic brand-ic" aria-hidden="true"><use href="#i-hourglass"/></svg>
+        <span>{{ site.title }}</span>
+      </a>
+      <div class="topbar-tools">
+        <label class="tz">
+          <span class="sr-only">Show times in</span>
+          <svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>
+          <select id="tz-select" class="tz-select" aria-describedby="tz-hint">
+            <option value="local">Local time</option>
+            <option value="AoE">AoE (UTC−12)</option>
+            <option value="UTC">UTC</option>
+            <option value="custom">Other zone…</option>
+          </select>
+        </label>
+        <span id="tz-hint" class="sr-only">Changes the time zone used for every deadline on the page.</span>
+        <button type="button" class="btn-icon theme-toggle" id="theme-toggle" aria-label="Theme: auto">
+          <svg class="ic" aria-hidden="true"><use href="#i-auto"/></svg>
+        </button>
+        <a class="btn btn-primary" href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}/issues/new/choose" target="_blank" rel="noopener">
+          <svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg><span>Add or update a deadline</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  {{ content }}
+
+  <footer class="footer">
+    <div class="footer-in">
+      <p>Maintained by <a href="{{ site.maintainer_url }}">{{ site.author }}</a>. Based on <a href="{{ site.sec_deadlines }}">sec-deadlines</a>.</p>
+      <p class="footer-links">
+        <a href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}">Source on GitHub</a>
+        <a href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}/blob/main/_data/SCHEMA.md">Data schema</a>
+        <a href="{{ '/calendar/all.ics' | prepend: site.baseurl }}">All deadlines (.ics)</a>
+        <a href="{{ site.core_portal }}">CORE rankings</a>
+      </p>
+    </div>
+  </footer>
+
+  <div class="toast-region" aria-live="polite" aria-atomic="true" id="toast"></div>
+  <div class="sr-only" aria-live="polite" id="status-live"></div>
+</body>
+</html>

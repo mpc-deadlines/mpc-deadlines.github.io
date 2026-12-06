@@ -4,11 +4,24 @@ author: Ajith Suresh
 
 domain: "mpc-deadlines.github.io"
 baseurl: ""
+url: "https://mpc-deadlines.github.io"
 
 twitter_username: Ajith_Suresh92
 github_username: mpc-deadlines
 github_repo: mpc-deadlines.github.io
-ga_id: G-ZY66C08954
 
 markdown: kramdown
 
+telegram_url: "https://t.me/+sm414tMmhGhhNTA0"
+core_portal: "https://portal.core.edu.au/conf-ranks/"
+sec_deadlines: "https://sec-deadlines.github.io"
+maintainer_url: "https://ajithsuresh.github.io/"
+
+exclude:
+  - bot/
+  - scripts/
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - vendor/
