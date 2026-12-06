@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Data Privacy in Machine Learning 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:data-privacy-in-machine-learning-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART:20260911T115900Z
+DTEND:20260911T115900Z
+SUMMARY:Data Privacy in Machine Learning 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-09-10 23:59 AoE (UTC−12)\nPri
+ vacy-preserving Machine Learning and Privacy in Distributed Settings\nEven
+ t: 2–4 Nov 2026 · Aarhus\, Denmark\nCFP: https://p1dpml.github.io/works
+ hops/workshop-2.html\nDetails: https://mpc-deadlines.github.io/venue/data-
+ privacy-in-machine-learning-2026/
+URL:https://mpc-deadlines.github.io/venue/data-privacy-in-machine-learning-
+ 2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:data-privacy-in-machine-learning-2026-notification@mpc-deadlines.github
+ .io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:Data Privacy in Machine Learning 2026 · Notification
+DESCRIPTION:Notification: 17 Sep 2026\nPrivacy-preserving Machine Learning 
+ and Privacy in Distributed Settings\nEvent: 2–4 Nov 2026 · Aarhus\, Den
+ mark\nCFP: https://p1dpml.github.io/workshops/workshop-2.html\nDetails: ht
+ tps://mpc-deadlines.github.io/venue/data-privacy-in-machine-learning-2026/
+URL:https://mpc-deadlines.github.io/venue/data-privacy-in-machine-learning-
+ 2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:data-privacy-in-machine-learning-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261105
+SUMMARY:Data Privacy in Machine Learning 2026
+DESCRIPTION:Data Privacy in Machine Learning 2026 (Privacy-preserving Machi
+ ne Learning and Privacy in Distributed Settings)\nPrivacy-preserving Machi
+ ne Learning and Privacy in Distributed Settings\nEvent: 2–4 Nov 2026 · 
+ Aarhus\, Denmark\nCFP: https://p1dpml.github.io/workshops/workshop-2.html\
+ nDetails: https://mpc-deadlines.github.io/venue/data-privacy-in-machine-le
+ arning-2026/
+LOCATION:Aarhus\, Denmark
+URL:https://mpc-deadlines.github.io/venue/data-privacy-in-machine-learning-
+ 2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

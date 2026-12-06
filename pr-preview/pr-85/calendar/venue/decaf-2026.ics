@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DeCaF 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:decaf-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART:20260725T065900Z
+DTEND:20260725T065900Z
+SUMMARY:DeCaF 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-07-24 23:59 UTC (UTC+0)\n7th MI
+ CCAI Workshop on Distributed\, Collaborative and Federated Learning\nEvent
+ : 1 Oct 2026 · Strasbourg\, France\nCFP: https://workshop-decaf.github.io
+ /decaf-2026/\nDetails: https://mpc-deadlines.github.io/venue/decaf-2026/
+URL:https://mpc-deadlines.github.io/venue/decaf-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:decaf-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:DeCaF 2026 · Notification
+DESCRIPTION:Notification: 12 Aug 2026\n7th MICCAI Workshop on Distributed\,
+  Collaborative and Federated Learning\nEvent: 1 Oct 2026 · Strasbourg\, F
+ rance\nCFP: https://workshop-decaf.github.io/decaf-2026/\nDetails: https:/
+ /mpc-deadlines.github.io/venue/decaf-2026/
+URL:https://mpc-deadlines.github.io/venue/decaf-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:decaf-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:DeCaF 2026
+DESCRIPTION:DeCaF 2026 (7th MICCAI Workshop on Distributed\, Collaborative 
+ and Federated Learning)\n7th MICCAI Workshop on Distributed\, Collaborativ
+ e and Federated Learning\nEvent: 1 Oct 2026 · Strasbourg\, France\nCFP: h
+ ttps://workshop-decaf.github.io/decaf-2026/\nDetails: https://mpc-deadline
+ s.github.io/venue/decaf-2026/
+LOCATION:Strasbourg\, France
+URL:https://mpc-deadlines.github.io/venue/decaf-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

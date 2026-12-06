@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACSAC 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:acsac-2026-posters-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART:20260920T115900Z
+DTEND:20260920T115900Z
+SUMMARY:ACSAC 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-09-19 23:59 AoE (UTC−12)\nAnn
+ ual Computer Security Applications Conference\nEvent: 7–11 Dec 2026 · L
+ os Angeles\, California\nCFP: https://www.acsac.org/2026/submissions/poste
+ rs/\nDetails: https://mpc-deadlines.github.io/venue/acsac-2026-posters/
+URL:https://mpc-deadlines.github.io/venue/acsac-2026-posters/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acsac-2026-posters-event@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261212
+SUMMARY:ACSAC 2026
+DESCRIPTION:ACSAC 2026 (Annual Computer Security Applications Conference)\n
+ Annual Computer Security Applications Conference\nEvent: 7–11 Dec 2026 
+ · Los Angeles\, California\nCFP: https://www.acsac.org/2026/submissions/p
+ osters/\nDetails: https://mpc-deadlines.github.io/venue/acsac-2026-posters
+ /
+LOCATION:Los Angeles\, California
+URL:https://mpc-deadlines.github.io/venue/acsac-2026-posters/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

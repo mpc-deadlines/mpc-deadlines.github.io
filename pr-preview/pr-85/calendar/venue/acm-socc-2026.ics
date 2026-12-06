@@ -1,0 +1,151 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACM SoCC 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:acm-socc-2026-abstract-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART:20260207T115900Z
+DTEND:20260207T115900Z
+SUMMARY:ACM SoCC 2026 · Abstract deadline (round 1/2)
+DESCRIPTION:Abstract registration deadline: 2026-02-06 23:59 AoE (UTC−12)
+ \nACM Symposium on Cloud Computing\nEvent: 18–20 Nov 2026 · Singapore\n
+ CFP: https://acmsocc.org/2026/papers.html\nDetails: https://mpc-deadlines.
+ github.io/venue/acm-socc-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-socc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-socc-2026-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART:20260214T115900Z
+DTEND:20260214T115900Z
+SUMMARY:ACM SoCC 2026 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-02-13 23:59 AoE (UTC−12)\nACM
+  Symposium on Cloud Computing\nEvent: 18–20 Nov 2026 · Singapore\nCFP: 
+ https://acmsocc.org/2026/papers.html\nDetails: https://mpc-deadlines.githu
+ b.io/venue/acm-socc-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-socc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-socc-2026-rebuttal-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260415
+SUMMARY:ACM SoCC 2026 · Rebuttal window (round 1/2)
+DESCRIPTION:Rebuttal window: 12–14 Apr 2026\nACM Symposium on Cloud Compu
+ ting\nEvent: 18–20 Nov 2026 · Singapore\nCFP: https://acmsocc.org/2026/
+ papers.html\nDetails: https://mpc-deadlines.github.io/venue/acm-socc-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-socc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-socc-2026-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:ACM SoCC 2026 · Notification (round 1/2)
+DESCRIPTION:Notification: 29 Apr 2026\nACM Symposium on Cloud Computing\nEv
+ ent: 18–20 Nov 2026 · Singapore\nCFP: https://acmsocc.org/2026/papers.h
+ tml\nDetails: https://mpc-deadlines.github.io/venue/acm-socc-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-socc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-socc-2026-abstract-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART:20260708T115900Z
+DTEND:20260708T115900Z
+SUMMARY:ACM SoCC 2026 · Abstract deadline (round 2/2)
+DESCRIPTION:Abstract registration deadline: 2026-07-07 23:59 AoE (UTC−12)
+ \nACM Symposium on Cloud Computing\nEvent: 18–20 Nov 2026 · Singapore\n
+ CFP: https://acmsocc.org/2026/papers.html\nDetails: https://mpc-deadlines.
+ github.io/venue/acm-socc-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-socc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-socc-2026-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART:20260715T115900Z
+DTEND:20260715T115900Z
+SUMMARY:ACM SoCC 2026 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2026-07-14 23:59 AoE (UTC−12)\nACM
+  Symposium on Cloud Computing\nEvent: 18–20 Nov 2026 · Singapore\nCFP: 
+ https://acmsocc.org/2026/papers.html\nDetails: https://mpc-deadlines.githu
+ b.io/venue/acm-socc-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-socc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-socc-2026-rebuttal-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260913
+SUMMARY:ACM SoCC 2026 · Rebuttal window (round 2/2)
+DESCRIPTION:Rebuttal window: 10–12 Sep 2026\nACM Symposium on Cloud Compu
+ ting\nEvent: 18–20 Nov 2026 · Singapore\nCFP: https://acmsocc.org/2026/
+ papers.html\nDetails: https://mpc-deadlines.github.io/venue/acm-socc-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-socc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-socc-2026-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:ACM SoCC 2026 · Notification (round 2/2)
+DESCRIPTION:Notification: 26 Sep 2026\nACM Symposium on Cloud Computing\nEv
+ ent: 18–20 Nov 2026 · Singapore\nCFP: https://acmsocc.org/2026/papers.h
+ tml\nDetails: https://mpc-deadlines.github.io/venue/acm-socc-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-socc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-socc-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261121
+SUMMARY:ACM SoCC 2026
+DESCRIPTION:ACM SoCC 2026 (ACM Symposium on Cloud Computing)\nACM Symposium
+  on Cloud Computing\nEvent: 18–20 Nov 2026 · Singapore\nCFP: https://ac
+ msocc.org/2026/papers.html\nDetails: https://mpc-deadlines.github.io/venue
+ /acm-socc-2026/
+LOCATION:Singapore
+URL:https://mpc-deadlines.github.io/venue/acm-socc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

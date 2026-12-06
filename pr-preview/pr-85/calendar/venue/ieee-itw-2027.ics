@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IEEE ITW 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ieee-itw-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART:20270504T115900Z
+DTEND:20270504T115900Z
+SUMMARY:IEEE ITW 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-05-03 23:59 AoE (UTC−12)\nIEE
+ E Information Theory Workshop\nEvent: 10–13 Nov 2027 · Arizona\, USA\nS
+ tatus: expected (CFP not yet published)\nCFP: https://2027.ieee-itw.org\nD
+ etails: https://mpc-deadlines.github.io/venue/ieee-itw-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-itw-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-itw-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:IEEE ITW 2027 · Notification
+DESCRIPTION:Notification: 27 Jun 2027\nIEEE Information Theory Workshop\nEv
+ ent: 10–13 Nov 2027 · Arizona\, USA\nStatus: expected (CFP not yet publ
+ ished)\nCFP: https://2027.ieee-itw.org\nDetails: https://mpc-deadlines.git
+ hub.io/venue/ieee-itw-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-itw-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-itw-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T102738Z
+SEQUENCE:29942547
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271114
+SUMMARY:IEEE ITW 2027
+DESCRIPTION:IEEE ITW 2027 (IEEE Information Theory Workshop)\nIEEE Informat
+ ion Theory Workshop\nEvent: 10–13 Nov 2027 · Arizona\, USA\nStatus: exp
+ ected (CFP not yet published)\nCFP: https://2027.ieee-itw.org\nDetails: ht
+ tps://mpc-deadlines.github.io/venue/ieee-itw-2027/
+LOCATION:Arizona\, USA
+URL:https://mpc-deadlines.github.io/venue/ieee-itw-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
