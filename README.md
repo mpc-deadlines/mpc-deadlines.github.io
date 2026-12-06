@@ -93,7 +93,8 @@ A few rules:
 - Write times exactly as the CFP gives them and set `timezone` (`AoE` by default, an IANA name such as `America/Los_Angeles`, or `UTC+7`).
 - Quote every date.
 - Keep entries in alphabetical order within their `# section` comment.
-- The `id` is permanent: it is used for deep links and calendar UIDs.
+- The `id` is permanent: it is used for deep links and calendar UIDs. Each edition gets its own (`acm-ccs-2027`, `acm-ccs-2028`).
+- Add a new edition as a new entry, next to the old one. Remove the old edition, together with its poster or industry tracks, only once its event is over and its tracks are closed. See [Rolling to a new edition](_data/SCHEMA.md#rolling-to-a-new-edition).
 
 ### Tags
 

@@ -85,6 +85,18 @@ Defined in [`filters.yml`](filters.yml):
   - `EXP`: announced, CFP not out yet. Dates follow the previous edition.
   - `EXPCFP`: event confirmed, CFP pending. Shown as "Expected" and exported as `STATUS:TENTATIVE`.
 
+## Rolling to a new edition
+
+Each edition is its own entry with its own `id` (`acm-ccs-2027`, then `acm-ccs-2028`). An `id` is never reused or renamed.
+
+1. **Add the new edition alongside the old one.** When the next CFP is out, add a new entry. Don't edit the old entry into the new year.
+2. **Keep the old edition until it is finished.** That means its deadlines have passed, its event has ended, and none of its tracks has an open deadline. A poster track often closes after next year's CFP is out, and its `parent` must keep pointing at its own edition until then. The site shows both editions: the new one under upcoming deadlines, the old one in the archive.
+3. **Retire an edition together with its tracks.** Remove the main entry and every entry whose `parent` is its `id` in the same change, or leave them all in the archive. A track's next edition gets its own entry, with `parent` set to the new main id (`acm-ccs-2028-posters`, `parent: acm-ccs-2028`).
+
+The Telegram bot follows these rules. It replaces an earlier edition in place only once that edition is finished, and removes its tracks with it. Otherwise it adds the new edition next to the old one.
+
+A retired edition's page stays reachable at its old `/venue/<id>/` address, because the deploy keeps existing files on `gh-pages`.
+
 ## What the validator checks
 
 - required fields, known field names, `id` format and uniqueness

@@ -143,9 +143,20 @@ def _all_boundaries(content: str) -> list[int]:
     return [m.start() for m in _BOUNDARY_RE.finditer(content)]
 
 
-def _entry_bounds(content: str, name: str, year: int) -> Optional[tuple[int, int]]:
+def _entry_bounds_for(content: str, entry: dict) -> Optional[tuple[int, int]]:
+    """Bounds of *entry*, matched by `id` when it has one (a main venue and its
+    poster track share name and year), else by name + year."""
+    if entry.get("id"):
+        b = _entry_bounds(content, entry.get("name", ""), entry.get("year"), entry_id=entry["id"])
+        if b:
+            return b
+    return _entry_bounds(content, entry.get("name", ""), entry.get("year"))
+
+
+def _entry_bounds(content: str, name: str, year: int, entry_id: Optional[str] = None) -> Optional[tuple[int, int]]:
     """
-    Return (start, end) char offsets for the entry matching *name* + *year*.
+    Return (start, end) char offsets for the entry matching *entry_id* if given,
+    else *name* + *year*.
     *end* stops at the next boundary (another entry OR a section comment),
     so section headers like '# CORE C' are never consumed.
     """
@@ -160,10 +171,13 @@ def _entry_bounds(content: str, name: str, year: int) -> Optional[tuple[int, int
         chunk = content[start:end]
         try:
             parsed = yaml.safe_load(chunk)
-            if (
-                isinstance(parsed, list)
-                and parsed
-                and parsed[0].get("name", "").strip() == name.strip()
+            if not (isinstance(parsed, list) and parsed and isinstance(parsed[0], dict)):
+                continue
+            if entry_id is not None:
+                if parsed[0].get("id") == entry_id:
+                    return start, end
+            elif (
+                parsed[0].get("name", "").strip() == name.strip()
                 and parsed[0].get("year") == year
             ):
                 return start, end
@@ -179,6 +193,54 @@ def _norm_name(name: str) -> str:
     return _YEAR_RE.sub(" ", name).strip().lower()
 
 
+def _as_list(v: object) -> list:
+    if v is None:
+        return []
+    return v if isinstance(v, list) else [v]
+
+
+def _parse_deadlines(entry: dict) -> Optional[list[datetime]]:
+    """Deadlines as UTC datetimes (time zone ignored: close enough for a day-scale
+    check), or None if any is TBD or unparseable."""
+    out = []
+    for d in _as_list(entry.get("deadline")):
+        if not isinstance(d, str) or d.strip().upper() == "TBD":
+            return None
+        try:
+            out.append(datetime.strptime(d.strip(), "%Y-%m-%d %H:%M").replace(tzinfo=timezone.utc))
+        except ValueError:
+            return None
+    return out
+
+
+def _has_open_deadline(entry: dict) -> bool:
+    """True if any deadline is still ahead (or can't be read, to stay safe)."""
+    parsed = _parse_deadlines(entry)
+    if parsed is None:
+        return True
+    now = datetime.now(tz=timezone.utc)
+    return any(dt >= now for dt in parsed)
+
+
+def _event_over(entry: dict) -> bool:
+    """True once the event's last day (`end`, else `start`) has passed.
+    Entries without event dates count as over, so the deadline rule decides."""
+    last = entry.get("end") or entry.get("start")
+    if not last:
+        return True
+    try:
+        day = datetime.strptime(str(last).strip(), "%Y-%m-%d").date()
+    except ValueError:
+        return False
+    return day < datetime.now(tz=timezone.utc).date()
+
+
+def _tracks_of(entries: list[dict], entry: dict) -> list[dict]:
+    """Entries whose `parent` is *entry* (poster, industry and other tracks)."""
+    eid = entry.get("id")
+    return [e for e in entries if eid and e.get("parent") == eid]
+
+
 def _all_deadlines_passed(entry: dict) -> bool:
     """
     Return True if every submission deadline in *entry* is in the past.
@@ -188,7 +250,7 @@ def _all_deadlines_passed(entry: dict) -> bool:
     if "EXP" in tags or "EXPCFP" in tags:
         return False
 
-    deadlines = entry.get("deadline", [])
+    deadlines = _as_list(entry.get("deadline"))
     if not deadlines:
         return False
 
@@ -376,11 +438,17 @@ def apply_change(content: str, new_entry: dict) -> tuple[str, str]:
     name = new_entry["name"]
     year = new_entry["year"]
     needle = _norm_name(name)
+    in_type = _get_type_tag(new_entry)
+
+    def _same_type(e: dict) -> bool:
+        # A main venue and its poster track share a name; keep them apart.
+        return not in_type or _get_type_tag(e) == in_type
 
     same_year = [
         e for e in all_entries
         if _norm_name(e.get("name", "")) == needle
         and e.get("year") == year
+        and _same_type(e)
     ]
 
     new_tags = new_entry.get("tags", [])
@@ -412,7 +480,7 @@ def apply_change(content: str, new_entry: dict) -> tuple[str, str]:
         # Merge conservatively — patch only what changed, keep existing structure
         merged_entry = _conservative_merge(same_year[0], new_entry)
 
-        bounds = _entry_bounds(content, name, year)
+        bounds = _entry_bounds_for(content, same_year[0])
         new_block = format_entry(merged_entry) + "\n\n"
         if bounds:
             start, end = bounds
@@ -429,30 +497,35 @@ def apply_change(content: str, new_entry: dict) -> tuple[str, str]:
         if _norm_name(e.get("name", "")) == needle
         and e.get("year") != year
     ]
+    prior_entries = [e for e in prior_entries if _same_type(e)] or prior_entries
     if prior_entries:
         prior = max(prior_entries, key=lambda e: e.get("year", 0))
         new_entry = _merge_new_year(prior, new_entry)
 
     new_type = _get_type_tag(new_entry)
 
-    # Remove stale prior-year entries for the same conference.
-    # An entry is stale when:
-    #   (a) all its deadlines are in the past, OR
-    #   (b) it is an EXP/EXPCFP placeholder from a PREVIOUS year
-    #       (once a newer year entry is being added, the old placeholder
-    #        is superseded regardless of whether deadlines ever went live).
-    # Only match entries with the same type tag so that sibling entries (e.g. a
-    # Poster submission for "ACM CCS" alongside the main "ACM CCS" conference) are
-    # never accidentally deleted when the main conference is updated.
+    # Retire an earlier edition of the same venue only when it is finished:
+    #   (a) all its deadlines are in the past, AND
+    #   (b) its event has ended (`end`, else `start`), AND
+    #   (c) none of its tracks (entries with `parent: <its id>`) has an open deadline.
+    # An EXP/EXPCFP placeholder from an earlier year is superseded straight away,
+    # unless one of its tracks is still open.
+    # Otherwise the new edition is added alongside it. A poster track usually
+    # closes after next year's CFP is out, and it must keep pointing at its own
+    # edition until the event is over.
+    # Only entries of the same type are considered, so a main venue never retires
+    # its poster track (they share a name), and tracks go with their parent below.
     def _is_stale_prior(e: dict) -> bool:
         if e.get("year", 0) >= year:
             return False
         if not new_type or _get_type_tag(e) != new_type:
             return False
+        if any(_has_open_deadline(t) for t in _tracks_of(all_entries, e)):
+            return False
         e_tags = e.get("tags", [])
         if "EXP" in e_tags or "EXPCFP" in e_tags:
-            return True  # prior-year placeholder is always superseded by a newer entry
-        return _all_deadlines_passed(e)
+            return True
+        return _all_deadlines_passed(e) and _event_over(e)
 
     stale = [
         e for e in all_entries
@@ -461,8 +534,23 @@ def apply_change(content: str, new_entry: dict) -> tuple[str, str]:
         and _is_stale_prior(e)
     ]
 
+    # Tracks of a retired edition are retired with it (rule (c) means they are closed).
+    stale_ids = {e.get("id") for e in stale}
+    tracks = [
+        t for e in stale for t in _tracks_of(all_entries, e)
+        if t.get("id") not in stale_ids
+    ]
+
     new_block = format_entry(new_entry) + "\n\n"
     working_content = content
+    for t in tracks:
+        bounds = _entry_bounds_for(working_content, t)
+        if bounds:
+            s, e = bounds
+            working_content = working_content[:s] + working_content[e:]
+    removed_tracks = len(tracks)
+    track_note = (f", removed {removed_tracks} track{'s' if removed_tracks != 1 else ''} of it"
+                  if removed_tracks else "")
 
     # Bug fix: when there are stale entries to remove, replace the most recent one
     # in-place rather than removing-then-re-inserting alphabetically.  This preserves
@@ -474,24 +562,26 @@ def apply_change(content: str, new_entry: dict) -> tuple[str, str]:
         # Remove all older stale entries first (doesn't shift the replace_target
         # if they appear before it, but _entry_bounds rescans each time so it's safe)
         for stale_entry in other_stale:
-            bounds = _entry_bounds(working_content, stale_entry["name"], stale_entry["year"])
+            bounds = _entry_bounds_for(working_content, stale_entry)
             if bounds:
                 s, e = bounds
                 working_content = working_content[:s] + working_content[e:]
 
         # Replace the most-recent stale entry in-place
-        bounds = _entry_bounds(working_content, replace_target["name"], replace_target["year"])
+        bounds = _entry_bounds_for(working_content, replace_target)
         if bounds:
             start, end = bounds
             new_content = working_content[:start] + new_block + working_content[end:]
             removed = len(other_stale)
-            action = "insert" + (f" (removed {removed} older stale {'entry' if removed == 1 else 'entries'})" if removed else "")
+            action = (f"insert (replaced {replace_target.get('id') or replace_target['year']}"
+                      + (f", removed {removed} older stale {'entry' if removed == 1 else 'entries'}" if removed else "")
+                      + track_note + ")")
             return new_content, action
 
         # bounds not found after removal — fall through to alphabetical insert below
         # (working_content already has the replace_target deleted from the other_stale loop
         #  if it was the only one; if not, remove it now)
-        bounds = _entry_bounds(working_content, replace_target["name"], replace_target["year"])
+        bounds = _entry_bounds_for(working_content, replace_target)
         if bounds:
             s, e = bounds
             working_content = working_content[:s] + working_content[e:]
@@ -530,5 +620,10 @@ def apply_change(content: str, new_entry: dict) -> tuple[str, str]:
             new_content = working_content.rstrip() + "\n\n" + new_block
 
     removed = len(stale)
-    action = "insert" + (f" (removed {removed} stale {'entry' if removed == 1 else 'entries'})" if removed else "")
+    if removed:
+        action = f"insert (removed {removed} stale {'entry' if removed == 1 else 'entries'}{track_note})"
+    else:
+        kept = [e for e in all_entries if _norm_name(e.get("name", "")) == needle
+                and e.get("year", 0) < year and _same_type(e)]
+        action = "insert" + (" (earlier edition kept until its event and tracks are over)" if kept else "")
     return new_content, action
