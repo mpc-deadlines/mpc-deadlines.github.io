@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACM PODC 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:acm-podc-2026-abstract@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART:20260212T115900Z
+DTEND:20260212T115900Z
+SUMMARY:ACM PODC 2026 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2026-02-11 23:59 AoE (UTC−12)
+ \nACM Symposium on Principles of Distributed Computing\nEvent: 6–10 Jun 
+ 2026 · Egham\, England\nCFP: https://www.podc.org/podc2026/\nDetails: htt
+ ps://mpc-deadlines.github.io/venue/acm-podc-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-podc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-podc-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART:20260217T115900Z
+DTEND:20260217T115900Z
+SUMMARY:ACM PODC 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-02-16 23:59 AoE (UTC−12)\nACM
+  Symposium on Principles of Distributed Computing\nEvent: 6–10 Jun 2026 
+ · Egham\, England\nCFP: https://www.podc.org/podc2026/\nDetails: https://
+ mpc-deadlines.github.io/venue/acm-podc-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-podc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-podc-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:ACM PODC 2026 · Notification
+DESCRIPTION:Notification: 29 Apr 2026\nACM Symposium on Principles of Distr
+ ibuted Computing\nEvent: 6–10 Jun 2026 · Egham\, England\nCFP: https://
+ www.podc.org/podc2026/\nDetails: https://mpc-deadlines.github.io/venue/acm
+ -podc-2026/
+URL:https://mpc-deadlines.github.io/venue/acm-podc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-podc-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260611
+SUMMARY:ACM PODC 2026
+DESCRIPTION:ACM PODC 2026 (ACM Symposium on Principles of Distributed Compu
+ ting)\nACM Symposium on Principles of Distributed Computing\nEvent: 6–10
+  Jun 2026 · Egham\, England\nCFP: https://www.podc.org/podc2026/\nDetails
+ : https://mpc-deadlines.github.io/venue/acm-podc-2026/
+LOCATION:Egham\, England
+URL:https://mpc-deadlines.github.io/venue/acm-podc-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IEEE S&P 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ieee-sp-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART:20270321T115900Z
+DTEND:20270321T115900Z
+SUMMARY:IEEE S&P 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-03-20 23:59 AoE (UTC−12)\nIEE
+ E Symposium on Security and Privacy\nEvent: TBA likely May 2027 · Montrea
+ l\, Quebec\, Canada\nCFP: https://sp2027.ieee-security.org/cfposters.html\
+ nDetails: https://mpc-deadlines.github.io/venue/ieee-sp-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-sp-2027/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FL4Industry 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:fl4industry-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART:20260803T115900Z
+DTEND:20260803T115900Z
+SUMMARY:FL4Industry 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-08-02 23:59 AoE (UTC−12)\nWor
+ kshop on Federated Learning for Industry\nEvent: 27 Oct 2026 · Paris\, Fr
+ ance\nCFP: https://fedlearn-hub.github.io\nDetails: https://mpc-deadlines.
+ github.io/venue/fl4industry-2026/
+URL:https://mpc-deadlines.github.io/venue/fl4industry-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fl4industry-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:FL4Industry 2026 · Notification
+DESCRIPTION:Notification: 5 Sep 2026\nWorkshop on Federated Learning for In
+ dustry\nEvent: 27 Oct 2026 · Paris\, France\nCFP: https://fedlearn-hub.gi
+ thub.io\nDetails: https://mpc-deadlines.github.io/venue/fl4industry-2026/
+URL:https://mpc-deadlines.github.io/venue/fl4industry-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fl4industry-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:FL4Industry 2026
+DESCRIPTION:FL4Industry 2026 (Workshop on Federated Learning for Industry)\
+ nWorkshop on Federated Learning for Industry\nEvent: 27 Oct 2026 · Paris\
+ , France\nCFP: https://fedlearn-hub.github.io\nDetails: https://mpc-deadli
+ nes.github.io/venue/fl4industry-2026/
+LOCATION:Paris\, France
+URL:https://mpc-deadlines.github.io/venue/fl4industry-2026/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

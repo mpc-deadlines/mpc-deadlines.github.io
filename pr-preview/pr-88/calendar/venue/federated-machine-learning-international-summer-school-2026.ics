@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Federated Machine Learning International Summer School 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:federated-machine-learning-international-summer-school-2026-paper@mpc-d
+ eadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART:20260816T115900Z
+DTEND:20260816T115900Z
+SUMMARY:Federated Machine Learning International Summer School 2026 · Pape
+ r deadline
+DESCRIPTION:Paper submission deadline: 2026-08-15 23:59 AoE (UTC−12)\nFed
+ erated Machine Learning International Summer School at FLTA\nEvent: 19–2
+ 7 Oct 2026 · Paris\, France\nCFP: https://school.flta-conference.org\nDet
+ ails: https://mpc-deadlines.github.io/venue/federated-machine-learning-int
+ ernational-summer-school-2026/
+URL:https://mpc-deadlines.github.io/venue/federated-machine-learning-intern
+ ational-summer-school-2026/
+CATEGORIES:Crypto Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:federated-machine-learning-international-summer-school-2026-event@mpc-d
+ eadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261028
+SUMMARY:Federated Machine Learning International Summer School 2026
+DESCRIPTION:Federated Machine Learning International Summer School 2026 (Fe
+ derated Machine Learning International Summer School at FLTA)\nFederated M
+ achine Learning International Summer School at FLTA\nEvent: 19–27 Oct 20
+ 26 · Paris\, France\nCFP: https://school.flta-conference.org\nDetails: ht
+ tps://mpc-deadlines.github.io/venue/federated-machine-learning-internation
+ al-summer-school-2026/
+LOCATION:Paris\, France
+URL:https://mpc-deadlines.github.io/venue/federated-machine-learning-intern
+ ational-summer-school-2026/
+CATEGORIES:Crypto Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

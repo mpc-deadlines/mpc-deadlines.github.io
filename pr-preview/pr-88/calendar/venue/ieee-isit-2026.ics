@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IEEE ISIT 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ieee-isit-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART:20260117T115900Z
+DTEND:20260117T115900Z
+SUMMARY:IEEE ISIT 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-01-16 23:59 AoE (UTC−12)\nIEE
+ E International Symposium on Information Theory\nEvent: 28 Jun – 3 Jul 2
+ 026 · Guangzhou\, China\nCFP: https://2026.ieee-isit.org\nDetails: https:
+ //mpc-deadlines.github.io/venue/ieee-isit-2026/
+URL:https://mpc-deadlines.github.io/venue/ieee-isit-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-isit-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:IEEE ISIT 2026 · Notification
+DESCRIPTION:Notification: 1 Apr 2026\nIEEE International Symposium on Infor
+ mation Theory\nEvent: 28 Jun – 3 Jul 2026 · Guangzhou\, China\nCFP: htt
+ ps://2026.ieee-isit.org\nDetails: https://mpc-deadlines.github.io/venue/ie
+ ee-isit-2026/
+URL:https://mpc-deadlines.github.io/venue/ieee-isit-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-isit-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260704
+SUMMARY:IEEE ISIT 2026
+DESCRIPTION:IEEE ISIT 2026 (IEEE International Symposium on Information The
+ ory)\nIEEE International Symposium on Information Theory\nEvent: 28 Jun 
+ – 3 Jul 2026 · Guangzhou\, China\nCFP: https://2026.ieee-isit.org\nDeta
+ ils: https://mpc-deadlines.github.io/venue/ieee-isit-2026/
+LOCATION:Guangzhou\, China
+URL:https://mpc-deadlines.github.io/venue/ieee-isit-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

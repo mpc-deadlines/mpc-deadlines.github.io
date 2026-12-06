@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AISTATS 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:aistats-2027-abstract@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART:20260930T115900Z
+DTEND:20260930T115900Z
+SUMMARY:AISTATS 2027 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2026-09-29 23:59 AoE (UTC−12)
+ \nAnnual Conference on Artificial Intelligence and Statistics\nEvent: 3–
+ 6 May 2027 · Montreal\, Canada\nCFP: https://virtual.aistats.org\nDetails
+ : https://mpc-deadlines.github.io/venue/aistats-2027/
+URL:https://mpc-deadlines.github.io/venue/aistats-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aistats-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART:20261007T115900Z
+DTEND:20261007T115900Z
+SUMMARY:AISTATS 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-10-06 23:59 AoE (UTC−12)\nAnn
+ ual Conference on Artificial Intelligence and Statistics\nEvent: 3–6 May
+  2027 · Montreal\, Canada\nCFP: https://virtual.aistats.org\nDetails: htt
+ ps://mpc-deadlines.github.io/venue/aistats-2027/
+URL:https://mpc-deadlines.github.io/venue/aistats-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aistats-2027-rebuttal@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261124
+SUMMARY:AISTATS 2027 · Rebuttal window
+DESCRIPTION:Rebuttal window: 16–23 Nov 2026\nAnnual Conference on Artific
+ ial Intelligence and Statistics\nEvent: 3–6 May 2027 · Montreal\, Canad
+ a\nCFP: https://virtual.aistats.org\nDetails: https://mpc-deadlines.github
+ .io/venue/aistats-2027/
+URL:https://mpc-deadlines.github.io/venue/aistats-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aistats-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:AISTATS 2027 · Notification
+DESCRIPTION:Notification: 20 Jan 2027\nAnnual Conference on Artificial Inte
+ lligence and Statistics\nEvent: 3–6 May 2027 · Montreal\, Canada\nCFP: 
+ https://virtual.aistats.org\nDetails: https://mpc-deadlines.github.io/venu
+ e/aistats-2027/
+URL:https://mpc-deadlines.github.io/venue/aistats-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aistats-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:AISTATS 2027
+DESCRIPTION:AISTATS 2027 (Annual Conference on Artificial Intelligence and 
+ Statistics)\nAnnual Conference on Artificial Intelligence and Statistics\n
+ Event: 3–6 May 2027 · Montreal\, Canada\nCFP: https://virtual.aistats.o
+ rg\nDetails: https://mpc-deadlines.github.io/venue/aistats-2027/
+LOCATION:Montreal\, Canada
+URL:https://mpc-deadlines.github.io/venue/aistats-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CANS 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:cans-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART:20260611T115900Z
+DTEND:20260611T115900Z
+SUMMARY:CANS 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-06-10 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Cryptology and Network Security\nEvent: 23–25 N
+ ov 2026 · Wollongong\, Australia\nCFP: https://uow-ic2.github.io/cans2026
+ /index.html\nDetails: https://mpc-deadlines.github.io/venue/cans-2026/
+URL:https://mpc-deadlines.github.io/venue/cans-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cans-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:CANS 2026 · Notification
+DESCRIPTION:Notification: 10 Aug 2026\nInternational Conference on Cryptolo
+ gy and Network Security\nEvent: 23–25 Nov 2026 · Wollongong\, Australia
+ \nCFP: https://uow-ic2.github.io/cans2026/index.html\nDetails: https://mpc
+ -deadlines.github.io/venue/cans-2026/
+URL:https://mpc-deadlines.github.io/venue/cans-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cans-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261126
+SUMMARY:CANS 2026
+DESCRIPTION:CANS 2026 (International Conference on Cryptology and Network S
+ ecurity)\nInternational Conference on Cryptology and Network Security\nEve
+ nt: 23–25 Nov 2026 · Wollongong\, Australia\nCFP: https://uow-ic2.githu
+ b.io/cans2026/index.html\nDetails: https://mpc-deadlines.github.io/venue/c
+ ans-2026/
+LOCATION:Wollongong\, Australia
+URL:https://mpc-deadlines.github.io/venue/cans-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

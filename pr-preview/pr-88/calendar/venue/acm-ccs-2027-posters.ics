@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACM CCS 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:acm-ccs-2027-posters-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART:20270724T115900Z
+DTEND:20270724T115900Z
+SUMMARY:ACM CCS 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-07-23 23:59 AoE (UTC−12)\nACM
+  Conference on Computer and Communications Security\nEvent: 11–15 Oct 20
+ 27 · Atlanta\, USA\nStatus: expected (CFP not yet published)\nCFP: https:
+ //www.sigsac.org/ccs/CCS2027/call-for/call-for-posters.html\nDetails: http
+ s://mpc-deadlines.github.io/venue/acm-ccs-2027-posters/
+URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027-posters/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-ccs-2027-posters-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:ACM CCS 2027 · Notification
+DESCRIPTION:Notification: 27 Aug 2027\nACM Conference on Computer and Commu
+ nications Security\nEvent: 11–15 Oct 2027 · Atlanta\, USA\nStatus: expe
+ cted (CFP not yet published)\nCFP: https://www.sigsac.org/ccs/CCS2027/call
+ -for/call-for-posters.html\nDetails: https://mpc-deadlines.github.io/venue
+ /acm-ccs-2027-posters/
+URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027-posters/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-ccs-2027-posters-event@mpc-deadlines.github.io
+DTSTAMP:20261206T144145Z
+SEQUENCE:29942801
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271016
+SUMMARY:ACM CCS 2027
+DESCRIPTION:ACM CCS 2027 (ACM Conference on Computer and Communications Sec
+ urity)\nACM Conference on Computer and Communications Security\nEvent: 11
+ –15 Oct 2027 · Atlanta\, USA\nStatus: expected (CFP not yet published)\
+ nCFP: https://www.sigsac.org/ccs/CCS2027/call-for/call-for-posters.html\nD
+ etails: https://mpc-deadlines.github.io/venue/acm-ccs-2027-posters/
+LOCATION:Atlanta\, USA
+URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027-posters/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
