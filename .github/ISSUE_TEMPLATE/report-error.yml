@@ -1,0 +1,25 @@
+name: Report an error
+description: Something on the site is wrong, such as a typo, broken link, wrong time zone, or a stale or duplicate entry.
+title: "[Error] "
+labels: [data-error]
+body:
+  - type: input
+    id: venue_id
+    attributes:
+      label: Venue ID (if it is about one entry)
+      placeholder: "acm-ccs-2027"
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of problem
+      options: [Wrong date or time, Wrong time zone, Broken or outdated link, Typo, Duplicate or stale entry, Wrong type / domain / CORE rank, Website bug, Other]
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong, and what should it be?
+      description: Please link a source when the fix is about dates.
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Source URL, placeholder: "https://…" }

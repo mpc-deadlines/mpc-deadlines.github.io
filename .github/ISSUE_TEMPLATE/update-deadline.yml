@@ -1,0 +1,39 @@
+name: Update or extend a deadline
+description: A listed venue changed its dates, extended a deadline, or published its call for papers.
+title: "[Update] "
+labels: [update-deadline]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use **Suggest an edit** (the pencil) on any entry to open this form with the venue ID already filled in.
+  - type: input
+    id: venue_id
+    attributes:
+      label: Venue ID
+      description: The part after `#` in the venue's link, e.g. `acm-ccs-2027`.
+      placeholder: "acm-ccs-2027"
+    validations: { required: true }
+  - type: input
+    id: link
+    attributes: { label: Source (CFP / announcement URL), placeholder: "https://…" }
+    validations: { required: true }
+  - type: dropdown
+    id: change
+    attributes:
+      label: What changed?
+      multiple: true
+      options: [Deadline extended, New or corrected deadline, Abstract deadline, Rebuttal / notification dates, Event dates or location, CFP published (no longer "Expected"), Other]
+    validations: { required: true }
+  - type: dropdown
+    id: timezone
+    attributes:
+      label: Time zone of the new dates
+      options: ["AoE (UTC−12)", "UTC", "US Pacific (America/Los_Angeles)", "US Eastern (America/New_York)", "Central European (Europe/Berlin)", "Other (write it below)"]
+  - type: textarea
+    id: details
+    attributes:
+      label: New values
+      description: Dates as `YYYY-MM-DD HH:MM` (deadlines) or `YYYY-MM-DD` (other milestones). For an extension, include the old deadline too.
+      placeholder: "Round 1 paper deadline: 2027-01-14 23:59 → 2027-01-21 23:59"
+    validations: { required: true }

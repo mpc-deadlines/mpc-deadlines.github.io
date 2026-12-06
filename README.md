@@ -10,9 +10,9 @@ Secure Multi-party Computation (MPC) allows a set of mutually distrusting partie
 
 Want to contribute? Awesome! Here’s how:
 
-* Read the data format description below. **Note that the timezone format sign is inverted** (e.g., UTC+7 is written as `Etc/GMT-7`). It's [not a bug][0]. Yeah, we know—it’s weird. If you have a better JavaScript timezone library in mind, hit us up! 😅
-* Update `_data/conferences.yml`. You can do this directly on GitHub or locally after forking the repo.
-* Send a pull request. 🎉
+* **Easiest:** open an issue with one of the [guided forms](https://github.com/mpc-deadlines/mpc-deadlines.github.io/issues/new/choose) (Add a venue, Update/extend a deadline, Report an error). Every entry on the site also has a ✎ **Suggest an edit** link that opens the update form with the venue already filled in.
+* **Pull request:** edit `_data/conferences.yml` following the [data schema](_data/SCHEMA.md), run `bundle exec ruby scripts/validate.rb`, and send a pull request. 🎉 CI validates the data and posts a preview link.
+* Time zones: write times exactly as the CFP states them and set `timezone:` (`AoE` is the default; use IANA names like `America/Los_Angeles`, or `UTC+7`). No more inverted `Etc/GMT` signs. 🙌
 
 💡 **Too lazy to create a pull request?** No worries! Drop a message on our **[Telegram Group](https://t.me/+sm414tMmhGhhNTA0)** 📢, and we’ll update the entries for you! 😎🚀
 
@@ -30,63 +30,47 @@ If you answered **YES** to all of the above, congratulations! Your conference/wo
 
 ### 🏆 Conference entry record
 
-Example record:
-
-```
+```yaml
 - name: ACM CCS
+  id: acm-ccs-2027
   description: ACM Conference on Computer and Communications Security
-  year: 2025
-  link: https://www.sigsac.org/ccs/CCS2025/
-  abdeadline: Jan 02, Apr 07
+  year: 2027
+  link: "https://www.sigsac.org/ccs/CCS2027/"
+  abstract:
+    - "2027-01-07 23:59"
+    - "2027-04-22 23:59"
   deadline:
-    - "2025-01-09 23:59"
-    - "2025-04-14 23:59"
-  rebut: March 06-19, June 09-22
-  date: October 13-17
-  place: Taipei, Taiwan
-  comment: 2 deadlines. Notifications - March 27, June 30.
-  tags: [PRACT, APPLIED, CNF, COREAS] 
+    - "2027-01-14 23:59"
+    - "2027-04-29 23:59"
+  rebuttal:
+    - ["2027-03-17", "2027-03-20"]
+    - ["2027-06-29", "2027-07-01"]
+  notification: ["2027-04-09", "2027-07-17"]
+  start: "2027-11-15"
+  end: "2027-11-19"
+  place: "Atlanta, USA"
+  tags: [PRACT, APPLIED, CNF, COREAS]
 ```
 
-📌 **Notes:**
+📌 Every field, the ordering rules and the time-zone formats are documented in **[`_data/SCHEMA.md`](_data/SCHEMA.md)**. Keep entries alphabetical within their `# section` comment, and quote all dates.
 
-- For an event with a **single deadline**, make sure to put the deadline in square brackets, like this:
-  ```
-  deadline: ["2025-04-01 23:59"]
-  ```
-- Not all fields are mandatory! Just add the relevant ones. 😊
+### 📅 Calendar feeds
 
-- The events are listed in alphabetical order grouped by the categories. Please make sure to have consistency while updating the entries.
+Everything is generated from `conferences.yml` at build time. Never edit `.ics` files by hand.
 
+* All deadlines: `https://mpc-deadlines.github.io/calendar/all.ics`
+* Per publication type / research domain / CORE rank: `/calendar/type/conferences.ics`, `/calendar/domain/theory.ics`, `/calendar/core/a-star.ics`, …
+* Per venue: `/calendar/venue/<id>.ics`
 
-### 🔍 Field descriptions
+Use **Subscribe** on the site for copy buttons and Google/Apple/Outlook instructions.
 
-| Field name    | Description                                                 |
-|--------------|-------------------------------------------------------------|
-| `name`*      | Short conference name (no year)                              |
-| `description` | Long name or a brief description                           |
-| `year`*      | Year the conference is happening                            |
-| `link`*      | URL to the conference homepage                              |
-| `abdeadline`  | Registration and/or abstract deadline.                     |
-| `deadline`*  | Submission deadline(s)                                      |
-| `rebut`      | Rebuttal window                                            |
-| `timezone`    | Timezone in [tz][1] format (Default: UTC-12, [AoE][2])     |
-| `date`        | When the conference is happening                           |
-| `place`       | Conference location                                        |
-| `tags`        | One or more tags as detailed below.                        |
+### 🛠️ Running locally
 
-📌 **Please try to maintain consistency in the order of the fields when updating an entry.**
-
-#### 📌 Special Case of Workshops
-
-Workshops can be a bit special! Here’s what to keep in mind when adding them:
-
-- If the workshop is **affiliated with a conference**, make sure to add the `conference` tag, specifying the name of the main conference. For example:
-   ```
-   conference: CCS.
-   ```
-  This helps keep things clear and organized! 🔍
-
+```bash
+bundle install
+bundle exec ruby scripts/validate.rb   # data checks
+bundle exec jekyll serve               # http://localhost:4000
+```
 
 ### 🏷️ Tags - Shortlisting Made Easy! 🚀
 

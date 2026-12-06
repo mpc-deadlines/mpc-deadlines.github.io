@@ -1,0 +1,38 @@
+name: Validate data
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: ruby/setup-ruby@v1.345.0
+        with:
+          ruby-version: '3.1'
+          bundler-cache: true
+
+      - name: Check _data/conferences.yml against the schema
+        run: bundle exec ruby scripts/validate.rb
+
+      - name: Build site and calendar feeds
+        run: bundle exec jekyll build
+
+      - name: Check generated feeds
+        run: |
+          set -e
+          test -s _site/data/venues.json
+          test -s _site/calendar/all.ics
+          for f in _site/calendar/all.ics _site/calendar/*/*.ics; do
+            head -c 15 "$f" | grep -q "BEGIN:VCALENDAR" || { echo "::error file=$f::not an iCalendar file"; exit 1; }
+            tail -c 15 "$f" | grep -q "END:VCALENDAR" || { echo "::error file=$f::truncated iCalendar file"; exit 1; }
+            if LC_ALL=C grep -n "$(printf '[^\r]$')" "$f" >/dev/null; then echo "::error file=$f::lines must end with CRLF"; exit 1; fi
+          done
+          echo "$(ls _site/calendar/*/*.ics | wc -l) feeds OK"

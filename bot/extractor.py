@@ -59,29 +59,39 @@ _TOOL: dict = {
                     "null when not yet published."
                 ),
             },
-            "abdeadline": {
-                "anyOf": [
-                    {"type": "string"},
-                    {"type": "array", "items": {"type": "string"}},
-                    {"type": "null"},
-                ],
-                "description": "Abstract / registration deadline(s) as human-readable text. Use a single comma-separated string when there are multiple (e.g. 'Jun 12, Aug 21').",
+            "abstract": {
+                "type": ["array", "null"],
+                "items": {"type": ["string", "null"]},
+                "description": (
+                    "Abstract / registration deadline per submission round as 'YYYY-MM-DD HH:MM' "
+                    "(same timezone as `deadline`; null for rounds without one). null if none."
+                ),
             },
-            "rebut": {
-                "type": ["string", "null"],
-                "description": "Rebuttal / author response window as text.",
+            "rebuttal": {
+                "type": ["array", "null"],
+                "items": {"type": "array", "items": {"type": "string"}},
+                "description": "Rebuttal window per round as [start, end] pairs of 'YYYY-MM-DD'. null if none.",
+            },
+            "early_reject": {
+                "type": ["array", "null"],
+                "items": {"type": "string"},
+                "description": "Early-reject notification date per round, 'YYYY-MM-DD'. null if none.",
+            },
+            "notification": {
+                "type": ["array", "null"],
+                "items": {"type": "string"},
+                "description": "Final notification date per round, 'YYYY-MM-DD'. null if none.",
             },
             "timezone": {
                 "type": ["string", "null"],
                 "description": (
-                    "Timezone in POSIX tz format with INVERTED sign "
-                    "(UTC+7 → 'Etc/GMT-7'). null means AoE (UTC-12), which is the default."
+                    "Timezone the deadlines are stated in: 'AoE', 'UTC', 'UTC+7', or an IANA name "
+                    "such as 'America/Los_Angeles' (never abbreviations like PT/EDT). "
+                    "null means AoE (UTC-12), which is the default."
                 ),
             },
-            "date": {
-                "type": ["string", "null"],
-                "description": "Conference dates, e.g. 'October 13-17'.",
-            },
+            "start": {"type": ["string", "null"], "description": "First day of the event, 'YYYY-MM-DD'."},
+            "end": {"type": ["string", "null"], "description": "Last day of the event, 'YYYY-MM-DD'."},
             "place": {"type": ["string", "null"], "description": "City, Country."},
             "comment": {
                 "type": ["string", "null"],
@@ -185,8 +195,9 @@ STATUS RULES:
 
 For EXP and EXPCFP entries, fill in as many fields as possible from the page or prior year.
 
-TIMEZONE NOTE: The field uses INVERTED POSIX sign. UTC+7 → "Etc/GMT-7". \
-Most conferences use AoE (UTC-12) — leave the timezone field null in that case.
+DATES: give every date with its full year. Times exactly as the CFP states them, \
+with the zone in `timezone` (IANA name, 'UTC+7' style offset, or null for AoE). \
+Per-round lists must have one item per submission deadline, in the same order.
 """
 
 
@@ -231,19 +242,29 @@ def extract(page_text: str, url: str, prior_entry: dict | None = None) -> dict:
     raise RuntimeError("Groq did not invoke the extraction tool")
 
 
-_TRAILING_YEAR_RE = re.compile(r",?\s*\b(19|20)\d{2}\b\.?\s*$")
-_INLINE_YEAR_RE  = re.compile(r",?\s*\b(19|20)\d{2}\b")
+_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+_DT_RE = re.compile(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$")
+_SUFFIX = {"PS": "posters", "WK": "workshop", "CRS": "school", "MISC": "misc", "JRN": "journal"}
 
 
-def _strip_years(value: str) -> str:
-    """
-    Remove year references from rebut/date fields.
-    'Oct 5-10, 2026'      → 'Oct 5-10'
-    'March 1-4, 2027'     → 'March 1-4'
-    'Dec 8-12, 2025'      → 'Dec 8-12'
-    'Sep 28, Oct 5, 2026' → 'Sep 28, Oct 5'
-    """
-    return _INLINE_YEAR_RE.sub("", value).strip().rstrip(",").strip()
+def make_id(name: str, year: int, type_tag: str = "", taken: set | None = None) -> str:
+    """Stable venue id, e.g. 'ACM CCS' 2027 -> 'acm-ccs-2027' (see _data/SCHEMA.md)."""
+    s = name.lower().replace("&", "").replace("@", "-at-").replace("+", "-")
+    base = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    vid = f"{base}-{year}"
+    if taken and vid in taken:
+        vid = f"{vid}-{_SUFFIX.get(type_tag, 'track')}"
+    return vid
+
+
+def _clean_list(vals, pattern):
+    """Keep a per-round list only if every non-null item matches *pattern*."""
+    if not vals:
+        return None
+    vals = [v.strip() if isinstance(v, str) else v for v in vals]
+    if all(v is None or (isinstance(v, str) and pattern.match(v)) for v in vals) and any(vals):
+        return vals
+    return None
 
 
 def to_entry(data: dict) -> dict:
@@ -272,25 +293,30 @@ def to_entry(data: dict) -> dict:
     for key in ("name", "description", "year", "link"):
         if data.get(key) is not None:
             entry[key] = data[key]
-
-    if data.get("abdeadline"):
-        ab = data["abdeadline"]
-        ab_str = ", ".join(ab) if isinstance(ab, list) else ab
-        entry["abdeadline"] = _strip_years(ab_str)
+    if entry.get("name") and entry.get("year"):
+        entry["id"] = make_id(entry["name"], entry["year"], type_tag)
 
     if data.get("deadline"):
         entry["deadline"] = data["deadline"]
-    elif data["status"] in ("EXP", "EXPCFP"):
-        entry["deadline"] = ["TBD"]
-
-    if data.get("rebut"):
-        entry["rebut"] = _strip_years(data["rebut"])
 
     if data.get("timezone"):
         entry["timezone"] = data["timezone"]
 
-    if data.get("date"):
-        entry["date"] = _strip_years(data["date"])
+    ab = _clean_list(data.get("abstract"), _DT_RE)
+    if ab:
+        entry["abstract"] = ab
+    reb = data.get("rebuttal")
+    if reb and all(isinstance(p, list) and len(p) == 2 and all(_DATE_RE.match(str(x)) for x in p) for p in reb):
+        entry["rebuttal"] = reb
+    for key in ("early_reject", "notification"):
+        vals = _clean_list(data.get(key), _DATE_RE)
+        if vals:
+            entry[key] = vals
+
+    if data.get("start") and _DATE_RE.match(str(data["start"])):
+        entry["start"] = data["start"]
+        if data.get("end") and _DATE_RE.match(str(data["end"])):
+            entry["end"] = data["end"]
 
     if data.get("place"):
         entry["place"] = data["place"]
