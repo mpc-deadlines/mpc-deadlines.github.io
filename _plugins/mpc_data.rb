@@ -85,7 +85,11 @@ module MPC
       abbr = zone[:label]
       offset = zone[:offset_label]
     else
-      local = zone[:tz].local_time(y, mo, d, h, mi, 0) { |periods| periods.first }
+      begin
+        local = zone[:tz].local_time(y, mo, d, h, mi, 0) { |periods| periods.first }
+      rescue TZInfo::PeriodNotFound
+        raise DataError, "time '#{s}' does not exist in #{zone[:id]} (skipped by a daylight-saving change)"
+      end
       utc = local.utc
       abbr = local.zone.to_s
       abbr = offset_label(local.utc_offset) if abbr.empty? || abbr.start_with?("+", "-")
@@ -209,8 +213,8 @@ module MPC
     zone = zone(e["timezone"])
 
     raw_dl = e["deadline"]
-    raw_dl = [raw_dl] if raw_dl.is_a?(String)
-    raw_dl ||= []
+    raw_dl = [] if raw_dl.nil?
+    raw_dl = [raw_dl] unless raw_dl.is_a?(Array) # unquoted YAML dates arrive as Date/Time
     raise DataError, "deadline required unless rolling: true" if raw_dl.empty? && !rolling
     raise DataError, "rolling venues must not list deadlines" if rolling && !raw_dl.empty?
 

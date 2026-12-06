@@ -240,15 +240,21 @@ def _conservative_merge(existing: dict, new: dict) -> dict:
     return merged
 
 
+# Dates tied to one edition; never carried into the next year's entry.
+YEAR_BOUND_FIELDS = ("abstract", "extended_from", "rebuttal", "early_reject", "notification", "start", "end", "date")
+
+
 def _merge_new_year(prior: dict, new: dict) -> dict:
     """
     Build the entry for a new year from *prior* (template) and *new* (LLM output).
 
     Rules:
     - Always take from new:  year, link, tags
-    - Take from new if non-empty, else keep prior:  deadline, abstract, rebuttal,
-                                                     early_reject, notification, start,
-                                                     end, date, place, comment, timezone
+    - Take from new if non-empty, else keep prior:  deadline, place, comment, timezone
+    - Take from new if non-empty, else drop:  abstract, extended_from, rebuttal, early_reject,
+                                              notification, start, end, date
+      (last year's dates would fail validation: event year != year, notification
+      before the new paper deadline)
     - Always keep from prior:  name, description, conference  (stable across years)
     - Never add a field that didn't exist in prior (blocks hallucinated fields)
     """
@@ -263,12 +269,14 @@ def _merge_new_year(prior: dict, new: dict) -> dict:
 
     # Override with LLM value if it found something real; else keep prior's value
     # as a placeholder so the field isn't lost
-    for field in ("deadline", "abstract", "rebuttal", "early_reject", "notification",
+    for field in ("deadline", "abstract", "extended_from", "rebuttal", "early_reject", "notification",
                   "start", "end", "date", "place", "comment", "timezone"):
         val = new.get(field)
         real = val and val != ["TBD"] and val != "TBD"
         if real:
             merged[field] = val
+        elif field in YEAR_BOUND_FIELDS:
+            merged.pop(field, None)
         # else: leave prior's value in place (acts as a human-review placeholder)
 
     # Tags: use new tags (domain/type/CORE already verified by pipeline)

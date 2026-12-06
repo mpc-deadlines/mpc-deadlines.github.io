@@ -1,5 +1,6 @@
 {%- assign v = include.v -%}
 {%- assign h = include.h | default: 3 -%}
+{%- if h == 1 %}{% capture rel %}{{ site.baseurl }}/venue/{% endcapture %}{% assign relx = "/" %}{% assign relc = "" %}{% else %}{% assign rel = "#" %}{% assign relx = "" %}{% assign relc = ' class="js-jump"' %}{% endif -%}
 {%- if v.parent -%}{%- assign t = v.title | append: " (" | append: v.type.short | append: " track)" -%}{%- else -%}{%- assign t = v.title -%}{%- endif -%}
 {%- assign nr = v.next_round | default: 0 -%}
 {%- assign next = v.rounds[nr] -%}
@@ -40,9 +41,9 @@
     <p class="v-meta">
       {%- if v.event_text %}<span class="m-item"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg><span class="sr-only">Event dates: </span>{{ v.event_text }}</span>{% endif -%}
       {%- if v.place %}<span class="m-item"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><a href="{{ v.map_url }}" target="_blank" rel="noopener"><span class="sr-only">Location: </span>{{ v.place }}</a></span>{% endif -%}
-      {%- if v.conference %}<span class="m-item">Co-located with {% if v.conference_id %}<a href="#{{ v.conference_id }}" class="js-jump">{{ v.conference }}</a>{% else %}{{ v.conference }}{% endif %}</span>{% endif -%}
-      {%- if v.parent_title %}<span class="m-item">{{ v.parent_label }} <a href="#{{ v.parent }}" class="js-jump">{{ v.parent_title }}</a></span>{% endif -%}
-      {%- for c in v.children %}<span class="m-item">Also: <a href="#{{ c.id }}" class="js-jump">{{ c.label }}</a></span>{% endfor -%}
+      {%- if v.conference %}<span class="m-item">Co-located with {% if v.conference_id %}<a href="{{ rel }}{{ v.conference_id }}{{ relx }}"{{ relc }}>{{ v.conference }}</a>{% else %}{{ v.conference }}{% endif %}</span>{% endif -%}
+      {%- if v.parent_title %}<span class="m-item">{{ v.parent_label }} <a href="{{ rel }}{{ v.parent }}{{ relx }}"{{ relc }}>{{ v.parent_title }}</a></span>{% endif -%}
+      {%- for c in v.children %}<span class="m-item">Also: <a href="{{ rel }}{{ c.id }}{{ relx }}"{{ relc }}>{{ c.label }}</a></span>{% endfor -%}
     </p>
 
     {%- if v.rounds.size > 0 %}
