@@ -1,0 +1,9 @@
+---
+layout: null
+sitemap: false
+---
+User-agent: *
+Allow: /
+Disallow: /pr-assets/
+
+Sitemap: {{ '/sitemap.xml' | prepend: site.baseurl | prepend: site.url }}

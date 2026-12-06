@@ -10,20 +10,28 @@
   <title>{{ page_title }}</title>
   <meta name="description" content="{{ page_desc | strip_html | strip_newlines | truncate: 200 }}">
   <link rel="canonical" href="{{ canonical }}">
+  {%- if site.baseurl != "" %}
+  <meta name="robots" content="noindex, nofollow">{% comment %} PR previews live under /pr-preview/ on the same domain {% endcomment %}
+  {%- endif %}
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e0f12" media="(prefers-color-scheme: dark)">
 
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
   <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:title" content="{{ page_title }}">
   <meta property="og:description" content="{{ page_desc | strip_html | strip_newlines | truncate: 200 }}">
   <meta property="og:url" content="{{ canonical }}">
   <meta property="og:image" content="{{ '/static/img/og.png' | prepend: site.baseurl | prepend: site.url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.title }}: submission deadlines for cryptography, security and privacy venues">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@{{ site.twitter_username }}">
   <meta name="twitter:title" content="{{ page_title }}">
   <meta name="twitter:description" content="{{ page_desc | strip_html | strip_newlines | truncate: 200 }}">
+  <meta name="twitter:image" content="{{ '/static/img/og.png' | prepend: site.baseurl | prepend: site.url }}">
 
   <link rel="icon" href="{{ '/static/img/favicon.svg' | prepend: site.baseurl }}" type="image/svg+xml">
   <link rel="icon" href="{{ '/static/img/favicon.png' | prepend: site.baseurl }}" type="image/png" sizes="32x32">
@@ -36,7 +44,7 @@
     /* Theme before first paint (no flash). Stored choice: light | dark | auto. */
     (function () { try { var t = localStorage.getItem("mpc:theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {} })();
   </script>
-  {%- if page.venue %}{% include venue-jsonld.html v=page.venue %}{% endif %}
+  {%- if page.venue %}{% include venue-jsonld.html v=page.venue %}{% elsif page.url == "/" %}{% include site-jsonld.html %}{% endif %}
   <script type="module" src="{{ '/static/js/app.js' | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}"></script>
 </head>
 <body>
