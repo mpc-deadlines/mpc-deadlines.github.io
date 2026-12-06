@@ -25,7 +25,9 @@
   <meta name="twitter:title" content="{{ page_title }}">
   <meta name="twitter:description" content="{{ page_desc | strip_html | strip_newlines | truncate: 200 }}">
 
-  <link rel="icon" href="{{ '/static/img/favicon.png' | prepend: site.baseurl }}">
+  <link rel="icon" href="{{ '/static/img/favicon.svg' | prepend: site.baseurl }}" type="image/svg+xml">
+  <link rel="icon" href="{{ '/static/img/favicon.png' | prepend: site.baseurl }}" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="{{ '/static/img/apple-touch-icon.png' | prepend: site.baseurl }}">
   <link rel="alternate" type="text/calendar" title="All deadlines (iCalendar)" href="{{ '/calendar/all.ics' | prepend: site.baseurl }}">
   <link rel="preload" href="{{ '/static/fonts/ibm-plex-sans-latin-400-normal.woff2' | prepend: site.baseurl }}" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{{ '/static/fonts/ibm-plex-mono-latin-400-normal.woff2' | prepend: site.baseurl }}" as="font" type="font/woff2" crossorigin>
@@ -44,7 +46,7 @@
   <header class="topbar">
     <div class="topbar-in">
       <a class="brand" href="{{ '/' | prepend: site.baseurl }}">
-        <svg class="ic brand-ic" aria-hidden="true"><use href="#i-hourglass"/></svg>
+        <svg class="brand-logo" viewBox="0 0 32 32" aria-hidden="true"><rect class="bl-tile" width="32" height="32" rx="8"/><g class="bl-mark" stroke-width="1.8" stroke-linejoin="round"><path d="M9.5 7.5h13L16 16z" fill="none"/><path d="M16 16l6.5 8.5h-13z" fill-opacity=".38"/></g><g class="bl-dots"><circle cx="9.5" cy="7.5" r="2.5"/><circle cx="22.5" cy="7.5" r="2.5"/><circle cx="16" cy="16" r="2.5"/><circle cx="9.5" cy="24.5" r="2.5"/><circle cx="22.5" cy="24.5" r="2.5"/></g></svg>
         <span>{{ site.title }}</span>
       </a>
       <div class="topbar-tools">
