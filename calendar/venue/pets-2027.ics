@@ -1,0 +1,219 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PETS 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:pets-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART:20260601T115900Z
+DTEND:20260601T115900Z
+SUMMARY:PETS 2027 · Paper deadline (round 1/4)
+DESCRIPTION:Paper submission deadline: 2026-05-31 23:59 AoE (UTC−12)\nPri
+ vacy Enhancing Technologies Symposium\nEvent: 15–20 Jul 2027 · Delft\, 
+ The Netherlands\nCFP: https://petsymposium.org/cfp27.php\nDetails: https:/
+ /mpc-deadlines.github.io/venue/pets-2027/
+URL:https://mpc-deadlines.github.io/venue/pets-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pets-2027-rebuttal-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260718
+SUMMARY:PETS 2027 · Rebuttal window (round 1/4)
+DESCRIPTION:Rebuttal window: 11–17 Jul 2026\nPrivacy Enhancing Technologi
+ es Symposium\nEvent: 15–20 Jul 2027 · Delft\, The Netherlands\nCFP: htt
+ ps://petsymposium.org/cfp27.php\nDetails: https://mpc-deadlines.github.io/
+ venue/pets-2027/
+URL:https://mpc-deadlines.github.io/venue/pets-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pets-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:PETS 2027 · Notification (round 1/4)
+DESCRIPTION:Notification: 1 Aug 2026\nPrivacy Enhancing Technologies Sympos
+ ium\nEvent: 15–20 Jul 2027 · Delft\, The Netherlands\nCFP: https://pets
+ ymposium.org/cfp27.php\nDetails: https://mpc-deadlines.github.io/venue/pet
+ s-2027/
+URL:https://mpc-deadlines.github.io/venue/pets-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pets-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART:20260901T115900Z
+DTEND:20260901T115900Z
+SUMMARY:PETS 2027 · Paper deadline (round 2/4)
+DESCRIPTION:Paper submission deadline: 2026-08-31 23:59 AoE (UTC−12)\nPri
+ vacy Enhancing Technologies Symposium\nEvent: 15–20 Jul 2027 · Delft\, 
+ The Netherlands\nCFP: https://petsymposium.org/cfp27.php\nDetails: https:/
+ /mpc-deadlines.github.io/venue/pets-2027/
+URL:https://mpc-deadlines.github.io/venue/pets-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pets-2027-rebuttal-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261017
+SUMMARY:PETS 2027 · Rebuttal window (round 2/4)
+DESCRIPTION:Rebuttal window: 10–16 Oct 2026\nPrivacy Enhancing Technologi
+ es Symposium\nEvent: 15–20 Jul 2027 · Delft\, The Netherlands\nCFP: htt
+ ps://petsymposium.org/cfp27.php\nDetails: https://mpc-deadlines.github.io/
+ venue/pets-2027/
+URL:https://mpc-deadlines.github.io/venue/pets-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pets-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:PETS 2027 · Notification (round 2/4)
+DESCRIPTION:Notification: 1 Nov 2026\nPrivacy Enhancing Technologies Sympos
+ ium\nEvent: 15–20 Jul 2027 · Delft\, The Netherlands\nCFP: https://pets
+ ymposium.org/cfp27.php\nDetails: https://mpc-deadlines.github.io/venue/pet
+ s-2027/
+URL:https://mpc-deadlines.github.io/venue/pets-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pets-2027-paper-r3@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART:20261201T115900Z
+DTEND:20261201T115900Z
+SUMMARY:PETS 2027 · Paper deadline (round 3/4)
+DESCRIPTION:Paper submission deadline: 2026-11-30 23:59 AoE (UTC−12)\nPri
+ vacy Enhancing Technologies Symposium\nEvent: 15–20 Jul 2027 · Delft\, 
+ The Netherlands\nCFP: https://petsymposium.org/cfp27.php\nDetails: https:/
+ /mpc-deadlines.github.io/venue/pets-2027/
+URL:https://mpc-deadlines.github.io/venue/pets-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pets-2027-rebuttal-r3@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270120
+SUMMARY:PETS 2027 · Rebuttal window (round 3/4)
+DESCRIPTION:Rebuttal window: 12–19 Jan 2027\nPrivacy Enhancing Technologi
+ es Symposium\nEvent: 15–20 Jul 2027 · Delft\, The Netherlands\nCFP: htt
+ ps://petsymposium.org/cfp27.php\nDetails: https://mpc-deadlines.github.io/
+ venue/pets-2027/
+URL:https://mpc-deadlines.github.io/venue/pets-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pets-2027-notification-r3@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:PETS 2027 · Notification (round 3/4)
+DESCRIPTION:Notification: 1 Feb 2027\nPrivacy Enhancing Technologies Sympos
+ ium\nEvent: 15–20 Jul 2027 · Delft\, The Netherlands\nCFP: https://pets
+ ymposium.org/cfp27.php\nDetails: https://mpc-deadlines.github.io/venue/pet
+ s-2027/
+URL:https://mpc-deadlines.github.io/venue/pets-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pets-2027-paper-r4@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART:20270301T115900Z
+DTEND:20270301T115900Z
+SUMMARY:PETS 2027 · Paper deadline (round 4/4)
+DESCRIPTION:Paper submission deadline: 2027-02-28 23:59 AoE (UTC−12)\nPri
+ vacy Enhancing Technologies Symposium\nEvent: 15–20 Jul 2027 · Delft\, 
+ The Netherlands\nCFP: https://petsymposium.org/cfp27.php\nDetails: https:/
+ /mpc-deadlines.github.io/venue/pets-2027/
+URL:https://mpc-deadlines.github.io/venue/pets-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pets-2027-rebuttal-r4@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270417
+SUMMARY:PETS 2027 · Rebuttal window (round 4/4)
+DESCRIPTION:Rebuttal window: 10–16 Apr 2027\nPrivacy Enhancing Technologi
+ es Symposium\nEvent: 15–20 Jul 2027 · Delft\, The Netherlands\nCFP: htt
+ ps://petsymposium.org/cfp27.php\nDetails: https://mpc-deadlines.github.io/
+ venue/pets-2027/
+URL:https://mpc-deadlines.github.io/venue/pets-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pets-2027-notification-r4@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:PETS 2027 · Notification (round 4/4)
+DESCRIPTION:Notification: 1 May 2027\nPrivacy Enhancing Technologies Sympos
+ ium\nEvent: 15–20 Jul 2027 · Delft\, The Netherlands\nCFP: https://pets
+ ymposium.org/cfp27.php\nDetails: https://mpc-deadlines.github.io/venue/pet
+ s-2027/
+URL:https://mpc-deadlines.github.io/venue/pets-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pets-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270721
+SUMMARY:PETS 2027
+DESCRIPTION:PETS 2027 (Privacy Enhancing Technologies Symposium)\nPrivacy E
+ nhancing Technologies Symposium\nEvent: 15–20 Jul 2027 · Delft\, The Ne
+ therlands\nCFP: https://petsymposium.org/cfp27.php\nDetails: https://mpc-d
+ eadlines.github.io/venue/pets-2027/
+LOCATION:Delft\, The Netherlands
+URL:https://mpc-deadlines.github.io/venue/pets-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:INDOCRYPT 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:indocrypt-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART:20260828T115900Z
+DTEND:20260828T115900Z
+SUMMARY:INDOCRYPT 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-08-27 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Cryptology in India\nEvent: 13–16 Dec 2026 · B
+ engaluru\, India\nCFP: https://indocrypt2026.cdacb.in/#home\nDetails: http
+ s://mpc-deadlines.github.io/venue/indocrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/indocrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indocrypt-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:INDOCRYPT 2026 · Notification
+DESCRIPTION:Notification: 10 Oct 2026\nInternational Conference on Cryptolo
+ gy in India\nEvent: 13–16 Dec 2026 · Bengaluru\, India\nCFP: https://in
+ docrypt2026.cdacb.in/#home\nDetails: https://mpc-deadlines.github.io/venue
+ /indocrypt-2026/
+URL:https://mpc-deadlines.github.io/venue/indocrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indocrypt-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261217
+SUMMARY:INDOCRYPT 2026
+DESCRIPTION:INDOCRYPT 2026 (International Conference on Cryptology in India
+ )\nInternational Conference on Cryptology in India\nEvent: 13–16 Dec 202
+ 6 · Bengaluru\, India\nCFP: https://indocrypt2026.cdacb.in/#home\nDetails
+ : https://mpc-deadlines.github.io/venue/indocrypt-2026/
+LOCATION:Bengaluru\, India
+URL:https://mpc-deadlines.github.io/venue/indocrypt-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

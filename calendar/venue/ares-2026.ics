@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ARES 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ares-2026-abstract@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART:20260303T115900Z
+DTEND:20260303T115900Z
+SUMMARY:ARES 2026 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2026-03-02 23:59 AoE (UTC−12)
+ \nInternational Conference on Availability\, Reliability and Security\nEve
+ nt: 24–27 Aug 2026 · Linköping\, Sweden\nCFP: https://www.ares-confere
+ nce.eu\nDetails: https://mpc-deadlines.github.io/venue/ares-2026/
+URL:https://mpc-deadlines.github.io/venue/ares-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ares-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART:20260310T115900Z
+DTEND:20260310T115900Z
+SUMMARY:ARES 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-03-09 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Availability\, Reliability and Security\nEvent: 2
+ 4–27 Aug 2026 · Linköping\, Sweden\nCFP: https://www.ares-conference.e
+ u\nDetails: https://mpc-deadlines.github.io/venue/ares-2026/
+URL:https://mpc-deadlines.github.io/venue/ares-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ares-2026-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:ARES 2026 · Notification
+DESCRIPTION:Notification: 13 May 2026\nInternational Conference on Availabi
+ lity\, Reliability and Security\nEvent: 24–27 Aug 2026 · Linköping\, S
+ weden\nCFP: https://www.ares-conference.eu\nDetails: https://mpc-deadlines
+ .github.io/venue/ares-2026/
+URL:https://mpc-deadlines.github.io/venue/ares-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ares-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260828
+SUMMARY:ARES 2026
+DESCRIPTION:ARES 2026 (International Conference on Availability\, Reliabili
+ ty and Security)\nInternational Conference on Availability\, Reliability a
+ nd Security\nEvent: 24–27 Aug 2026 · Linköping\, Sweden\nCFP: https://
+ www.ares-conference.eu\nDetails: https://mpc-deadlines.github.io/venue/are
+ s-2026/
+LOCATION:Linköping\, Sweden
+URL:https://mpc-deadlines.github.io/venue/ares-2026/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

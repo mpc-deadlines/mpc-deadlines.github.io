@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EuroSys 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:eurosys-2027-abstract-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART:20260508T115900Z
+DTEND:20260508T115900Z
+SUMMARY:EuroSys 2027 · Abstract deadline (round 1/2)
+DESCRIPTION:Abstract registration deadline: 2026-05-07 23:59 AoE (UTC−12)
+ \nThe European Conference on Computer Systems\nEvent: 19–23 Apr 2027 · 
+ Rabat\, Morocco\nCFP: https://2027.eurosys.org\nDetails: https://mpc-deadl
+ ines.github.io/venue/eurosys-2027/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART:20260515T115900Z
+DTEND:20260515T115900Z
+SUMMARY:EuroSys 2027 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-05-14 23:59 AoE (UTC−12)\nThe
+  European Conference on Computer Systems\nEvent: 19–23 Apr 2027 · Rabat
+ \, Morocco\nCFP: https://2027.eurosys.org\nDetails: https://mpc-deadlines.
+ github.io/venue/eurosys-2027/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-rebuttal-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260801
+SUMMARY:EuroSys 2027 · Rebuttal window (round 1/2)
+DESCRIPTION:Rebuttal window: 29–31 Jul 2026\nThe European Conference on C
+ omputer Systems\nEvent: 19–23 Apr 2027 · Rabat\, Morocco\nCFP: https://
+ 2027.eurosys.org\nDetails: https://mpc-deadlines.github.io/venue/eurosys-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:EuroSys 2027 · Notification (round 1/2)
+DESCRIPTION:Notification: 21 Aug 2026\nThe European Conference on Computer 
+ Systems\nEvent: 19–23 Apr 2027 · Rabat\, Morocco\nCFP: https://2027.eur
+ osys.org\nDetails: https://mpc-deadlines.github.io/venue/eurosys-2027/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-abstract-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART:20260918T115900Z
+DTEND:20260918T115900Z
+SUMMARY:EuroSys 2027 · Abstract deadline (round 2/2)
+DESCRIPTION:Abstract registration deadline: 2026-09-17 23:59 AoE (UTC−12)
+ \nThe European Conference on Computer Systems\nEvent: 19–23 Apr 2027 · 
+ Rabat\, Morocco\nCFP: https://2027.eurosys.org\nDetails: https://mpc-deadl
+ ines.github.io/venue/eurosys-2027/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART:20260925T115900Z
+DTEND:20260925T115900Z
+SUMMARY:EuroSys 2027 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2026-09-24 23:59 AoE (UTC−12)\nThe
+  European Conference on Computer Systems\nEvent: 19–23 Apr 2027 · Rabat
+ \, Morocco\nCFP: https://2027.eurosys.org\nDetails: https://mpc-deadlines.
+ github.io/venue/eurosys-2027/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-rebuttal-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270109
+SUMMARY:EuroSys 2027 · Rebuttal window (round 2/2)
+DESCRIPTION:Rebuttal window: 6–8 Jan 2027\nThe European Conference on Com
+ puter Systems\nEvent: 19–23 Apr 2027 · Rabat\, Morocco\nCFP: https://20
+ 27.eurosys.org\nDetails: https://mpc-deadlines.github.io/venue/eurosys-202
+ 7/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:EuroSys 2027 · Notification (round 2/2)
+DESCRIPTION:Notification: 29 Jan 2027\nThe European Conference on Computer 
+ Systems\nEvent: 19–23 Apr 2027 · Rabat\, Morocco\nCFP: https://2027.eur
+ osys.org\nDetails: https://mpc-deadlines.github.io/venue/eurosys-2027/
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurosys-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270424
+SUMMARY:EuroSys 2027
+DESCRIPTION:EuroSys 2027 (The European Conference on Computer Systems)\nThe
+  European Conference on Computer Systems\nEvent: 19–23 Apr 2027 · Rabat
+ \, Morocco\nCFP: https://2027.eurosys.org\nDetails: https://mpc-deadlines.
+ github.io/venue/eurosys-2027/
+LOCATION:Rabat\, Morocco
+URL:https://mpc-deadlines.github.io/venue/eurosys-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

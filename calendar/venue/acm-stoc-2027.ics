@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACM STOC 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:acm-stoc-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART:20261103T115900Z
+DTEND:20261103T115900Z
+SUMMARY:ACM STOC 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-11-02 23:59 AoE (UTC−12)\nACM
+  Symposium on Theory of Computing\nEvent: 6–11 Jun 2027 · Atlanta\, Geo
+ rgia\nCFP: https://acm-stoc.org/stoc2027/\nDetails: https://mpc-deadlines.
+ github.io/venue/acm-stoc-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-stoc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-stoc-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:ACM STOC 2027 · Notification
+DESCRIPTION:Notification: 1 Feb 2027\nACM Symposium on Theory of Computing\
+ nEvent: 6–11 Jun 2027 · Atlanta\, Georgia\nCFP: https://acm-stoc.org/st
+ oc2027/\nDetails: https://mpc-deadlines.github.io/venue/acm-stoc-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-stoc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-stoc-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261206T142120Z
+SEQUENCE:29942781
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270612
+SUMMARY:ACM STOC 2027
+DESCRIPTION:ACM STOC 2027 (ACM Symposium on Theory of Computing)\nACM Sympo
+ sium on Theory of Computing\nEvent: 6–11 Jun 2027 · Atlanta\, Georgia\n
+ CFP: https://acm-stoc.org/stoc2027/\nDetails: https://mpc-deadlines.github
+ .io/venue/acm-stoc-2027/
+LOCATION:Atlanta\, Georgia
+URL:https://mpc-deadlines.github.io/venue/acm-stoc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
