@@ -13,6 +13,9 @@ layout: default
   </div>
   <p class="venue-page-links">
     <a class="btn" href="{{ '/' | prepend: site.baseurl }}#{{ v.id }}">See it in the full list</a>
+    {%- unless v.rolling %}
+    <a class="btn" href="{{ '/planner/' | prepend: site.baseurl }}?v={{ v.id }}"><svg class="ic" aria-hidden="true"><use href="#i-route"/></svg>Plan around this venue</a>
+    {%- endunless %}
     <a class="btn" href="{{ '/calendar/venue/' | append: v.id | append: '.ics' | prepend: site.baseurl }}" download><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>All milestones (.ics)</a>
   </p>
 </main>

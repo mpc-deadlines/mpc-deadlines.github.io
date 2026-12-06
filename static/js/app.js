@@ -883,6 +883,9 @@ function syncTzSelect() {
     sel.insertBefore(opt, sel.lastElementChild);
   }
   sel.value = tzMode;
+  // Other page scripts (the planner) read the active zone from here.
+  document.documentElement.dataset.tz = tzId();
+  document.documentElement.dataset.tzMode = tzMode;
 }
 function initTz() {
   const sel = $("#tz-select");
@@ -900,9 +903,10 @@ function initTz() {
     fmtCache.clear();
     store.set("mpc:tz", mode);
     ensure();
-    renderTimes();
-    applyAll();
-    $("#status-live").textContent = `Times now shown in ${mode === "local" ? `local time (${LOCAL_TZ})` : mode}`;
+    if (els.size) { renderTimes(); applyAll(); }
+    document.dispatchEvent(new CustomEvent("mpc:tzchange"));
+    const live = $("#status-live") || $("#pl-live");
+    if (live) live.textContent = `Times now shown in ${mode === "local" ? `local time (${LOCAL_TZ})` : mode}`;
   };
   sel.addEventListener("change", () => {
     if (sel.value !== "custom") { set(sel.value); return; }
@@ -1111,7 +1115,10 @@ async function main() {
   initTheme();
   initStar();
   $$(".venue").forEach((el) => els.set(el.dataset.id, el));
-  if (!els.size) return;
+  if (!els.size) {
+    if ($("[data-planner]")) initTz(); // the planner renders its own content
+    return;
+  }
   readFilterMeta();
   initTz();
   let data;
