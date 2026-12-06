@@ -1,52 +1,35 @@
 ---
-filter1:
-  - name: Theory
-    tag: THEORY
-  - name: Practical
-    tag: PRACT
-  - name: Applied
-    tag: APPLIED
-  - name: Machine Learning
-    tag: PPML
-  - name: Hardware
-    tag: HW
-  - name: SoKs
-    tag: SOK
-  - name: Position
-    tag: POS
+# Filter groups shown on the page. `tag` is what entries use in
+# _data/conferences.yml; `slug` is used in URLs (?domain=theory) and feed
+# paths (/calendar/domain/theory.ics); `short` is the compact badge label.
+# See _data/SCHEMA.md.
 
-filter2:
-  - name: Conferences
-    tag: CNF
-  - name: Journals
-    tag: JRN
-  - name: Workshops
-    tag: WK
-  - name: Posters
-    tag: PS
-  - name: Crypto Schools
-    tag: CRS
-  - name: Miscellaneous
-    tag: MISC
+filter1: # Research Domain
+  - {name: Theory, tag: THEORY, slug: theory, short: Theory}
+  - {name: Practical, tag: PRACT, slug: practical, short: Practical}
+  - {name: Applied, tag: APPLIED, slug: applied, short: Applied}
+  - {name: Machine Learning, tag: PPML, slug: ml, short: ML}
+  - {name: Hardware, tag: HW, slug: hardware, short: HW}
+  - {name: SoKs, tag: SOK, slug: sok, short: SoK}
+  - {name: Position, tag: POS, slug: position, short: Position}
 
-filter3:
-  - name: A*
-    tag: COREAS
-  - name: A
-    tag: COREA
-  - name: B
-    tag: COREB
-  - name: C
-    tag: COREC
-  - name: National
-    tag: COREN
-  - name: Unranked
-    tag: COREU
-  - name: Not classified
-    tag: COREO
-    
-filter4:
-  - name: Expected
-    tag: EXP
-  - name: Expected CFP
-    tag: EXPCFP
+filter2: # Publication Type
+  - {name: Conferences, tag: CNF, slug: conferences, short: Conf}
+  - {name: Journals, tag: JRN, slug: journals, short: Journal}
+  - {name: Workshops, tag: WK, slug: workshops, short: Workshop}
+  - {name: Posters, tag: PS, slug: posters, short: Poster}
+  - {name: Crypto Schools, tag: CRS, slug: schools, short: School}
+  - {name: Miscellaneous, tag: MISC, slug: misc, short: Misc}
+
+filter3: # CORE Ranking (entries without a CORE tag count as "Not classified")
+  - {name: "A*", tag: COREAS, slug: a-star, short: "A*"}
+  - {name: A, tag: COREA, slug: a, short: A}
+  - {name: B, tag: COREB, slug: b, short: B}
+  - {name: C, tag: COREC, slug: c, short: C}
+  - {name: National, tag: COREN, slug: national, short: Nat}
+  - {name: Unranked, tag: COREU, slug: unranked, short: Unranked}
+  - {name: Not classified, tag: COREO, slug: not-classified, short: "—"}
+
+filter4: # Status flags
+  - {name: Expected, tag: EXP, slug: expected, short: Expected}
+  - {name: Expected CFP, tag: EXPCFP, slug: expected-cfp, short: CFP pending}

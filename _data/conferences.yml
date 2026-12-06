@@ -1,674 +1,930 @@
 ---
 # CORE A*
+
 - name: ACM CCS
+  id: acm-ccs-2027
   description: ACM Conference on Computer and Communications Security
   year: 2027
-  link: https://www.sigsac.org/ccs/CCS2027/
-  abdeadline: Jan 07, Apr 22
+  link: "https://www.sigsac.org/ccs/CCS2027/"
+  abstract:
+    - "2027-01-07 23:59"
+    - "2027-04-22 23:59"
   deadline:
     - "2027-01-14 23:59"
     - "2027-04-29 23:59"
-  rebut: March 17-20, June 29 - July 01
-  date: November 15-19
-  place: Atlanta, USA
-  comment: 2 deadlines. Notifications - April 09, July 17.
-  tags: [PRACT, APPLIED, CNF, COREAS, EXPCFP] 
-  
+  rebuttal:
+    - ["2027-03-17", "2027-03-20"]
+    - ["2027-06-29", "2027-07-01"]
+  notification:
+    - "2027-04-09"
+    - "2027-07-17"
+  start: "2027-11-15"
+  end: "2027-11-19"
+  place: "Atlanta, USA"
+  tags: [PRACT, APPLIED, CNF, COREAS, EXPCFP]
+
 - name: ACM STOC
+  id: acm-stoc-2027
   description: ACM Symposium on Theory of Computing
   year: 2027
-  link: https://acm-stoc.org/stoc2027/
-  deadline: ["2026-11-02 19:59"]
-  date: June 06-11
-  place: Atlanta, Georgia
-  comment: Notification - February 01.
+  link: "https://acm-stoc.org/stoc2027/"
+  deadline: ["2026-11-02 23:59"]
+  notification: "2027-02-01"
+  start: "2027-06-06"
+  end: "2027-06-11"
+  place: "Atlanta, Georgia"
   tags: [THEORY, CNF, COREAS]
-  
+
 - name: CRYPTO
+  id: crypto-2026
   description: International Cryptology Conference
   year: 2026
-  link: https://crypto.iacr.org/2026
+  link: "https://crypto.iacr.org/2026"
+  timezone: America/Los_Angeles
   deadline: ["2026-02-12 23:59"]
-  timezone: PT
-  rebut: April 07-13
-  date: August 17-20
-  place: Santa Barbara, USA
-  comment: Notification - May 04. Early reject - April 07.
+  rebuttal: ["2026-04-07", "2026-04-13"]
+  early_reject: "2026-04-07"
+  notification: "2026-05-04"
+  start: "2026-08-17"
+  end: "2026-08-20"
+  place: "Santa Barbara, USA"
   tags: [THEORY, CNF, COREAS]
-  
+
 - name: EUROCRYPT
+  id: eurocrypt-2027
   description: European Cryptology Conference
   year: 2027
   link: "https://eurocrypt.iacr.org/2027/callforpapers.php"
   deadline: ["2026-09-17 23:59"]
-  date: April 11-15
+  early_reject: "2026-11-30"
+  notification: "2027-01-18"
+  start: "2027-04-11"
+  end: "2027-04-15"
   place: Eindhoven
-  comment: "Early Reject Notification: November 30, Notification: January 18, 2027"
   tags: [THEORY, CNF, COREAS]
 
 - name: IEEE FOCS
+  id: ieee-focs-2026
   description: IEEE Symposium on Foundations of Computer Science
   year: 2026
-  link: https://focs.computer.org/2026/
-  deadline: ["2026-04-01 16:59"]
-  timezone: EDT
-  date: November 08-11
-  place: New York, USA
-  comment: Notification - July 3.
+  link: "https://focs.computer.org/2026/"
+  timezone: America/New_York
+  deadline: ["2026-04-01 17:00"]
+  notification: "2026-07-03"
+  start: "2026-11-08"
+  end: "2026-11-11"
+  place: "New York, USA"
   tags: [THEORY, CNF, COREAS]
 
 - name: IEEE INFOCOM
+  id: ieee-infocom-2027
   description: IEEE International Conference on Computer Communications
   year: 2027
   link: "https://infocom2027.ieee-infocom.org"
-  abdeadline: July 24
+  abstract: ["2026-07-24 23:59"]
   deadline: ["2026-07-31 23:59"]
-  date: May 24-27
-  place: Honolulu, HI, USA
-  comment: Notification - December 08.
+  notification: "2026-12-08"
+  start: "2027-05-24"
+  end: "2027-05-27"
+  place: "Honolulu, HI, USA"
   tags: [PRACT, APPLIED, CNF, COREAS]
 
-- name: IEEE S&P (Oakland)
+- name: "IEEE S&P (Oakland)"
+  id: ieee-sp-oakland-2027
   description: IEEE Symposium on Security and Privacy
-  year: 2027  
-  link: https://sp2027.ieee-security.org/
-  abdeadline: June 4, November 10
+  year: 2027
+  link: "https://sp2027.ieee-security.org/"
+  abstract:
+    - "2026-06-04 23:59"
+    - "2026-11-10 23:59"
   deadline:
     - "2026-06-11 23:59"
     - "2026-11-17 23:59"
-  rebut: August 20-September 4, February 11-26
+  rebuttal:
+    - ["2026-08-20", "2026-09-04"]
+    - ["2027-02-11", "2027-02-26"]
+  early_reject:
+    - "2026-07-27"
+    - "2027-01-18"
+  notification:
+    - "2026-09-11"
+    - "2027-03-05"
   date: TBA likely May 2027
-  place: Montreal, Quebec, Canada
-  comment: Early Reject -  July 27, January 18. Notification - September 11, March 5.
+  place: "Montreal, Quebec, Canada"
   tags: [PRACT, APPLIED, SOK, CNF, COREAS]
 
 - name: NDSS
+  id: ndss-2027
   description: Network and Distributed System Security Symposium
   year: 2027
-  link: https://www.ndss-symposium.org/ndss2027/
+  link: "https://www.ndss-symposium.org/ndss2027/"
   deadline:
     - "2026-05-06 23:59"
     - "2026-08-19 23:59"
-  rebut: June 24-28, October 08-10
-  date: March 22-26
-  place: Seoul, South Korea
-  comment: Early Reject - June 12, October 16. Notification - July 22 and November 24.
+  rebuttal:
+    - ["2026-06-24", "2026-06-28"]
+    - ["2026-10-08", "2026-10-10"]
+  early_reject:
+    - "2026-06-12"
+    - "2026-10-16"
+  notification:
+    - "2026-07-22"
+    - "2026-11-24"
+  start: "2027-03-22"
+  end: "2027-03-26"
+  place: "Seoul, South Korea"
   tags: [PRACT, APPLIED, SOK, CNF, COREAS]
 
 - name: ACM PODC
+  id: acm-podc-2026
   description: ACM Symposium on Principles of Distributed Computing
   year: 2026
-  link: https://www.podc.org/podc2026/
-  abdeadline: February 11
+  link: "https://www.podc.org/podc2026/"
+  abstract: ["2026-02-11 23:59"]
   deadline: ["2026-02-16 23:59"]
-  date: June 06-10
-  place: Egham, England
-  comment: Notification - April 29. Includes Brief Announcements.
+  notification: "2026-04-29"
+  start: "2026-06-06"
+  end: "2026-06-10"
+  place: "Egham, England"
+  comment: Includes Brief Announcements.
   tags: [THEORY, CNF, COREAS]
-  
+
 - name: ACM SIGMOD+PODS (PODS)
+  id: acm-sigmod-pods-pods-2027
   description: Principles of Database Systems Symposium
   year: 2027
-  link: https://2027.sigmod.org
-  abdeadline: May 23, December 03
+  link: "https://2027.sigmod.org"
+  abstract:
+    - "2026-05-23 23:59"
+    - "2026-12-03 23:59"
   deadline:
     - "2026-05-30 23:59"
     - "2026-12-10 23:59"
-  date: June 13-19
-  place: Huntington Beach, CA, USA
-  comment: Notification - September 01, March 01. Data Privacy.
+  notification:
+    - "2026-09-01"
+    - "2027-03-01"
+  start: "2027-06-13"
+  end: "2027-06-19"
+  place: "Huntington Beach, CA, USA"
+  comment: Data Privacy.
   tags: [THEORY, PRACT, CNF, COREAS]
-  
+
 - name: ACM SIGMOD+PODS (SIGMOD)
+  id: acm-sigmod-pods-sigmod-2027
   description: ACM Special Interest Group on Management of Data Conference
   year: 2027
-  link: https://2027.sigmod.org
-  abdeadline: January 10, April 10, July 10, October 10
+  link: "https://2027.sigmod.org"
+  abstract:
+    - "2026-01-10 23:59"
+    - "2026-04-10 23:59"
+    - "2026-07-10 23:59"
+    - "2026-10-10 23:59"
   deadline:
     - "2026-01-17 23:59"
     - "2026-04-17 23:59"
     - "2026-07-17 23:59"
     - "2026-10-17 23:59"
-  date: June 13-19
-  place: Huntington Beach, CA, USA
-  comment: Notification - June 02, September 02, December 02, March 02. Data Privacy, Differential Privacy, Industrial Track.
+  notification:
+    - "2026-06-02"
+    - "2026-09-02"
+    - "2026-12-02"
+    - "2027-03-02"
+  start: "2027-06-13"
+  end: "2027-06-19"
+  place: "Huntington Beach, CA, USA"
+  comment: "Data Privacy, Differential Privacy, Industrial Track."
   tags: [THEORY, PRACT, CNF, COREAS]
 
 - name: USENIX Security
+  id: usenix-security-2027
   description: Usenix Security Symposium
   year: 2027
-  link: https://www.usenix.org/conference/usenixsecurity27
-  abdeadline: August 18, January 19
+  link: "https://www.usenix.org/conference/usenixsecurity27"
+  abstract:
+    - "2026-08-18 23:59"
+    - "2027-01-19 23:59"
   deadline:
     - "2026-08-25 23:59"
     - "2027-01-26 23:59"
-  rebut: November 06-13, April 16-23
-  date: August 11-13
-  place: Denver, CO, USA
-  comment: Early Reject - October 07, March 17. Notification - December 04, May 14. No major revision, but two week shepherding.
+  rebuttal:
+    - ["2026-11-06", "2026-11-13"]
+    - ["2027-04-16", "2027-04-23"]
+  early_reject:
+    - "2026-10-07"
+    - "2027-03-17"
+  notification:
+    - "2026-12-04"
+    - "2027-05-14"
+  start: "2027-08-11"
+  end: "2027-08-13"
+  place: "Denver, CO, USA"
+  comment: "No major revision, but two week shepherding."
   tags: [PRACT, APPLIED, SOK, CNF, COREAS]
-  
+
 - name: The Web Conference
+  id: the-web-conference-2027
   description: The Web Conference (WWW)
   year: 2027
-  link: https://acmweb2027.org
-  abdeadline: October 18, November 09
+  link: "https://acmweb2027.org"
+  abstract:
+    - "2026-10-18 23:59"
+    - "2026-11-09 23:59"
   deadline:
     - "2026-10-25 23:59"
     - "2026-11-16 23:59"
-  rebut: December 12-19
-  date: May 10-14
-  place: Dublin, Ireland
-  comment: Notification - January 21. Nov track for AI4Good.
+  rebuttal: ["2026-12-12", "2026-12-19"]
+  notification: "2027-01-21"
+  start: "2027-05-10"
+  end: "2027-05-14"
+  place: "Dublin, Ireland"
+  comment: Nov track for AI4Good.
   tags: [PRACT, APPLIED, CNF, COREAS]
 
 - name: VLDB
+  id: vldb-2027
   description: International Conference on Very Large Data Bases
   year: 2027
   link: "https://vldb.org/2027/"
-  abdeadline: 25th of previous month
+  timezone: America/Los_Angeles
+  abstract:
+    - "2026-03-25 17:00"
+    - "2026-04-25 17:00"
+    - "2026-05-25 17:00"
+    - "2026-06-25 17:00"
+    - "2026-07-25 17:00"
+    - "2026-08-25 17:00"
+    - "2026-09-25 17:00"
+    - "2026-10-25 17:00"
+    - "2026-11-25 17:00"
+    - "2026-12-25 17:00"
+    - "2027-01-25 17:00"
+    - "2027-02-25 17:00"
   deadline:
-    - "2026-04-01 16:59"
-    - "2026-05-01 16:59"
-    - "2026-06-01 16:59"
-    - "2026-07-01 16:59"
-    - "2026-08-01 16:59"
-    - "2026-09-01 16:59"
-    - "2026-10-01 16:59"
-    - "2026-11-01 16:59"
-    - "2026-12-01 16:59"
-    - "2027-01-01 16:59"
-    - "2027-02-01 16:59"
-    - "2027-03-01 16:59"
-  date: August 23-27
-  place: Athens, Greece
-  comment: Rolling deadline every month. Notification on 15th of next month. Multiple tracks.
+    - "2026-04-01 17:00"
+    - "2026-05-01 17:00"
+    - "2026-06-01 17:00"
+    - "2026-07-01 17:00"
+    - "2026-08-01 17:00"
+    - "2026-09-01 17:00"
+    - "2026-10-01 17:00"
+    - "2026-11-01 17:00"
+    - "2026-12-01 17:00"
+    - "2027-01-01 17:00"
+    - "2027-02-01 17:00"
+    - "2027-03-01 17:00"
+  notification:
+    - "2026-05-15"
+    - "2026-06-15"
+    - "2026-07-15"
+    - "2026-08-15"
+    - "2026-09-15"
+    - "2026-10-15"
+    - "2026-11-15"
+    - "2026-12-15"
+    - "2027-01-15"
+    - "2027-02-15"
+    - "2027-03-15"
+    - "2027-04-15"
+  start: "2027-08-23"
+  end: "2027-08-27"
+  place: "Athens, Greece"
+  comment: "Rolling monthly deadline (1st of each month); abstract on the 25th of the previous month; notification on the 15th of the next month. Multiple tracks. Abstract time is not stated by the venue; shown as 17:00 PT."
   tags: [THEORY, PRACT, APPLIED, CNF, COREAS]
 
 - name: VLDB (Industrial Track)
+  id: vldb-industrial-track-2027
   description: International Conference on Very Large Data Bases
   year: 2027
-  link: https://vldb.org/2027/call-for-industrial-track.html
+  link: "https://vldb.org/2027/call-for-industrial-track.html"
   deadline: ["2027-03-02 23:59"]
-  date: August 23-27
-  place: Athens, Greece
-  comment: One author should have industry affiliation. Notification - April 27.
+  notification: "2027-04-27"
+  start: "2027-08-23"
+  end: "2027-08-27"
+  place: "Athens, Greece"
+  parent: vldb-2027
+  comment: One author should have industry affiliation.
   tags: [THEORY, PRACT, APPLIED, CNF, COREAS, EXPCFP]
 
 # CORE A
 
 - name: ACM ASIACCS
+  id: acm-asiaccs-2027
   description: ACM Asia Conference on Computer and Communications Security
   year: 2027
-  link: https://asiaccs2027.cityu.edu.mo/home/index.html
+  link: "https://asiaccs2027.cityu.edu.mo/home/index.html"
   deadline:
     - "2026-08-21 23:59"
     - "2026-12-11 23:59"
-  rebut: October 26-30, March 08-12
-  date: July 12-16
-  place: Macau, China
-  comment: Early Reject - Septemeber 25, February 05. Notification - November 13, March 31.
+  rebuttal:
+    - ["2026-10-26", "2026-10-30"]
+    - ["2027-03-08", "2027-03-12"]
+  early_reject:
+    - "2026-09-25"
+    - "2027-02-05"
+  notification:
+    - "2026-11-13"
+    - "2027-03-31"
+  start: "2027-07-12"
+  end: "2027-07-16"
+  place: "Macau, China"
   tags: [PRACT, CNF, SOK, COREA]
-  
+
 - name: ACSAC
+  id: acsac-2026
   description: Annual Computer Security Applications Conference
   year: 2026
-  link: https://www.acsac.org/2026
+  link: "https://www.acsac.org/2026"
   deadline: ["2026-05-26 23:59"]
-  rebut: August 18-25
-  date: December 07-11
-  place: Los Angeles, California
-  comment: Early Reject - July 13. Notification - September 08.
+  rebuttal: ["2026-08-18", "2026-08-25"]
+  early_reject: "2026-07-13"
+  notification: "2026-09-08"
+  start: "2026-12-07"
+  end: "2026-12-11"
+  place: "Los Angeles, California"
   tags: [PRACT, APPLIED, CNF, COREA]
 
 - name: ASIACRYPT
+  id: asiacrypt-2026
   description: International Conference on the Theory and Application of Cryptology and Information Security
   year: 2026
-  link: https://asiacrypt.iacr.org/2026/
-  deadline: ["2026-05-22 11:59"]
-  rebut: July 17-22
-  date: December 07-11  
+  link: "https://asiacrypt.iacr.org/2026/"
+  deadline: ["2026-05-21 23:59"]
+  rebuttal: ["2026-07-17", "2026-07-22"]
+  early_reject: "2026-07-17"
+  notification: "2026-08-14"
+  start: "2026-12-07"
+  end: "2026-12-11"
   place: Hong Kong
-  comment: Early Reject - July 17. Notification - August 14.
   tags: [THEORY, CNF, COREA]
 
 - name: CHES
+  id: ches-2027
   description: Cryptographic Hardware and Embedded Systems
   year: 2027
-  link: https://ches.iacr.org/2027/
+  link: "https://ches.iacr.org/2027/"
   deadline:
     - "2026-07-15 23:59"
     - "2026-10-15 23:59"
     - "2027-01-15 23:59"
     - "2027-04-15 23:59"
-  rebut: Aug 23-28, Nov 23-28, Feb 23-28, May 23-28
-  date: September 06-09
-  place: Cancún, Mexico
+  rebuttal:
+    - ["2026-08-23", "2026-08-28"]
+    - ["2026-11-23", "2026-11-28"]
+    - ["2027-02-23", "2027-02-28"]
+    - ["2027-05-23", "2027-05-28"]
+  start: "2027-09-06"
+  end: "2027-09-09"
+  place: "Cancún, Mexico"
   comment: Extended-review long paper spanning two issues. Long paper requires pre-approval.
   tags: [PRACT, APPLIED, SOK, CNF, COREA]
 
 - name: DISC
+  id: disc-2026
   description: International Symposium on Distributed Computing
   year: 2026
-  link: https://www.disc-conference.org/wp/disc2026/
-  abdeadline: May 27
+  link: "https://www.disc-conference.org/wp/disc2026/"
+  abstract: ["2026-05-27 23:59"]
   deadline: ["2026-06-01 23:59"]
-  rebut: July 21-25
-  date: November 09-13
-  place: Rome, Italy
-  comment: Includes Brief Announcements. Notification - August 05.
+  rebuttal: ["2026-07-21", "2026-07-25"]
+  notification: "2026-08-05"
+  start: "2026-11-09"
+  end: "2026-11-13"
+  place: "Rome, Italy"
+  comment: Includes Brief Announcements.
   tags: [THEORY, PRACT, CNF, COREA]
 
 - name: ESORICS
+  id: esorics-2026
   description: European Symposium on Research in Computer Security
   year: 2026
-  link: https://sites.google.com/di.uniroma1.it/esorics2026/
+  link: "https://sites.google.com/di.uniroma1.it/esorics2026/"
   deadline:
     - "2026-01-09 23:59"
     - "2026-04-21 23:59"
-  date: September 14-18
-  place: Rome, Italy
-  comment: Notification - March 24, June 12.
+  notification:
+    - "2026-03-24"
+    - "2026-06-12"
+  start: "2026-09-14"
+  end: "2026-09-18"
+  place: "Rome, Italy"
   tags: [PRACT, CNF, COREA]
-  
+
 - name: EuroSys
+  id: eurosys-2027
   description: The European Conference on Computer Systems
   year: 2027
   link: "https://2027.eurosys.org"
-  abdeadline: May 07, September 17
+  abstract:
+    - "2026-05-07 23:59"
+    - "2026-09-17 23:59"
   deadline:
     - "2026-05-14 23:59"
     - "2026-09-24 23:59"
-  rebut: July 29-31, January 06-08
-  date: April 19-23
-  place: Rabat, Morocco
-  comment: Notification - August 21, January 29.
+  rebuttal:
+    - ["2026-07-29", "2026-07-31"]
+    - ["2027-01-06", "2027-01-08"]
+  notification:
+    - "2026-08-21"
+    - "2027-01-29"
+  start: "2027-04-19"
+  end: "2027-04-23"
+  place: "Rabat, Morocco"
   tags: [THEORY, CNF, COREA]
 
 - name: FC
+  id: fc-2027
   description: Financial Cryptography and Data Security
   year: 2027
   link: "https://fc27.ifca.ai"
   deadline: ["2026-09-17 23:59"]
-  date: February 8-12
+  notification: "2026-11-05"
+  start: "2027-02-08"
+  end: "2027-02-12"
   place: Barbados
-  comment: "Notification - November 5"
   tags: [PRACT, SOK, CNF, COREA]
 
 - name: IEEE CSF
+  id: ieee-csf-2027
   description: IEEE Computer Security Foundations Symposium
   year: 2027
-  link: https://www.ieee-security.org/TC/CSF2027/
+  link: "https://www.ieee-security.org/TC/CSF2027/"
   deadline:
     - "2026-08-03 23:59"
     - "2026-10-15 23:59"
     - "2027-01-28 23:59"
-  date: July 26-29
-  place: Tokyo, Japan
-  comment: Notification - October 07, December 14, April 05.
+  notification:
+    - "2026-10-07"
+    - "2026-12-14"
+    - "2027-04-05"
+  start: "2027-07-26"
+  end: "2027-07-29"
+  place: "Tokyo, Japan"
   tags: [THEORY, CNF, COREA, SOK]
 
-- name: IEEE Euro S&P
+- name: "IEEE Euro S&P"
+  id: ieee-euro-sp-2027
   description: IEEE European Symposium on Security and Privacy
   year: 2027
-  link: https://www.ieee-security.org/TC/EuroSP2027/
-  abdeadline: November 25
+  link: "https://www.ieee-security.org/TC/EuroSP2027/"
+  abstract: ["2026-11-25 23:59"]
   deadline: ["2026-12-02 23:59"]
-  rebut: February 24 - March 01
-  date: July 05-09
-  place: Madrid, Spain
-  comment: Notification - March 18. Early Reject - January 28.
+  rebuttal: ["2027-02-24", "2027-03-01"]
+  early_reject: "2027-01-28"
+  notification: "2027-03-18"
+  start: "2027-07-05"
+  end: "2027-07-09"
+  place: "Madrid, Spain"
   tags: [PRACT, APPLIED, SOK, CNF, COREA]
-  
+
 - name: IEEE ICDCS
+  id: ieee-icdcs-2026
   description: IEEE International Conference on Distributed Computing Systems
   year: 2026
-  link: https://icdcs2026.icdcs.org
-  abdeadline: January 07
+  link: "https://icdcs2026.icdcs.org"
+  abstract: ["2026-01-07 23:59"]
   deadline: ["2026-01-14 23:59"]
-  date: July 22-25
+  notification: "2026-04-02"
+  start: "2026-07-22"
+  end: "2026-07-25"
   place: South Korea
-  comment: Notification - April 02.
   tags: [THEORY, PRACT, CNF, COREA]
-  
+
 - name: ITCS
+  id: itcs-2027
   description: Innovations in Theoretical Computer Science
   year: 2027
-  link: http://itcs-conf.org/
-  abdeadline: September 02
-  deadline: ["2026-09-04 11:59"]
-  date: January 12-15
+  link: "http://itcs-conf.org/"
+  timezone: America/Los_Angeles
+  abstract: ["2026-09-02 16:59"]
+  deadline: ["2026-09-04 16:59"]
+  notification: "2026-11-06"
+  start: "2027-01-12"
+  end: "2027-01-15"
   place: UC Berkeley
-  comment: Notification - November 06.
   tags: [THEORY, CNF, COREA]
-  
+
 - name: PETS
+  id: pets-2027
   description: Privacy Enhancing Technologies Symposium
   year: 2027
-  link: https://petsymposium.org/cfp27.php
+  link: "https://petsymposium.org/cfp27.php"
   deadline:
     - "2026-05-31 23:59"
     - "2026-08-31 23:59"
     - "2026-11-30 23:59"
     - "2027-02-28 23:59"
-  rebut: July 11-17, October 10-16, January 12-19, April 10-16.
-  date: July 15-20
-  place: Delft, The Netherlands
-  comment: Notifications - 1st of August, November, February, May.
+  rebuttal:
+    - ["2026-07-11", "2026-07-17"]
+    - ["2026-10-10", "2026-10-16"]
+    - ["2027-01-12", "2027-01-19"]
+    - ["2027-04-10", "2027-04-16"]
+  notification:
+    - "2026-08-01"
+    - "2026-11-01"
+    - "2027-02-01"
+    - "2027-05-01"
+  start: "2027-07-15"
+  end: "2027-07-20"
+  place: "Delft, The Netherlands"
   tags: [PRACT, APPLIED, SOK, CNF, COREA]
-  
+
 - name: SOUPS
+  id: soups-2026
   description: Symposium on Usable Privacy and Security
   year: 2026
-  link: https://soups.page
-  abdeadline: February 12
+  link: "https://soups.page"
+  abstract: ["2026-02-12 23:59"]
   deadline: ["2026-02-19 23:59"]
-  rebut: April 23-30 
-  date: August 23-26
-  place: Hannover, Germany
-  comment: Notification - May 19.
+  rebuttal: ["2026-04-23", "2026-04-30"]
+  notification: "2026-05-19"
+  start: "2026-08-23"
+  end: "2026-08-26"
+  place: "Hannover, Germany"
   tags: [PRACT, CNF, SOK, COREA]
-  
+
 # CORE B
 
 - name: ACISP
+  id: acisp-2027
   description: Australasian Conference on Information Security and Privacy
   year: 2027
-  link: https://acisp.org
-  deadline: 
+  link: "https://acisp.org"
+  deadline:
     - "2026-11-30 23:59"
     - "2027-03-01 23:59"
-  date: July 07-10
-  place: Melbourne, Australia
-  comment: Notification - January 15, April 16.
+  notification:
+    - "2027-01-15"
+    - "2027-04-16"
+  start: "2027-07-07"
+  end: "2027-07-10"
+  place: "Melbourne, Australia"
   tags: [PRACT, APPLIED, SOK, CNF, COREB]
-  
+
 - name: ACM WiSec
+  id: acm-wisec-2027
   description: Security and Privacy in Wireless and Mobile Networks
   year: 2027
-  link: https://ntu-dtc.github.io/wisec2027/
-  deadline: 
+  link: "https://ntu-dtc.github.io/wisec2027/"
+  deadline:
     - "2026-11-30 23:59"
     - "2027-02-15 23:59"
-  date: June 29 - July 02
+  notification:
+    - "2027-01-11"
+    - "2027-04-12"
+  start: "2027-06-29"
+  end: "2027-07-02"
   place: Singapore
-  comment: Notification - January 11, April 12.
   tags: [APPLIED, CNF, COREB]
 
 - name: ACNS
+  id: acns-2027
   description: International Conference on Applied Cryptography and Network Security
   year: 2027
   link: "https://acns2027.isg.rhul.ac.uk"
   deadline:
     - "2026-09-24 23:59"
     - "2027-01-21 23:59"
-  date: June 28 - July 1
-  place: Royal Holloway, University of London, UK
-  comment: Notification - November 26, March 25
+  notification:
+    - "2026-11-26"
+    - "2027-03-25"
+  start: "2027-06-28"
+  end: "2027-07-01"
+  place: "Royal Holloway, University of London, UK"
   tags: [PRACT, APPLIED, SOK, CNF, COREB]
 
 - name: ARES
-  description: International Conference on Availability, Reliability and Security
+  id: ares-2026
+  description: "International Conference on Availability, Reliability and Security"
   year: 2026
-  link: https://www.ares-conference.eu
-  abdeadline: March 02
+  link: "https://www.ares-conference.eu"
+  abstract: ["2026-03-02 23:59"]
   deadline: ["2026-03-09 23:59"]
-  date: August 24-27
-  place: Linköping, Sweden
-  comment: Short paper and SoKs. Notification - May 13.
+  notification: "2026-05-13"
+  start: "2026-08-24"
+  end: "2026-08-27"
+  place: "Linköping, Sweden"
+  comment: Short paper and SoKs.
   tags: [PRACT, SOK, CNF, COREB]
-  
+
 - name: CANS
+  id: cans-2026
   description: International Conference on Cryptology and Network Security
   year: 2026
-  link: https://uow-ic2.github.io/cans2026/index.html
+  link: "https://uow-ic2.github.io/cans2026/index.html"
   deadline: ["2026-06-10 23:59"]
-  date: November 23-25
-  place: Wollongong, Australia
-  comment: Notification - August 10.
+  notification: "2026-08-10"
+  start: "2026-11-23"
+  end: "2026-11-25"
+  place: "Wollongong, Australia"
   tags: [PRACT, CNF, COREB]
-  
+
 - name: CT-RSAC
+  id: ct-rsac-2027
   description: RSA Conference Cryptographers’ Track
   year: 2027
-  link: https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/
+  link: "https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/"
   deadline: ["2026-10-22 23:59"]
-  date: April 05-08
-  place: San Francisco, CA, USA
-  comment: Notification - December 10.
+  notification: "2026-12-10"
+  start: "2027-04-05"
+  end: "2027-04-08"
+  place: "San Francisco, CA, USA"
   tags: [THEORY, PRACT, CNF, COREB]
-  
+
 - name: IEEE ISIT
+  id: ieee-isit-2026
   description: IEEE International Symposium on Information Theory
   year: 2026
-  link: https://2026.ieee-isit.org
+  link: "https://2026.ieee-isit.org"
   deadline: ["2026-01-16 23:59"]
-  date: June 28 - July 03
-  place: Guangzhou, China
-  comment: Notification - April 01.
+  notification: "2026-04-01"
+  start: "2026-06-28"
+  end: "2026-07-03"
+  place: "Guangzhou, China"
   tags: [THEORY, CNF, COREB]
-  
+
 - name: IEEE ITW
+  id: ieee-itw-2027
   description: IEEE Information Theory Workshop
   year: 2027
-  link: https://2027.ieee-itw.org
+  link: "https://2027.ieee-itw.org"
   deadline: ["2027-05-03 23:59"]
-  date: November 10-13
-  place: Arizona, USA
-  comment: Notification - June 27.
+  notification: "2027-06-27"
+  start: "2027-11-10"
+  end: "2027-11-13"
+  place: "Arizona, USA"
   tags: [THEORY, CNF, COREB, EXP]
-  
+
 - name: PKC
+  id: pkc-2027
   description: International Conference on Practice and Theory of Public Key Cryptography
   year: 2027
   link: "https://pkc.iacr.org/2027/"
   deadline: ["2026-08-16 23:59"]
-  rebut: Oct 09-16
-  date: March 01-04
-  place: Taipei, Taiwan
-  comment: First round notification - October 09. Final notification - November 26.
+  rebuttal: ["2026-10-09", "2026-10-16"]
+  early_reject: "2026-10-09"
+  notification: "2026-11-26"
+  start: "2027-03-01"
+  end: "2027-03-04"
+  place: "Taipei, Taiwan"
+  comment: Early reject is the first-round notification.
   tags: [THEORY, CNF, COREB]
 
 - name: SAC
+  id: sac-2026
   description: Conference on Selected Areas in Cryptography
   year: 2026
-  link: https://sacworkshop.org/SAC26/
-  deadline: 
+  link: "https://sacworkshop.org/SAC26/"
+  deadline:
     - "2026-02-02 23:59"
     - "2026-05-11 23:59"
-  date: August 26-28
-  place: Ottawa, Ontario
-  comment: Notification - March 19, June 25
+  notification:
+    - "2026-03-19"
+    - "2026-06-25"
+  start: "2026-08-26"
+  end: "2026-08-28"
+  place: "Ottawa, Ontario"
   tags: [THEORY, PRACT, CNF, COREB]
 
 - name: TCC
+  id: tcc-2026
   description: Theory of Cryptography Conference
   year: 2026
   link: "https://tcc.iacr.org/2026/"
   deadline: ["2026-05-19 23:59"]
-  date: November 10-13
-  place: New York City, USA
-  comment: Notification - August 20. Co-located with FOCS 2026
+  notification: "2026-08-20"
+  start: "2026-11-10"
+  end: "2026-11-13"
+  place: "New York City, USA"
+  comment: Co-located with FOCS 2026
   tags: [THEORY, CNF, COREB]
 
 # CORE C
 
 - name: SECRYPT
+  id: secrypt-2026
   description: International Conference on Information Security and Cryptography
   year: 2026
-  link: https://secrypt.scitevents.org
-  deadline: 
+  link: "https://secrypt.scitevents.org"
+  deadline:
     - "2026-03-23 23:59"
     - "2026-04-16 23:59"
-  date: July 16-18
-  place: Porto, Portugal
-  comment: Notification - April 30, May 22. Position Papers in April deadline.
+  notification:
+    - "2026-04-30"
+    - "2026-05-22"
+  start: "2026-07-16"
+  end: "2026-07-18"
+  place: "Porto, Portugal"
+  comment: Position Papers in April deadline.
   tags: [THEORY, PRACT, POS, CNF, COREC]
 
 # CORE National
 
 - name: ICDCN
+  id: icdcn-2027
   description: International Conference on Distributed Computing and Networking
   year: 2027
-  link: https://cs3-lab.github.io/icdcn/index.html
+  link: "https://cs3-lab.github.io/icdcn/index.html"
   deadline: ["2026-07-30 23:59"]
-  date: January 04-07
-  place: Surathkal, Karnataka, India
-  comment: Notification - October 01.
+  notification: "2026-10-01"
+  start: "2027-01-04"
+  end: "2027-01-07"
+  place: "Surathkal, Karnataka, India"
   tags: [THEORY, PRACT, CNF, COREN]
-  
+
 - name: ICISS
+  id: iciss-2026
   description: International Conference on Information Systems Security
   year: 2026
-  link: https://iciss.in
+  link: "https://iciss.in"
   deadline: ["2026-07-30 23:59"]
-  date: December 16-20
-  place: Chennai, India
-  comment: Notification - September 10.
+  notification: "2026-09-10"
+  start: "2026-12-16"
+  end: "2026-12-20"
+  place: "Chennai, India"
   tags: [PRACT, APPLIED, CNF, COREN]
-  
+
 - name: INDOCRYPT
+  id: indocrypt-2026
   description: International Conference on Cryptology in India
   year: 2026
   link: "https://indocrypt2026.cdacb.in/#home"
   deadline: ["2026-08-27 23:59"]
-  date: December 13-16
+  notification: "2026-10-10"
+  start: "2026-12-13"
+  end: "2026-12-16"
   place: "Bengaluru, India"
-  comment: Notification - October 10
   tags: [THEORY, PRACT, CNF, COREN]
 
 - name: SCN
+  id: scn-2026
   description: Conference on Security and Cryptography for Networks
   year: 2026
-  link: https://scn.unisa.it/scn26/
+  link: "https://scn.unisa.it/scn26/"
   deadline: ["2026-02-28 23:59"]
-  date: September 14-16
-  place: Amalfy, Italy
-  comment: Notification - April 28. Occurs once in two years.
+  notification: "2026-04-28"
+  start: "2026-09-14"
+  end: "2026-09-16"
+  place: "Amalfy, Italy"
+  comment: Occurs once in two years.
   tags: [PRACT, APPLIED, CNF, COREN]
-
 
 # CORE Others
 
 - name: ACM SoCC
+  id: acm-socc-2026
   description: ACM Symposium on Cloud Computing
   year: 2026
-  link: https://acmsocc.org/2026/papers.html
-  abdeadline: Feb 06, July 07.
-  deadline: 
+  link: "https://acmsocc.org/2026/papers.html"
+  abstract:
+    - "2026-02-06 23:59"
+    - "2026-07-07 23:59"
+  deadline:
     - "2026-02-13 23:59"
     - "2026-07-14 23:59"
-  rebut: April 12-14, September 10-12
-  date: November 18-20
+  rebuttal:
+    - ["2026-04-12", "2026-04-14"]
+    - ["2026-09-10", "2026-09-12"]
+  notification:
+    - "2026-04-29"
+    - "2026-09-26"
+  start: "2026-11-18"
+  end: "2026-11-20"
   place: Singapore
-  comment: Notification - April 29, September 26.
   tags: [PRACT, APPLIED, CNF, COREO]
 
 - name: AfricaCrypt
+  id: africacrypt-2026
   description: International Conference on Cryptology
   year: 2026
-  link: https://www.africacrypt2026.tn
+  link: "https://www.africacrypt2026.tn"
   deadline: ["2026-03-01 23:59"]
-  date: July 08-10
-  place: Hammamet, Tunisia
-  comment: Notification - April 20.
+  notification: "2026-04-20"
+  start: "2026-07-08"
+  end: "2026-07-10"
+  place: "Hammamet, Tunisia"
   tags: [THEORY, PRACT, CNF, COREO]
-  
+
 - name: ArcticCrypt
-  description: European Cryptology Conference
+  id: arcticcrypt-2025
+  description: Arctic Cryptography Conference (Svalbard)
   year: 2025
-  link: https://simula-uib.com/arcticcrypt2025/
+  link: "https://simula-uib.com/arcticcrypt2025/"
   deadline: ["2024-09-13 23:59"]
-  date: July 06 - 11
+  notification: "2024-10-23"
+  start: "2025-07-06"
+  end: "2025-07-11"
   place: Longyearbyen
-  comment: Notification - October 23.
   tags: [THEORY, CNF, COREO]
 
 - name: FLTA
+  id: flta-2026
   description: International Conference on Federated Learning Technologies and Applications
   year: 2026
-  link: https://flta-conference.org/flta-2026/
-  deadline: ["2026-07-30 23:59"]
-  date: October 27-30
-  place: Paris, France
-  comment: Notification - July 29.
+  link: "https://flta-conference.org/flta-2026/"
+  deadline: ["2026-08-05 23:59"]
+  extended_from: ["2026-07-30 23:59"]
+  notification: "2026-09-08"
+  start: "2026-10-27"
+  end: "2026-10-30"
+  place: "Paris, France"
+  comment: "Deadline extended (originally July 01, then July 30); August 05 is final."
   tags: [PRACT, APPLIED, CNF, COREO]
-  
+
 - name: FORC
+  id: forc-2027
   description: Symposium on Foundations of Responsible Computing
   year: 2027
-  link: https://responsiblecomputing.org/forc-2027-call-for-papers/
-  deadline: 
+  link: "https://responsiblecomputing.org/forc-2027-call-for-papers/"
+  deadline:
     - "2026-11-11 23:59"
     - "2027-02-17 23:59"
-  date: June 02-04
+  notification:
+    - "2026-12-23"
+    - "2027-03-31"
+  start: "2027-06-02"
+  end: "2027-06-04"
   place: Stanford University
-  comment: Notification - December 23, March 31.
   tags: [THEORY, PRACT, CNF, PPML, COREO]
 
 - name: ITC
+  id: itc-2026
   description: Information-Theoretic Cryptography
   year: 2026
-  link: https://itcrypto.github.io/2026/index.html
+  link: "https://itcrypto.github.io/2026/index.html"
   deadline: ["2026-03-16 23:59"]
-  date: August 15-16
-  place: Santa Barbara, CA, USA
-  comment: Notification - May 08.
+  notification: "2026-05-08"
+  start: "2026-08-15"
+  end: "2026-08-16"
+  place: "Santa Barbara, CA, USA"
   tags: [THEORY, CNF, COREO]
-  
+
 - name: IEEE CNS
+  id: ieee-cns-2027
   description: IEEE Conference on Communications and Network Security
   year: 2027
-  link: https://cns2027.ieee-cns.org
+  link: "https://cns2027.ieee-cns.org"
   deadline: ["2027-05-05 23:59"]
-  date: September 08-11
-  place: Avignon, France
-  comment: Notification - July 07.
+  notification: "2027-07-07"
+  start: "2027-09-08"
+  end: "2027-09-11"
+  place: "Avignon, France"
   tags: [PRACT, CNF, COREO, EXP]
 
 - name: LATINCRYPT
+  id: latincrypt-2027
   description: International Conference On Cryptology And Information Security In Latin America
   year: 2027
-  link: https://ciencias.medellin.unal.edu.co/eventos/latincrypt/
+  link: "https://ciencias.medellin.unal.edu.co/eventos/latincrypt/"
   deadline: ["2027-05-16 23:59"]
-  date: October 01-03
-  place: Medellín, Colombia
-  comment: Notification - July 18.
+  notification: "2027-07-18"
+  start: "2027-10-01"
+  end: "2027-10-03"
+  place: "Medellín, Colombia"
   tags: [THEORY, PRACT, CNF, COREO, EXP]
-  
+
 - name: SAIS
+  id: sais-2027
   description: USENIX Conference on Secure Agentic-AI Systems
   year: 2027
-  link: https://www.usenix.org/conference/sais27/call-for-papers
+  link: "https://www.usenix.org/conference/sais27/call-for-papers"
   deadline: ["2027-02-04 23:59"]
-  rebut: April 23-30 
-  date: June 07-08
-  place: Hannover, Germany
-  comment: Notification - March 16.
+  notification: "2027-03-16"
+  start: "2027-06-07"
+  end: "2027-06-08"
+  place: "Hannover, Germany"
+  comment: "Rebuttal: April 23-30 (after the listed notification; verify)."
   tags: [PRACT, CNF, COREO]
 
 - name: SPACE
-  description: Sixteenth International Conference on Security, Privacy and Applied Cryptographic Engineering
+  id: space-2026
+  description: "Sixteenth International Conference on Security, Privacy and Applied Cryptographic Engineering"
   year: 2026
   link: "https://space2026.isec.tugraz.at"
-  abdeadline: July 07, September 04
+  abstract:
+    - "2026-07-07 23:59"
+    - "2026-09-04 23:59"
   deadline:
     - "2026-07-10 23:59"
     - "2026-09-11 23:59"
-  date: December 18-21
-  place: Bangalore, India
+  start: "2026-12-18"
+  end: "2026-12-21"
+  place: "Bangalore, India"
   comment: Co-located with INDOCRYPT.
   tags: [THEORY, PRACT, APPLIED, CNF, COREO]
 
 - name: TRUST
+  id: trust-2027
   description: ACM Conference on Trustworthy and Responsible AI and Computing Systems
   year: 2027
   link: "https://eigtrust.acm.org/trust2027/"
-  abdeadline: October 24.
+  abstract:
+    - null
+    - "2026-10-24 23:59"
   deadline:
     - "2026-06-15 23:59"
     - "2026-10-31 23:59"
-  date: March 07-09
+  start: "2027-03-07"
+  end: "2027-03-09"
   place: Washington DC
   comment: June deadline for Emerging Area Track.
   tags: [PRACT, APPLIED, CNF, COREO]
@@ -676,763 +932,950 @@
 # Workshops
 
 - name: AISec
+  id: aisec-2026
   description: Workshop on Artificial Intelligence and Security
   year: 2026
   link: "https://aisec.cc"
   deadline: ["2026-07-24 23:59"]
-  date: November 19
-  place: The Hague, Netherlands
-  comment: Notification - September 03. New Benchmark papers track.
-  conference: ACM CCS.
+  notification: "2026-09-03"
+  start: "2026-11-19"
+  end: "2026-11-19"
+  place: "The Hague, Netherlands"
+  conference: ACM CCS
+  comment: New Benchmark papers track.
   tags: [PRACT, PPML, SOK, WK]
 
 - name: APKC
+  id: apkc-2026
   description: ACM ASIA Public-Key Cryptography Workshop
   year: 2026
-  link: https://iseclab.ec.t.kanazawa-u.ac.jp/en/APKC2026.html
+  link: "https://iseclab.ec.t.kanazawa-u.ac.jp/en/APKC2026.html"
   deadline: ["2026-01-20 23:59"]
-  date: June 02
-  place: Bangalore, India
-  comment: Notification - March 30. Has proceedings.
-  conference: ACM ASIACCS.
+  notification: "2026-03-30"
+  start: "2026-06-02"
+  end: "2026-06-02"
+  place: "Bangalore, India"
+  conference: ACM ASIACCS
+  comment: Has proceedings.
   tags: [THEORY, PRACT, WK]
-  
+
 - name: CPSIoTSec
-  description: Workshop on CPS&IoT Security and Privacy
+  id: cpsiotsec-2026
+  description: "Workshop on CPS&IoT Security and Privacy"
   year: 2026
-  link: https://sites.google.com/view/cpsiotsec2026
+  link: "https://sites.google.com/view/cpsiotsec2026"
   deadline: ["2026-07-15 23:59"]
-  date: November 15
-  place: The Hague, Netherlands
-  comment: Notification - August 15. Has proceedings.
-  conference: ACM CCS.
+  notification: "2026-08-15"
+  start: "2026-11-15"
+  end: "2026-11-15"
+  place: "The Hague, Netherlands"
+  conference: ACM CCS
+  comment: Has proceedings.
   tags: [APPLIED, SOK, WK]
-  
+
 - name: CPSS
+  id: cpss-2026
   description: ACM Cyber-Physical System Security Workshop
   year: 2026
-  link: https://cpss26.github.io
+  link: "https://cpss26.github.io"
   deadline: ["2026-01-31 23:59"]
-  date: June 02
-  place: Bangalore, India
-  comment: Notification - March 15. Has proceedings.
-  conference: AsiaCCS.
+  notification: "2026-03-15"
+  start: "2026-06-02"
+  end: "2026-06-02"
+  place: "Bangalore, India"
+  conference: AsiaCCS
+  comment: Has proceedings.
   tags: [PRACT, APPLIED, WK]
-  
+
 - name: Data Privacy in Machine Learning
+  id: data-privacy-in-machine-learning-2026
   description: Privacy-preserving Machine Learning and Privacy in Distributed Settings
   year: 2026
-  link: https://p1dpml.github.io/workshops/workshop-2.html
+  link: "https://p1dpml.github.io/workshops/workshop-2.html"
   deadline: ["2026-09-10 23:59"]
-  date: November 02-04
-  place: Aarhus, Denmark
-  comment: Notification - September 17.
+  notification: "2026-09-17"
+  start: "2026-11-02"
+  end: "2026-11-04"
+  place: "Aarhus, Denmark"
   tags: [PRACT, APPLIED, WK]
-  
+
 - name: DeCaF
-  description: 7th MICCAI Workshop on Distributed, Collaborative and Federated Learning
+  id: decaf-2026
+  description: "7th MICCAI Workshop on Distributed, Collaborative and Federated Learning"
   year: 2026
   link: "https://workshop-decaf.github.io/decaf-2026/"
+  timezone: America/Los_Angeles
   deadline: ["2026-07-24 23:59"]
-  timezone: PT
-  date: October 1
-  place: Strasbourg, France
-  comment: Notification - August 12.
+  notification: "2026-08-12"
+  start: "2026-10-01"
+  end: "2026-10-01"
+  place: "Strasbourg, France"
   conference: MICCAI
   tags: [APPLIED, PPML, WK]
-  
+
 - name: FHE Conference
+  id: fhe-conference-2027
   description: Annual FHE.org Conference on Fully Homomorphic Encryption
   year: 2027
-  link: https://fhe.org/conferences/conference-2027
+  link: "https://fhe.org/conferences/conference-2027"
   deadline: ["2026-11-01 23:59"]
-  date: April 07
-  place: Seattle, USA
-  comment: Notification - December 18.
-  conference: RWC.
+  notification: "2026-12-18"
+  start: "2027-04-07"
+  end: "2027-04-07"
+  place: "Seattle, USA"
+  conference: RWC
   tags: [THEORY, PRACT, WK]
-  
+
 - name: FL-AsiaCCS
+  id: fl-asiaccs-2026
   description: Secure and Efficient Federated Learning
   year: 2026
-  link: https://federated-learning.org/fl-asiaccs-2026/
+  link: "https://federated-learning.org/fl-asiaccs-2026/"
   deadline: ["2026-02-22 23:59"]
-  date: June 02
-  place: Bangalore, India
-  comment: Notification - March 22. Has proceedings.
-  conference: AsiaCCS.
+  notification: "2026-03-22"
+  start: "2026-06-02"
+  end: "2026-06-02"
+  place: "Bangalore, India"
+  conference: AsiaCCS
+  comment: Has proceedings.
   tags: [APPLIED, PPML, WK]
-  
+
 - name: LAMPS
+  id: lamps-2026
   description: Workshop on Large AI Systems and Models with Privacy and Security Analysis
   year: 2026
   link: "https://lamps2026-ccs.github.io/home/"
   deadline: ["2026-07-19 23:59"]
-  date: November 15
-  place: The Hague, Netherlands
-  comment: Notification - August 8, 2026. Has proceedings.
-  conference: ACM CCS.
+  notification: "2026-08-08"
+  start: "2026-11-15"
+  end: "2026-11-15"
+  place: "The Hague, Netherlands"
+  conference: ACM CCS
+  comment: Has proceedings.
   tags: [APPLIED, WK]
 
 - name: LM-SHIELD
+  id: lm-shield-2026
   description: Privacy in Large Language Models (LLM) and Natural Language Processing (NLP)
   year: 2026
-  link: https://sites.google.com/view/lm-shield2026/
+  link: "https://sites.google.com/view/lm-shield2026/"
   deadline: ["2026-03-20 23:59"]
-  date: June 02
-  place: Bangalore, India
-  comment: Notification - March 16. Has proceedings.
-  conference: ACM ASIACCS.
+  start: "2026-06-02"
+  end: "2026-06-02"
+  place: "Bangalore, India"
+  conference: ACM ASIACCS
+  comment: Notification - March 16 (precedes the listed deadline; verify). Has proceedings.
   tags: [PRACT, PPML, WK]
-  
-- name: FL@FM
+
+- name: "FL@FM"
+  id: fl-at-fm-2027
   description: International Workshop on Federated Foundation Models for the Web
   year: 2027
-  link: https://federated-learning.org/fl@fm-www-2027/
+  link: "https://federated-learning.org/fl@fm-www-2027/"
   deadline: ["2027-01-04 23:59"]
-  date: May 10-14
-  place: Dublin, Ireland
-  comment: Notification - February 01.
-  conference: WWW.
-  tags: [APPLIED, PPML, WK] 
-  
+  notification: "2027-02-01"
+  start: "2027-05-10"
+  end: "2027-05-14"
+  place: "Dublin, Ireland"
+  conference: WWW
+  tags: [APPLIED, PPML, WK]
+
 - name: FL4Industry
+  id: fl4industry-2026
   description: Workshop on Federated Learning for Industry
   year: 2026
-  link: https://fedlearn-hub.github.io
+  link: "https://fedlearn-hub.github.io"
   deadline: ["2026-08-02 23:59"]
-  date: October 27
-  place: Paris, France
-  comment: Notification - September 05.
-  conference: FLTA.
-  tags: [APPLIED, PPML, WK] 
-  
+  notification: "2026-09-05"
+  start: "2026-10-27"
+  end: "2026-10-27"
+  place: "Paris, France"
+  conference: FLTA
+  tags: [APPLIED, PPML, WK]
+
 - name: HybridPETs
+  id: hybridpets-2027
   description: 1st International Workshop on Hybrid Privacy-Enhancing Technologies
   year: 2027
-  link: https://hybridpets.github.io
+  link: "https://hybridpets.github.io"
   deadline: ["2027-02-19 23:59"]
-  date: June 28 - July 01
-  place: Egham, United Kingdom
-  comment: Notification - March 21.
-  conference: ACNS.
-  tags: [APPLIED, PPML, WK] 
-  
+  notification: "2027-03-21"
+  start: "2027-06-28"
+  end: "2027-07-01"
+  place: "Egham, United Kingdom"
+  conference: ACNS
+  tags: [APPLIED, PPML, WK]
+
 - name: LightSec
-  description: Workshop on Lightweight Cryptography for Security & Privacy
+  id: lightsec-2026
+  description: "Workshop on Lightweight Cryptography for Security & Privacy"
   year: 2026
-  link: https://lightsec2026.com
+  link: "https://lightsec2026.com"
   deadline: ["2026-07-13 23:59"]
-  date: October 09-10
-  place: Antalya, Turkey
-  comment: Notification - August 21. Has proceedings.
-  conference: CHES.
+  notification: "2026-08-21"
+  start: "2026-10-09"
+  end: "2026-10-10"
+  place: "Antalya, Turkey"
+  conference: CHES
+  comment: Has proceedings.
   tags: [PRACT, APPLIED, WK]
-  
+
 - name: MPC Security in Practice
+  id: mpc-security-in-practice-2026
   description: MPC Security in Practice
   year: 2026
-  link: https://mpcinthewild.github.io
+  link: "https://mpcinthewild.github.io"
   deadline: ["2026-03-02 23:59"]
-  date: May 18
-  place: Aarhus, Denmark
-  comment: Notification - March 31. Internship application deadline - Jan 07.
+  notification: "2026-03-31"
+  start: "2026-05-18"
+  end: "2026-05-18"
+  place: "Aarhus, Denmark"
   conference: TPMPC
+  comment: Internship application deadline - Jan 07.
   tags: [PRACT, APPLIED, WK]
-  
+
 - name: PPML CRYPTO
+  id: ppml-crypto-2026
   description: Privacy-Preserving Machine Learning Workshop
   year: 2026
-  link: https://crypto-ppml.github.io/2026/
+  link: "https://crypto-ppml.github.io/2026/"
   deadline: ["2026-06-10 23:59"]
-  date: August 16
-  place: Santa Barbara, USA
-  comment: Notification - June 19
-  conference: CRYPTO.
+  notification: "2026-06-19"
+  start: "2026-08-16"
+  end: "2026-08-16"
+  place: "Santa Barbara, USA"
+  conference: CRYPTO
   tags: [PRACT, PPML, WK]
-  
+
 - name: Responsibly Enabling Data for Foundation Models
-  description: Workshop on Responsibly Enabling Data for Foundation Models @ COLM 2026
+  id: responsibly-enabling-data-for-foundation-models-2026
+  description: "Workshop on Responsibly Enabling Data for Foundation Models @ COLM 2026"
   year: 2026
   link: "https://re-data-colm2026.github.io/"
   deadline: ["2026-06-23 23:59"]
-  date: October 9
+  start: "2026-10-09"
+  end: "2026-10-09"
   conference: COLM 2026
   tags: [PRACT, APPLIED, PPML, WK]
 
 - name: RWC
+  id: rwc-2027
   description: Real World Crypto
   year: 2027
-  link: https://rwc.iacr.org/2027/
+  link: "https://rwc.iacr.org/2027/"
   deadline: ["2026-10-15 23:59"]
-  date: April 05-07
+  notification: "2026-12-10"
+  start: "2027-04-05"
+  end: "2027-04-07"
   place: Seattle
-  comment: Notification - December 10.
   tags: [PRACT, APPLIED, WK]
-  
+
 - name: RWC
+  id: rwc-2028
   description: Real World Crypto
   year: 2028
-  link: https://rwc.iacr.org/2028/
+  link: "https://rwc.iacr.org/2028/"
   deadline: ["2027-11-16 23:59"]
-  date: April 05-07
-  place: Bochum, Germany
-  comment: Notification - January 10.
+  notification: "2028-01-10"
+  start: "2028-04-05"
+  end: "2028-04-07"
+  place: "Bochum, Germany"
   tags: [PRACT, APPLIED, WK, EXPCFP]
-  
+
 - name: RWMPC
+  id: rwmpc-2026
   description: Real World MPC
   year: 2026
-  link: https://www.mpcalliance.org/rwmpc-2026
+  link: "https://www.mpcalliance.org/rwmpc-2026"
   deadline: ["2026-01-31 23:59"]
-  date: March 07
-  place: Taipei, Taiwan
-  comment: Notification - February 13.
+  notification: "2026-02-13"
+  start: "2026-03-07"
+  end: "2026-03-07"
+  place: "Taipei, Taiwan"
   conference: RWC
   tags: [PRACT, APPLIED, WK]
-  
+
 - name: SAFE-AI
-  description: Workshop on Systems & Architectures For Encrypted AI
+  id: safe-ai-2026
+  description: "Workshop on Systems & Architectures For Encrypted AI"
   year: 2026
-  link: https://cmu-caos.github.io/safeAI/2026/
+  link: "https://cmu-caos.github.io/safeAI/2026/"
   deadline: ["2026-05-21 23:59"]
-  date: June 27
-  place: Raleigh, NC, USA
-  comment: Notification - June 01.
-  conference: ISCA.
+  notification: "2026-06-01"
+  start: "2026-06-27"
+  end: "2026-06-27"
+  place: "Raleigh, NC, USA"
+  conference: ISCA
   tags: [PRACT, HW, WK]
-  
+
 - name: SECAI
+  id: secai-2027
   description: Workshop on Security and Artificial Intelligence
   year: 2027
-  link: https://sites.google.com/view/secai2027
+  link: "https://sites.google.com/view/secai2027"
   deadline: ["2027-06-07 23:59"]
-  date: September 25-26
-  place: Toulouse, France
-  comment: Notification - August 07. Has proceedings.
-  conference: ESORICS.
+  notification: "2027-08-07"
+  start: "2027-09-25"
+  end: "2027-09-26"
+  place: "Toulouse, France"
+  conference: ESORICS
+  comment: Has proceedings.
   tags: [PRACT, WK, EXP]
-  
+
 - name: SeQureDB
+  id: sequredb-2026
   description: Workshop on Secure and Private Data Management
   year: 2026
-  link: https://sequredb.github.io
+  link: "https://sequredb.github.io"
   deadline: ["2026-03-12 23:59"]
-  date: May 31
-  place: Bengaluru, India
-  comment: Notification - March 31. Differential privacy, private data analytics.
-  conference: ACM SIGMOD+PODS.
+  notification: "2026-03-31"
+  start: "2026-05-31"
+  end: "2026-05-31"
+  place: "Bengaluru, India"
+  conference: ACM SIGMOD+PODS
+  comment: "Differential privacy, private data analytics."
   tags: [PRACT, PPML, WK]
-  
+
 - name: SiMLA
+  id: simla-2027
   description: International Workshop on Security in Machine Learning and its Applications
   year: 2027
-  link: https://simla-acns.github.io/simla2027/
+  link: "https://simla-acns.github.io/simla2027/"
   deadline: ["2027-02-19 23:59"]
-  date: June 28 - July 01
-  place: Egham, United Kingdom
-  comment: Notification - April 11.
-  conference: ACNS.
-  tags: [APPLIED, PPML, WK] 
-  
+  notification: "2027-04-11"
+  start: "2027-06-28"
+  end: "2027-07-01"
+  place: "Egham, United Kingdom"
+  conference: ACNS
+  tags: [APPLIED, PPML, WK]
+
 - name: SysteMPC
+  id: systempc-2026
   description: Workshop on Systems for Secure Multi-Party Computation
   year: 2026
-  link: https://www.bu.edu/riscs/systempc-2026/
+  link: "https://www.bu.edu/riscs/systempc-2026/"
   deadline: ["2026-07-10 23:59"]
-  date: September 29
-  place: Prague, Czechia
-  comment: Notification - July 24.
-  conference: Symposium on Operating Systems Principles (SOSP).
+  notification: "2026-07-24"
+  start: "2026-09-29"
+  end: "2026-09-29"
+  place: "Prague, Czechia"
+  conference: Symposium on Operating Systems Principles (SOSP)
   tags: [PRACT, HW, WK]
-  
+
 - name: TrustFL-SIS
+  id: trustfl-sis-2026
   description: Trustworthy Federated Learning for Smart Industrial Systems
   year: 2026
   link: "https://modal-unina.github.io/TrustFL-SIS/"
   deadline: ["2026-08-20 23:59"]
-  date: November 12
-  comment: TrustFL-SIS is a half-day workshop at IEEE ICDM 2026
+  start: "2026-11-12"
+  end: "2026-11-12"
   conference: IEEE ICDM 2026
+  comment: TrustFL-SIS is a half-day workshop at IEEE ICDM 2026
   tags: [PRACT, APPLIED, WK]
 
 - name: WATCH
-  description: Workshop on Analytics, Telemetry, and Cybersecurity for HPCC
+  id: watch-2026
+  description: "Workshop on Analytics, Telemetry, and Cybersecurity for HPCC"
   year: 2026
-  link: https://watch-miniconf.github.io
+  link: "https://watch-miniconf.github.io"
   deadline: ["2026-07-17 23:59"]
-  date: November 15
-  place: The Hague, Netherlands
-  comment: Notification - August 21. Has proceedings.
-  conference: ACM CCS.
+  notification: "2026-08-21"
+  start: "2026-11-15"
+  end: "2026-11-15"
+  place: "The Hague, Netherlands"
+  conference: ACM CCS
+  comment: Has proceedings.
   tags: [APPLIED, SOK, WK]
 
 - name: WAHC
+  id: wahc-2026
   description: "14th Workshop on Encrypted Computing & Applied Homomorphic Cryptography"
   year: 2026
   link: "https://homomorphicencryption.org/wahc-2026-14th-workshop-on-encrypted-computing-applied-homomorphic-cryptography/"
   deadline: ["2026-07-19 23:59"]
-  date: November 15
-  place: The Hague, Netherlands
+  start: "2026-11-15"
+  end: "2026-11-15"
+  place: "The Hague, Netherlands"
+  conference: ACM CCS
   comment: Notification - TBA. Has proceedings.
-  conference: ACM CCS.
   tags: [APPLIED, WK]
-  
+
 - name: WICE
+  id: wice-2027
   description: 1st Workshop on Incentives and Contribution Evaluation
   year: 2027
-  link: https://wice-satml.github.io
+  link: "https://wice-satml.github.io"
   deadline: ["2026-12-18 23:59"]
-  date: May 03
-  place: Reykjavik, Iceland
-  comment: Notification - January 31. Has proceedings.
-  conference: IEEE SaTML.
+  notification: "2027-01-31"
+  start: "2027-05-03"
+  end: "2027-05-03"
+  place: "Reykjavik, Iceland"
+  conference: IEEE SaTML
+  comment: Has proceedings.
   tags: [THEORY, PRACT, PPML, WK]
 
 - name: WPEC
+  id: wpec-2026
   description: NIST Workshop on Privacy-Enhancing Cryptography 2026
   year: 2026
   link: "https://csrc.nist.gov/Events/2026/wpec2026"
   deadline: ["2026-09-14 23:59"]
-  date: October 26-29
+  notification: "2026-10-05"
+  start: "2026-10-26"
+  end: "2026-10-29"
   place: Online
-  comment: Notification by October 05. Rolling deadline from August 26th.
+  comment: Rolling deadline from August 26th.
   tags: [THEORY, PRACT, APPLIED, WK]
 
 - name: WPES
+  id: wpes-2026
   description: Workshop on Privacy in the Electronic Society
   year: 2026
   link: "https://wpes2026.github.io"
   deadline: ["2026-07-17 23:59"]
-  date: November 16
-  place: The Hague, Netherlands
-  comment: Notification - September 4. Has proceedings.
-  conference: ACM CCS.
+  notification: "2026-09-04"
+  start: "2026-11-16"
+  end: "2026-11-16"
+  place: "The Hague, Netherlands"
+  conference: ACM CCS
+  comment: Has proceedings.
   tags: [PRACT, WK]
 
 # Posters
 
 - name: ACM ASIACCS
+  id: acm-asiaccs-2026
   description: ACM Asia Conference on Computer and Communications Security
   year: 2026
-  link: https://asiaccs2026.cse.iitkgp.ac.in/
+  link: "https://asiaccs2026.cse.iitkgp.ac.in/"
   deadline: ["2026-02-07 23:59"]
-  date: June 01-06
-  place: Bangalore, India
-  comment: Notification - March 07. Has proceedings.
+  notification: "2026-03-07"
+  start: "2026-06-01"
+  end: "2026-06-06"
+  place: "Bangalore, India"
+  comment: Has proceedings.
   tags: [PRACT, PS]
-  
+
 - name: ACM CCS
+  id: acm-ccs-2027-posters
   description: ACM Conference on Computer and Communications Security
   year: 2027
-  link: https://www.sigsac.org/ccs/CCS2027/call-for/call-for-posters.html
+  link: "https://www.sigsac.org/ccs/CCS2027/call-for/call-for-posters.html"
   deadline: ["2027-07-23 23:59"]
-  date: October 11-15
-  place: Atlanta, USA
-  comment: Notifications - August 27. Has proceedings.
+  notification: "2027-08-27"
+  start: "2027-10-11"
+  end: "2027-10-15"
+  place: "Atlanta, USA"
+  parent: acm-ccs-2027
+  comment: Has proceedings.
   tags: [PRACT, PS, EXPCFP]
 
 - name: ACSAC
+  id: acsac-2026-posters
   description: Annual Computer Security Applications Conference
   year: 2026
-  link: https://www.acsac.org/2026/submissions/posters/
+  link: "https://www.acsac.org/2026/submissions/posters/"
   deadline: ["2026-09-19 23:59"]
-  date: December 07-11
-  place: Los Angeles, California
+  start: "2026-12-07"
+  end: "2026-12-11"
+  place: "Los Angeles, California"
+  parent: acsac-2026
   comment: Rolling notification.
   tags: [PRACT, APPLIED, PS]
-  
+
 - name: CHES
+  id: ches-2026
   description: Cryptographic Hardware and Embedded Systems
   year: 2026
-  link: https://ches.iacr.org/2026/callforposters.php
+  link: "https://ches.iacr.org/2026/callforposters.php"
   deadline: ["2026-08-01 23:59"]
-  date: October 11-15
-  place: Antalya, Türkiye
-  comment: Notification - September 14.
+  notification: "2026-09-14"
+  start: "2026-10-11"
+  end: "2026-10-15"
+  place: "Antalya, Türkiye"
   tags: [PRACT, APPLIED, PS]
-  
-- name: IEEE Euro S&P
+
+- name: "IEEE Euro S&P"
+  id: ieee-euro-sp-2027-posters
   description: IEEE European Symposium on Security and Privacy
   year: 2027
-  link: https://www.ieee-security.org/TC/EuroSP2027/cfposters.html
+  link: "https://www.ieee-security.org/TC/EuroSP2027/cfposters.html"
   deadline: ["2027-04-30 23:59"]
-  date: June 30 - July 04
+  notification: "2027-05-21"
+  start: "2027-06-30"
+  end: "2027-07-04"
   place: Venice
-  comment: Notification - May 21. No proceedings.
+  parent: ieee-euro-sp-2027
+  comment: No proceedings.
   tags: [PRACT, PS, EXP]
 
-- name: IEEE S&P
+- name: "IEEE S&P"
+  id: ieee-sp-2027
   description: IEEE Symposium on Security and Privacy
   year: 2027
-  link: https://sp2027.ieee-security.org/cfposters.html
+  link: "https://sp2027.ieee-security.org/cfposters.html"
   deadline: ["2027-03-20 23:59"]
   date: TBA likely May 2027
-  place: Montreal, Quebec, Canada
-  comment: Notification - TBA. No proceedings. 
+  place: "Montreal, Quebec, Canada"
+  parent: ieee-sp-oakland-2027
+  comment: Notification - TBA. No proceedings.
   tags: [PRACT, PS]
 
 - name: NDSS
+  id: ndss-2026
   description: Network and Distributed System Security Symposium
   year: 2026
-  link: https://www.ndss-symposium.org/ndss2026/submissions/call-for-posters/
+  link: "https://www.ndss-symposium.org/ndss2026/submissions/call-for-posters/"
   deadline: ["2026-01-20 23:59"]
-  date: February 23-27
-  place: San Diego, CA, USA
-  comment: Notification - February 03.
+  notification: "2026-02-03"
+  start: "2026-02-23"
+  end: "2026-02-27"
+  place: "San Diego, CA, USA"
   tags: [PRACT, APPLIED, PS]
-  
+
 - name: PoPETS
+  id: popets-2026
   description: Privacy Enhancing Technologies Symposium
   year: 2026
-  link: https://petsymposium.org/2026/cfposters.php
+  link: "https://petsymposium.org/2026/cfposters.php"
   deadline: ["2026-07-10 23:59"]
-  date: July 20-25
-  place: Calgary, Canada
+  start: "2026-07-20"
+  end: "2026-07-25"
+  place: "Calgary, Canada"
   comment: Accepted on a rolling basis until all slots are filled.
   tags: [PRACT, APPLIED, PS]
 
 # CryptoSchools
 
 - name: Cryptography and Machine Learning Winter School
+  id: cryptography-and-machine-learning-winter-school-2027
   description: Cryptography and Machine Learning 2027 Winter School
   year: 2027
-  link: https://bidsa.unibocconi.eu/cryptography-and-machine-learning-2027-winter-school
+  link: "https://bidsa.unibocconi.eu/cryptography-and-machine-learning-2027-winter-school"
   deadline: ["2026-12-15 23:59"]
-  date: January 25-28
-  place: Milan, Italy
+  start: "2027-01-25"
+  end: "2027-01-28"
+  place: "Milan, Italy"
   comment: Attendance via registration confirmation.
   tags: [CRS]
 
 - name: Federated Machine Learning International Summer School
+  id: federated-machine-learning-international-summer-school-2026
   description: Federated Machine Learning International Summer School at FLTA
   year: 2026
-  link: https://school.flta-conference.org
+  link: "https://school.flta-conference.org"
   deadline: ["2026-08-15 23:59"]
-  date: October 19-27
-  place: Paris, France
-  comment: Interactive lectures, hands-on labs, and real-world applications of Federated Learning.
+  start: "2026-10-19"
+  end: "2026-10-27"
+  place: "Paris, France"
+  comment: "Interactive lectures, hands-on labs, and real-world applications of Federated Learning."
   tags: [CRS]
 
 - name: IAS Winter School
-  description: Winter School on Cryptography and Machine Learning 
+  id: ias-winter-school-2026
+  description: Winter School on Cryptography and Machine Learning
   year: 2026
-  link: https://ai4i.it/ias-winter-school-2026/
+  link: "https://ai4i.it/ias-winter-school-2026/"
   deadline: ["2026-01-19 23:59"]
-  date: February 02-05
-  place: Turin, Italy
+  start: "2026-02-02"
+  end: "2026-02-05"
+  place: "Turin, Italy"
   comment: Free registration with financial support.
   tags: [CRS]
 
 - name: Real World AI Security
-  description: The Real World AI Security conference 
+  id: real-world-ai-security-2026
+  description: The Real World AI Security conference
   year: 2026
-  link: https://seclab.stanford.edu/RealWorldAIsec/
+  link: "https://seclab.stanford.edu/RealWorldAIsec/"
   deadline: ["2026-06-15 23:59"]
-  date: June 23-25
+  start: "2026-06-23"
+  end: "2026-06-25"
   place: Stanford University
   comment: Covers the most impactful AI security results of the year.
   tags: [CRS]
 
 - name: TPDP
-  description: Theory and Practice of Differential Privacy 
+  id: tpdp-2026
+  description: Theory and Practice of Differential Privacy
   year: 2026
-  link: https://tpdp.journalprivacyconfidentiality.org/2026/
+  link: "https://tpdp.journalprivacyconfidentiality.org/2026/"
   deadline: ["2026-02-18 23:59"]
-  date: June 01-02
-  place: Boston, USA
-  comment: Notification - April 02.
+  notification: "2026-04-02"
+  start: "2026-06-01"
+  end: "2026-06-02"
+  place: "Boston, USA"
   tags: [CRS]
-  
+
 - name: TPMPC
-  description: Theory and Practice of Multi-Party Computation Workshop 
+  id: tpmpc-2026
+  description: Theory and Practice of Multi-Party Computation Workshop
   year: 2026
-  link: https://www.multipartycomputation.com/tpmpc-2026
+  link: "https://www.multipartycomputation.com/tpmpc-2026"
   deadline: ["2026-03-02 23:59"]
-  date: May 18-21
-  place: Aarhus, Denmark
-  comment: Notification - March 31.
+  notification: "2026-03-31"
+  start: "2026-05-18"
+  end: "2026-05-21"
+  place: "Aarhus, Denmark"
   tags: [CRS]
-  
+
 # Machine Learning and Data Science
 
 - name: AAAI
+  id: aaai-2027
   description: Conference on Artificial Intelligence
   year: 2027
-  link: https://aaai.org/conference/aaai/aaai-27/
-  abdeadline: July 21
+  link: "https://aaai.org/conference/aaai/aaai-27/"
+  abstract: ["2026-07-21 23:59"]
   deadline: ["2026-07-28 23:59"]
-  rebut: October 19-25
-  date: February 16-23
-  place: Montreal, Canada
-  comment: Notification - November 30. Early Reject - September 24.
+  rebuttal: ["2026-10-19", "2026-10-25"]
+  early_reject: "2026-09-24"
+  notification: "2026-11-30"
+  start: "2027-02-16"
+  end: "2027-02-23"
+  place: "Montreal, Canada"
   tags: [PRACT, CNF, PPML, COREAS]
-  
+
 - name: ACML
+  id: acml-2026
   description: Asian Conference on Machine Learning
   year: 2026
-  link: https://www.acml-conf.org/2026/
+  link: "https://www.acml-conf.org/2026/"
   deadline:
     - "2026-06-06 23:59"
     - "2026-07-05 23:59"
-  rebut: August 10-15
-  date: December 01-04
-  place: Melbourne, Australia
-  comment: First deadline for Journal track. Notification - September 15. One author as mandatory reviewer.
+  rebuttal: ["2026-08-10", "2026-08-15"]
+  notification: "2026-09-15"
+  start: "2026-12-01"
+  end: "2026-12-04"
+  place: "Melbourne, Australia"
+  comment: First deadline for Journal track. One author as mandatory reviewer.
   tags: [PRACT, CNF, PPML, COREC]
-  
+
 - name: AISTATS
+  id: aistats-2027
   description: Annual Conference on Artificial Intelligence and Statistics
   year: 2027
-  link: https://virtual.aistats.org
-  abdeadline: September 29
+  link: "https://virtual.aistats.org"
+  abstract: ["2026-09-29 23:59"]
   deadline: ["2026-10-06 23:59"]
-  rebut: November 16-23
-  date: May 03-06
-  place: Montreal, Canada
-  comment: Notification - January 20.
+  rebuttal: ["2026-11-16", "2026-11-23"]
+  notification: "2027-01-20"
+  start: "2027-05-03"
+  end: "2027-05-06"
+  place: "Montreal, Canada"
   tags: [PRACT, CNF, PPML, COREA]
-  
+
 - name: ECMLPKDD
-  description:  European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases
+  id: ecmlpkdd-2026
+  description: European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases
   year: 2026
-  link: https://ecmlpkdd.org/2026/
-  abdeadline: March 05
+  link: "https://ecmlpkdd.org/2026/"
+  abstract: ["2026-03-05 23:59"]
   deadline: ["2026-03-12 23:59"]
-  date: September 07-11
-  place: Naples, Italy
-  comment: Notification - May 27. Applied Data Science and Industrial Tracks.
+  notification: "2026-05-27"
+  start: "2026-09-07"
+  end: "2026-09-11"
+  place: "Naples, Italy"
+  comment: Applied Data Science and Industrial Tracks.
   tags: [PRACT, CNF, PPML, COREA]
-  
+
 - name: ECMLPKDD (Industrial)
-  description:  European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases
+  id: ecmlpkdd-industrial-2026
+  description: European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases
   year: 2026
-  link: https://ecmlpkdd.org/2026/
+  link: "https://ecmlpkdd.org/2026/"
   deadline: ["2026-04-26 23:59"]
-  date: September 07-11
-  place: Naples, Italy
-  comment: Notification - May 27.
+  notification: "2026-05-27"
+  start: "2026-09-07"
+  end: "2026-09-11"
+  place: "Naples, Italy"
+  parent: ecmlpkdd-2026
   tags: [PRACT, CNF, PPML, COREA]
-  
+
 - name: ICLR
+  id: iclr-2027
   description: International Conference on Learning Representations
   year: 2027
-  link: https://iclr.cc/Conferences/2027
-  abdeadline: September 18
+  link: "https://iclr.cc/Conferences/2027"
+  abstract: ["2026-09-18 23:59"]
   deadline: ["2026-09-25 23:59"]
-  rebut: November 05-18
-  date: April 26-30
-  place: California, USA
-  comment: Notification - December 16.
+  rebuttal: ["2026-11-05", "2026-11-18"]
+  notification: "2026-12-16"
+  start: "2027-04-26"
+  end: "2027-04-30"
+  place: "California, USA"
   tags: [PRACT, CNF, PPML, COREAS]
-  
+
 - name: ICML
+  id: icml-2026
   description: International Conference on Machine Learning
   year: 2026
-  link: https://icml.cc/Conferences/2026
-  abdeadline: January 23
+  link: "https://icml.cc/Conferences/2026"
+  abstract: ["2026-01-23 23:59"]
   deadline: ["2026-01-28 23:59"]
-  date: July 07-12
-  place: COEX Convention & Exhibition Center, Seoul Korea
+  start: "2026-07-07"
+  end: "2026-07-12"
+  place: "COEX Convention & Exhibition Center, Seoul Korea"
   comment: Special track on Position papers.
   tags: [PRACT, POS, CNF, PPML, COREAS]
-  
+
 - name: IJCAI-ECAI
+  id: ijcai-ecai-2026
   description: International Joint Conference on Artificial Intelligence
   year: 2026
-  link: https://2026.ijcai.org
-  abdeadline: January 12
+  link: "https://2026.ijcai.org"
+  abstract: ["2026-01-12 23:59"]
   deadline: ["2026-01-19 23:59"]
-  rebut: April 06-09
-  date: August 15-21
-  place: Bremen, Germany
-  comment: Notification - April 29. Early Reject - March 04.
+  rebuttal: ["2026-04-06", "2026-04-09"]
+  early_reject: "2026-03-04"
+  notification: "2026-04-29"
+  start: "2026-08-15"
+  end: "2026-08-21"
+  place: "Bremen, Germany"
   tags: [PRACT, CNF, PPML, COREAS]
 
 - name: IEEE SaTML
+  id: ieee-satml-2027
   description: IEEE Conference on Secure and Trustworthy Machine Learning
   year: 2027
-  link: http://satml.org
-  abdeadline: September 22
+  link: "http://satml.org"
+  abstract: ["2026-09-22 23:59"]
   deadline: ["2026-09-29 23:59"]
-  rebut: November 25 - December 09
-  date: May 08-10
-  place: Reykjavik, Iceland
-  comment: Notification - December 16. Position papers, Competitions and Workshops.
+  rebuttal: ["2026-11-25", "2026-12-09"]
+  notification: "2026-12-16"
+  start: "2027-05-08"
+  end: "2027-05-10"
+  place: "Reykjavik, Iceland"
+  comment: "Position papers, Competitions and Workshops."
   tags: [PRACT, CNF, PPML, SOK, COREO]
-  
+
 - name: KDD
+  id: kdd-2027
   description: SIGKDD Conference on Knowledge Discovery and Data Mining
   year: 2027
   link: "https://kdd2027.kdd.org"
-  abdeadline: July 19, February 03
+  abstract:
+    - "2026-07-19 23:59"
+    - null
   deadline:
     - "2026-07-26 23:59"
     - "2027-01-28 23:59"
-  rebut: September 29 - October 13, April 04-18
-  date: August 09-13
-  place: San Jose, USA
-  comment: Notofocation - November 14, May 19.
+  rebuttal:
+    - ["2026-09-29", "2026-10-13"]
+    - ["2027-04-04", "2027-04-18"]
+  notification:
+    - "2026-11-14"
+    - "2027-05-19"
+  start: "2027-08-09"
+  end: "2027-08-13"
+  place: "San Jose, USA"
+  comment: "Cycle 2: abstract listed as February 03, which falls after the listed paper deadline; the CFP only says 'February 2027' (unconfirmed)."
   tags: [PRACT, PPML, CNF, COREAS]
-  
+
 - name: NeurIPS
+  id: neurips-2026
   description: Conference on Neural Information Processing Systems
   year: 2026
-  link: https://neurips.cc/Conferences/2026
-  abdeadline: May 04
-  deadline: ["2026-05-06 07:59"]
-  date: December 06-12
-  place: Sydney, Australia
-  comment: Notification - September 24. Evaluation and Datasets Track.
+  link: "https://neurips.cc/Conferences/2026"
+  abstract: ["2026-05-04 23:59"]
+  deadline: ["2026-05-06 23:59"]
+  notification: "2026-09-24"
+  start: "2026-12-06"
+  end: "2026-12-12"
+  place: "Sydney, Australia"
+  comment: Evaluation and Datasets Track.
   tags: [PRACT, POS, CNF, PPML, COREAS]
-  
+
 - name: MLSys
+  id: mlsys-2027
   description: Conference on Machine Learning and Systems
   year: 2027
-  link: https://mlsys.org/Conferences/2027
+  link: "https://mlsys.org/Conferences/2027"
   deadline: ["2026-10-30 23:59"]
-  rebut: Jan 18-21
-  date: May 17-22
-  place: Bellevue, WA
-  comment: Notification - February 28. Industry Track (New)
+  rebuttal: ["2027-01-18", "2027-01-21"]
+  notification: "2027-02-28"
+  start: "2027-05-17"
+  end: "2027-05-22"
+  place: "Bellevue, WA"
+  comment: Industry Track (New)
   tags: [PRACT, CNF, PPML, COREO]
- 
+
 - name: PAKDD
+  id: pakdd-2027
   description: Pacific-Asia Conference on Knowledge Discovery and Data Mining
   year: 2027
-  link: https://www.pakdd2027.org
+  link: "https://www.pakdd2027.org"
   deadline: ["2026-11-20 23:59"]
-  date: June 29 - July 02
-  place: Wellington, New Zealand
-  comment: Notification - February 26. Survey and LLM Tracks.
+  notification: "2027-02-26"
+  start: "2027-06-29"
+  end: "2027-07-02"
+  place: "Wellington, New Zealand"
+  comment: Survey and LLM Tracks.
   tags: [PRACT, CNF, PPML, COREB]
 
 # Hardware
 
 - name: AsianHOST
+  id: asianhost-2026
   description: Asian Hardware Oriented Security and Trust Symposium
   year: 2026
-  link: https://www.asianhost.org/2026/
+  link: "https://www.asianhost.org/2026/"
   deadline: ["2026-07-14 23:59"]
-  date: December 11-13
-  place: Kolkata, India
-  comment: Notification - September 04.
+  notification: "2026-09-04"
+  start: "2026-12-11"
+  end: "2026-12-13"
+  place: "Kolkata, India"
   tags: [HW, APPLIED, CNF, COREO]
-  
+
 - name: DAC
+  id: dac-2027
   description: Design Automation Conference
   year: 2027
-  link: https://dac.com/2027/
-  abdeadline: November 11
+  link: "https://dac.com/2027/"
+  abstract: ["2026-11-11 23:59"]
   deadline: ["2026-11-18 23:59"]
-  date: July 11-14
-  place: San Jose, CA
-  comment: Notification - March 08.
+  notification: "2027-03-08"
+  start: "2027-07-11"
+  end: "2027-07-14"
+  place: "San Jose, CA"
   tags: [HW, APPLIED, CNF, COREAS]
-  
+
 - name: IEEE HOST
+  id: ieee-host-2027
   description: IEEE International Symposium on Hardware Oriented Security and Trust
   year: 2027
-  link: https://host.conferences.computer.org/2027/call-for-papers/
-  abdeadline: July 15, November 01
-  deadline: 
+  link: "https://host.conferences.computer.org/2027/call-for-papers/"
+  abstract:
+    - "2026-07-15 23:59"
+    - "2026-11-01 23:59"
+  deadline:
     - "2026-07-22 23:59"
     - "2026-11-08 23:59"
-  date: May 
-  place: Washington DC, USA
-  comment: Notification - October 22, February 09. 
+  notification:
+    - "2026-10-22"
+    - "2027-02-09"
+  date: May
+  place: "Washington DC, USA"
   tags: [HW, APPLIED, CNF, COREO]
-  
+
 - name: ISCA
-  description: International Symposium on Computer Architecture 
+  id: isca-2027
+  description: International Symposium on Computer Architecture
   year: 2027
-  link: https://iscaconf.org/isca2027
-  abdeadline: November 10, December 05
-  deadline: 
+  link: "https://iscaconf.org/isca2027"
+  abstract:
+    - "2026-11-10 23:59"
+    - "2026-12-05 23:59"
+  deadline:
     - "2026-11-17 23:59"
     - "2026-12-12 23:59"
-  date: June 05-09
-  place: Atlanta, GA, USA
-  comment: Notification - March 27. December deadline for Industrial Track.
+  notification: "2027-03-27"
+  start: "2027-06-05"
+  end: "2027-06-09"
+  place: "Atlanta, GA, USA"
+  comment: December deadline for Industrial Track.
   tags: [HW, APPLIED, CNF, COREAS]
-  
+
 # Miscellaneous
 
 - name: CNIL-Inria Privacy Award
+  id: cnil-inria-privacy-award-2026
   description: CNIL-Inria Privacy Award
   year: 2026
-  link: https://www.cnil.fr/en/launch-10th-edition-cnil-inria-privacy-award
+  link: "https://www.cnil.fr/en/launch-10th-edition-cnil-inria-privacy-award"
   deadline: ["2026-02-27 23:59"]
-  date: June 24
-  place: Paris, France
-  comment: For works published between January 2023 to 2026. Notification - June 01.
+  notification: "2026-06-01"
+  start: "2026-06-24"
+  end: "2026-06-24"
+  place: "Paris, France"
+  comment: For works published between January 2023 to 2026.
   tags: [MISC]
-  
+
 - name: CNIL-Inria Privacy Research Day
+  id: cnil-inria-privacy-research-day-2026
   description: CNIL-Inria Privacy Day
   year: 2026
-  link: https://www.cnil.fr/en/call-papers-privacy-research-day-june-24th-2026-paris
+  link: "https://www.cnil.fr/en/call-papers-privacy-research-day-june-24th-2026-paris"
   deadline: ["2026-03-22 23:59"]
-  date: June 24
-  place: Paris, France
-  comment: Recently published, multi-disciplinary. Notification - May 04.
+  notification: "2026-05-04"
+  start: "2026-06-24"
+  end: "2026-06-24"
+  place: "Paris, France"
+  comment: "Recently published, multi-disciplinary."
   tags: [MISC]
 
 - name: Cybersecurity Artifacts Competition and Impact Award
+  id: cybersecurity-artifacts-competition-and-impact-award-2026
   description: ACSAC
   year: 2026
-  link: https://www.acsac.org/2026/submissions/artifacts_competition/
+  link: "https://www.acsac.org/2026/submissions/artifacts_competition/"
   deadline: ["2026-10-17 23:59"]
-  date: December 07-11
-  place: Los Angeles, USA
-  comment: Cybersecurity artifacts published in all peer-reviewed venues. Notification - October 31.
+  notification: "2026-10-31"
+  start: "2026-12-07"
+  end: "2026-12-11"
+  place: "Los Angeles, USA"
+  comment: Cybersecurity artifacts published in all peer-reviewed venues.
   tags: [MISC]
-  
+
 - name: Doctoral Symposium at ACM CCS
+  id: doctoral-symposium-at-acm-ccs-2026
   description: ACM CCS’26 Doctoral Symposium
   year: 2026
-  link: https://www.sigsac.org/ccs/CCS2026/call-for/call-for-doctoral-symposium.html
+  link: "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-doctoral-symposium.html"
   deadline: ["2026-07-30 23:59"]
-  date: November 15-19
-  place: The Hague, Netherlands
-  comment: Notification - September 05. Invited PhD student receives student travel grant.
+  notification: "2026-09-05"
+  start: "2026-11-15"
+  end: "2026-11-19"
+  place: "The Hague, Netherlands"
+  comment: Invited PhD student receives student travel grant.
   tags: [APPLIED, MISC]
-  
-- name: Enigma@USENIX Security
+
+- name: "Enigma@USENIX Security"
+  id: enigma-at-usenix-security-2026
   description: Usenix Security Enigma Track
   year: 2026
-  link: https://www.usenix.org/conference/usenixsecurity26/enigma-cfp
+  link: "https://www.usenix.org/conference/usenixsecurity26/enigma-cfp"
   deadline: ["2026-03-31 23:59"]
-  date: August 12-14
-  place: Baltimore, MD, USA
-  comment: Notification - May 13.
+  notification: "2026-05-13"
+  start: "2026-08-12"
+  end: "2026-08-14"
+  place: "Baltimore, MD, USA"
   tags: [PRACT, APPLIED, MISC]
-  
+
 - name: IEEE Cybersecurity Award for Practice
+  id: ieee-cybersecurity-award-for-practice-2026
   description: IEEE
   year: 2026
-  link: https://sp2026.ieee-security.org/nominations-cybersecurity-award.html
+  link: "https://sp2026.ieee-security.org/nominations-cybersecurity-award.html"
   deadline: ["2026-02-24 23:59"]
-  date: May 18-21
-  place: San Francisco, CA
+  start: "2026-05-18"
+  end: "2026-05-21"
+  place: "San Francisco, CA"
   tags: [MISC]
 
 - name: PhD Symposium at The Web Conference
+  id: phd-symposium-at-the-web-conference-2026
   description: The Web Conference (WWW)
   year: 2026
-  link: https://www2026.thewebconf.org/calls/phd-symposium.html
+  link: "https://www2026.thewebconf.org/calls/phd-symposium.html"
   deadline: ["2026-01-05 23:59"]
-  date: June 30
-  place: Dubai, UAE
-  comment: Notification - February 03. Has proceedings.
+  notification: "2026-02-03"
+  start: "2026-06-30"
+  end: "2026-06-30"
+  place: "Dubai, UAE"
+  comment: Has proceedings.
   tags: [APPLIED, MISC]
-  
+
 - name: PET-CON 2026.1
+  id: pet-con-2026-1
   description: 15th Privacy Enhancing Techniques Convention
   year: 2026
-  link: https://fg-pet.gi.de/veranstaltung/15th-privacy-enhancing-techniques-convention
+  link: "https://fg-pet.gi.de/veranstaltung/15th-privacy-enhancing-techniques-convention"
   deadline: ["2026-04-09 23:59"]
-  date: April 16-17
+  start: "2026-04-16"
+  end: "2026-04-17"
   place: Karlsruhe Institute for Technology
   comment: Free registration.
   tags: [APPLIED, MISC]
@@ -1440,104 +1883,114 @@
 # Journals
 
 - name: ACM TOPS
+  id: acm-tops-2026
   description: ACM Transactions on Privacy and Security
   year: 2026
-  link: https://dl.acm.org/journal/tops/author-guidelines
-  deadline: ["%y-12-31 23:59"]
-  portal: https://mc.manuscriptcentral.com/tops
+  link: "https://dl.acm.org/journal/tops/author-guidelines"
+  portal: "https://mc.manuscriptcentral.com/tops"
+  rolling: true
   comment: Accepts submission throughout the year.
   tags: [PRACT, APPLIED, JRN]
-  
+
 - name: IACR CiC
+  id: iacr-cic-2027
   description: Communications in Cryptology
   year: 2027
-  link: https://cic.iacr.org
-  deadline: 
+  link: "https://cic.iacr.org"
+  deadline:
     - "2027-02-02 23:59"
     - "2027-04-27 23:59"
     - "2027-07-27 23:59"
     - "2027-10-26 23:59"
-  comment: Notification in two months. 
+  comment: Notification in two months.
   tags: [THEORY, PRACT, JRN]
 
 - name: IACR JoC
+  id: iacr-joc-2026
   description: Journal of Cryptology
   year: 2026
-  link: https://www.iacr.org/jofc/
-  deadline: ["%y-12-31 23:59"]
-  portal: https://www.editorialmanager.com/jcryptology/
+  link: "https://www.iacr.org/jofc/"
+  portal: "https://www.editorialmanager.com/jcryptology/"
+  rolling: true
   comment: Accepts submission throughout the year.
   tags: [THEORY, JRN]
-  
+
 - name: IEEE TC
+  id: ieee-tc-2026
   description: IEEE Transactions on Computers
   year: 2026
-  link: https://www.computer.org/digital-library/journals/tc/call-for-papers-general-submissions
-  deadline: ["%y-12-31 23:59"]
-  portal: https://mc.manuscriptcentral.com/tc-cs
+  link: "https://www.computer.org/digital-library/journals/tc/call-for-papers-general-submissions"
+  portal: "https://mc.manuscriptcentral.com/tc-cs"
+  rolling: true
   comment: Accepts submission throughout the year.
   tags: [PRACT, APPLIED, JRN]
 
 - name: IEEE TDSC
+  id: ieee-tdsc-2026
   description: IEEE Transactions on Dependable and Secure Computing
   year: 2026
-  link: https://www.computer.org/csdl/journal/tq/write-for-us/15068
-  deadline: ["%y-12-31 23:59"]
-  portal: https://mc.manuscriptcentral.com/tdsc-cs
+  link: "https://www.computer.org/csdl/journal/tq/write-for-us/15068"
+  portal: "https://mc.manuscriptcentral.com/tdsc-cs"
+  rolling: true
   comment: Accepts submission throughout the year.
   tags: [PRACT, APPLIED, JRN]
-  
+
 - name: IEEE TIFS
+  id: ieee-tifs-2026
   description: IEEE Transactions on Information Forensics and Security
   year: 2026
-  link: https://signalprocessingsociety.org/publications-resources/information-authors
-  deadline: ["%y-12-31 23:59"]
-  portal: https://mc.manuscriptcentral.com/tifs-ieee
+  link: "https://signalprocessingsociety.org/publications-resources/information-authors"
+  portal: "https://mc.manuscriptcentral.com/tifs-ieee"
+  rolling: true
   comment: Accepts submission throughout the year.
   tags: [PRACT, APPLIED, JRN]
-  
+
 - name: IEEE TPDS
+  id: ieee-tpds-2026
   description: IEEE Transactions on Parallel and Distributed Systems
   year: 2026
-  link: https://www.computer.org/csdl/journal/td/
-  deadline: ["%y-12-31 23:59"]
-  portal: https://mc.manuscriptcentral.com/tpds-cs
+  link: "https://www.computer.org/csdl/journal/td/"
+  portal: "https://mc.manuscriptcentral.com/tpds-cs"
+  rolling: true
   comment: Accepts submission throughout the year.
   tags: [PRACT, APPLIED, JRN]
-  
+
 - name: IEEE ToSC
+  id: ieee-tosc-2026
   description: IEEE Transactions on Services Computing
   year: 2026
-  link: https://www.computer.org/csdl/journal/sc
-  deadline: ["%y-12-31 23:59"]
-  portal: https://mc.manuscriptcentral.com/tsc-cs
+  link: "https://www.computer.org/csdl/journal/sc"
+  portal: "https://mc.manuscriptcentral.com/tsc-cs"
+  rolling: true
   comment: Accepts submission throughout the year.
   tags: [PRACT, APPLIED, JRN]
 
 - name: JACM
+  id: jacm-2026
   description: Journal of the ACM
   year: 2026
-  link: https://dl.acm.org/journal/jacm
-  deadline: ["%y-12-31 23:59"]
-  portal: https://mc.manuscriptcentral.com/jacm
+  link: "https://dl.acm.org/journal/jacm"
+  portal: "https://mc.manuscriptcentral.com/jacm"
+  rolling: true
   comment: Accepts submission throughout the year.
   tags: [THEORY, PRACT, JRN]
-  
+
 - name: JCSS
+  id: jcss-2026
   description: Journal of Computer and System Sciences
   year: 2026
-  link: https://www.elsevier.com/journals/journal-of-computer-and-system-sciences/0022-0000/guide-for-authors
-  deadline: ["%y-12-31 23:59"]
-  portal: https://www.editorialmanager.com/jcss/
+  link: "https://www.elsevier.com/journals/journal-of-computer-and-system-sciences/0022-0000/guide-for-authors"
+  portal: "https://www.editorialmanager.com/jcss/"
+  rolling: true
   comment: Accepts submission throughout the year.
   tags: [THEORY, JRN]
-  
+
 - name: JPDC
+  id: jpdc-2026
   description: Journal of Parallel and Distributed Computing
   year: 2026
-  link: https://www.elsevier.com/journals/journal-of-parallel-and-distributed-computing/0743-7315/guide-for-authors
-  deadline: ["%y-12-31 23:59"]
-  portal: https://www.editorialmanager.com/jpdc/
+  link: "https://www.elsevier.com/journals/journal-of-parallel-and-distributed-computing/0743-7315/guide-for-authors"
+  portal: "https://www.editorialmanager.com/jpdc/"
+  rolling: true
   comment: Accepts submission throughout the year.
   tags: [THEORY, PRACT, JRN]
-  

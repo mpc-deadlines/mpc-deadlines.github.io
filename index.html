@@ -1,220 +1,189 @@
 ---
+layout: default
 ---
-<html>
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+{%- assign f = site.data.filters -%}
+<section class="intro" aria-labelledby="intro-h">
+  <div class="intro-in">
+    <h1 id="intro-h" class="intro-h">Submission deadlines for cryptography, security&nbsp;&amp; privacy venues</h1>
+    <p class="intro-p">{{ site.tagline }}</p>
+    <div class="intro-row">
+      <div class="intro-meta">
+        <p class="intro-stats"><span>Last update <time datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: "%-d %B %Y" }}</time><span class="sep" aria-hidden="true">·</span></span> <span>{{ site.data.venue_count }} venues</span></p>
+        <p>To add/update a conference, <a target="_blank" rel="noopener" href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}">send in a pull request</a>, <a target="_blank" rel="noopener" href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}/issues/new/choose">open an issue</a> or ask on <a target="_blank" rel="noopener" href="{{ site.telegram_url }}">Telegram</a>.</p>
+      </div>
+      <div class="intro-social">
+        <a class="btn btn-sm" href="https://x.com/intent/post?text={{ site.description | url_encode }}&url={{ site.url | url_encode }}&via={{ site.twitter_username }}" target="_blank" rel="noopener">
+          <svg class="ic" aria-hidden="true"><use href="#i-xlogo"/></svg>Tweet
+        </a>
+        <a class="btn btn-sm gh-star" id="gh-star" href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}" target="_blank" rel="noopener" data-repo="{{ site.github_username }}/{{ site.github_repo }}" data-built="{{ site.time | date: '%s' }}"{% if site.github_stars %} data-stars="{{ site.github_stars }}"{% endif %}>
+          <svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>Star<span class="sr-only"> {{ site.title }} on GitHub</span><span class="gh-count"{% unless site.github_stars %} hidden{% endunless %}><span class="sr-only"> – </span><span class="gh-n">{{ site.github_stars }}</span><span class="sr-only gh-unit"> {% if site.github_stars == 1 %}star{% else %}stars{% endif %}</span></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <title>{{ site.title }}</title>
-    <meta name="description" content="{{ site.description }}">
-    <link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-    <link rel="stylesheet" type="text/css" href="{{ "/static/css/deadlines.css" | prepend:site.baseurl }}" media="screen,projection">
-    <link rel="shortcut icon" href="{{ "/static/img/favicon.png" | prepend:site.baseurl }}">
-    <link rel="stylesheet" type="text/css" href="{{ "/static/css/styles.css" | prepend:site.baseurl }}" media="screen,projection">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <!-- Global site tag (gtag.js) - Google Analytics
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZY66C08954"></script>-->
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-ZY66C08954');
-    </script>
-  </head>
-  <body>
-    <div class="top-strip"></div>
-    <div class="container">
-      <div class="page-header">
-        <div class="row">
-          <div class="header-box">
-            <h1>
-              <i class="fas fa-hourglass-half spinning-icon"></i> {{ site.title }}<br>
-              <a href="https://twitter.com/share" class="twitter-share-button" data-text="{{ site.description }}{% if site.twitter_hashtag %} #{{ site.twitter_hashtag }}{% endif %}" data-show-count="false">Tweet</a>
-              <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
-              <iframe src="https://ghbtns.com/github-btn.html?user={{ site.github_username }}&repo={{ site.github_repo }}&type=star&count=true" frameborder="0" scrolling="0" width="170px" height="20px"></iframe>
-            </h1>
-            <p>{{ site.description }}</p>
-            <p>To add/update a conference, <a target="_blank" href="//github.com/{{ site.github_username }}/{{ site.github_repo }}">send in a pull request</a>.</p>
-            <p>Last update: {{ site.time | date: "%-d %B %Y" }}</p>
-          </div>
-        </div>
-        <hr>
-        <div class="row">
-          <div class="col-xs-12">
-            <span class="tagtitle"><b>Filter by tags:</b> Select one or more to refine the list, or leave all unchecked to show every deadline.</span>
-          </div>
-          
-          <div class="col-xs-12">
-            <form class="form-inline">
-              <div class="form-group">
-                <span class="mytitle">Research Domain: </span>
-                {% for type in site.data.filters.filter1 %}
-                <div class="checkbox">
-                  <label>
-                    <input type="checkbox" id="{{ type.tag }}-checkbox" class="filter-checkbox" data-filter-group="filter1"> {{ type.name }}
-                  </label>
-                </div>
-                {% endfor %}
-              </div>
-            </form>
-          </div>
-
-          <div class="col-xs-12">
-            <form class="form-inline">
-              <div class="form-group">
-                <span class="mytitle">Publication Type: </span>
-                {% for type in site.data.filters.filter2 %}
-                <div class="checkbox">
-                  <label>
-                    <input type="checkbox" id="{{ type.tag }}-checkbox" class="filter-checkbox" data-filter-group="filter2"> {{ type.name }}
-                  </label>
-                </div>
-                {% endfor %}
-              </div>
-            </form>
-          </div>
-
-          <div class="col-xs-12">
-            <form class="form-inline">
-              <div class="form-group">
-                <span class="mytitle"><a href="https://portal.core.edu.au/conf-ranks/" target="_blank">CORE</a> Ranking: </span>
-                {% for type in site.data.filters.filter3 %}
-                <div class="checkbox">
-                  <label>
-                    <input type="checkbox" id="{{ type.tag }}-checkbox" class="filter-checkbox" data-filter-group="filter3"> {{ type.name }}
-                  </label>
-                </div>
-                {% endfor %}
-              </div>
-            </form>
-          </div>
-          
-          <div class="col-xs-12">
-            <button id="clear-filters" class="btn btn-primary">Clear Filters</button>
-            &nbsp;&nbsp;
-            <span class="sort-label"><b>Sort by:</b></span>
-            <button class="btn btn-default btn-sm sort-btn active-sort" data-sort="deadline">Deadline</button>
-            <button class="btn btn-default btn-sm sort-btn" data-sort="event-date">Event Date</button>
-          </div>
-
-          <div class="col-xs-12 search-row">
-            <div class="input-group search-bar">
-              <span class="input-group-addon"><i class="fas fa-search"></i></span>
-              <input type="text" id="search-input" class="form-control" placeholder="Search by name, venue, location…" autocomplete="off">
-              <span class="input-group-btn">
-                <button id="clear-search" class="btn btn-default" type="button" title="Clear search"><i class="fas fa-times"></i></button>
-              </span>
-            </div>
-          </div>
-
+<div class="layout">
+  <aside class="rail" aria-label="Search and filters">
+    <details class="rail-sheet" id="rail-sheet" open>
+      <summary class="rail-summary"><svg class="ic" aria-hidden="true"><use href="#i-filter"/></svg>Search &amp; filters <span class="rail-count" id="rail-count"></span></summary>
+      <form class="rail-form" id="filters" role="search" onsubmit="return false">
+        <div class="search">
+          <label for="q" class="sr-only">Search venues</label>
+          <svg class="ic search-ic" aria-hidden="true"><use href="#i-search"/></svg>
+          <input type="search" id="q" name="q" placeholder="Search name, place, notes…" autocomplete="off" spellcheck="false" aria-keyshortcuts="/" aria-describedby="q-hint">
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          <span id="q-hint" class="sr-only">Press slash to focus search.</span>
         </div>
 
-      </div>
-      <div class="conf-container">
-        {% for conf in site.data.conferences %}
-        {% assign num_deadlines = conf.deadline.size %}
-        {% assign range_end = conf.deadline.size | minus: 1 %}
-        {% for i in (0..range_end) %}
-        {% assign year = conf.year %}
-        {% assign prevyear = conf.year | minus: 1 %}
-        {% assign deadline = conf.deadline[i] | replace: '%y', year | replace: '%Y', prevyear %}
-        <!--{% assign conf_id = conf.name | append: conf.year | append: '-' | append: i | slugify %}-->
-        {% assign conf_type = conf.tags | join: "-" | slugify %}
-        {% assign conf_id = conf.name | append: conf.year | append: '-' | append: conf_type | append: '-' | append: i | slugify %}
-        <div id="{{ conf_id }}" class="conf {% for tag in conf.tags %} {{tag}} {% endfor %}" data-conf-date="{{ conf.date }}" data-conf-year="{{ conf.year }}">
-          <div class="row">
-              <div class="col-xs-12 col-sm-6">
-                <a class="conf-title" href="{{conf.link}}" target="_blank">{{conf.name}} {{conf.year}}</a>
-                <div class="meta">
-                  {{ conf.description }}<br>
-                  
-                  {% if conf.date %}
-                  <span class="conf-date">
-                    <i class="fas fa-calendar-day"></i> {{conf.date | replace: '-', '–'}}
-                  </span>
-                  {% endif %}
-                  
-                  {% if conf.place %}
-                  <span class="conf-place">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <a class="conf-date" href="http://maps.google.com/?q={{conf.place}}" target="_blank">{{conf.place}}</a>
-                  </span>
-                  {% endif %}
-                  <br>
-                  
-                  {% for filter_item in site.data.filters.filter3 %}
-                    {% if conf.tags contains filter_item.tag %}
-                      <span class="corerank">
-                        <a href="http://portal.core.edu.au/conf-ranks/" target="_blank">CORE</a>: {{ filter_item.name }}
-                      </span>
-                      <br>
-                    {% endif %}
-                  {% endfor %}
-                </div>
-              </div>
-              <div class="col-xs-12 col-sm-6">
-                <span class="timer"></span>
-                <div class="deadline">
-                  <div>
-                      {% if num_deadlines >=2 %}
-                      Deadline ({{ i | plus: 1 }} / {{ num_deadlines }}):
-                      {% else %}
-                      Deadline:
-                      {% endif %}
-                    <span class="deadline-time">
-                      {{ deadline }}
-                    </span>
-                    <div class="meta">
-                      {% if conf.abdeadline %} 
-                      <span class="abstractdeadline">Abstract Deadline: {{ conf.abdeadline }}</span> <br> 
-                      {% endif %}
-                      {% if conf.rebut %} 
-                      <span class="conf-rebut">
-                        Rebuttal: {{ conf.rebut }}
-                      </span><br> 
-                      {% endif %}
-                      <span class="conf-comment">
-                        {{ conf.comment }}
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </div>
+        <fieldset class="facet quick">
+          <legend class="facet-h">Quick filters</legend>
+          <label class="tog"><input type="checkbox" name="within" value="30"> <span>Next 30 days</span></label>
+          <label class="tog"><input type="checkbox" name="open" value="1"> <span>Open for submission</span></label>
+          <label class="tog"><input type="checkbox" name="abstract" value="1"> <span>Abstract due soon</span></label>
+          <label class="tog"><input type="checkbox" name="starred" value="1"> <span>Starred</span></label>
+          <label class="tog"><input type="checkbox" name="past" value="hide"> <span>Hide passed</span></label>
+        </fieldset>
+
+        {%- assign groups = "domain|Research Domain|filter1,type|Publication Type|filter2,core|CORE Ranking|filter3" | split: "," -%}
+        {%- for g in groups %}
+        {%- assign parts = g | split: "|" -%}
+        {%- assign fkey = parts[2] -%}
+        {%- assign fitems = site.data.filters[fkey] -%}
+        <fieldset class="facet" data-group="{{ parts[0] }}">
+          <legend class="facet-h">{% if parts[0] == "core" %}<a href="{{ site.core_portal }}" target="_blank" rel="noopener">CORE</a> Ranking{% else %}{{ parts[1] }}{% endif %}</legend>
+          <div class="chips">
+            {%- for t in fitems %}
+            <label class="fchip"><input type="checkbox" name="{{ parts[0] }}" value="{{ t.slug }}" data-tag="{{ t.tag }}" id="{{ t.tag }}-checkbox"><span>{{ t.name }}</span><span class="fcount" data-count="{{ t.tag }}" aria-hidden="true"></span></label>
+            {%- endfor %}
           </div>
-          <hr>
+        </fieldset>
+        {%- endfor %}
+
+        <div class="rail-actions">
+          <button type="button" class="btn" id="clear-filters">Clear Filters</button>
+          <button type="button" class="btn" id="open-subscribe" aria-haspopup="dialog"><svg class="ic" aria-hidden="true"><use href="#i-rss"/></svg>Subscribe</button>
+          <button type="button" class="btn" id="export-starred" disabled><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>Export Starred</button>
         </div>
-        {% endfor %}
-        {% endfor %}
+      </form>
+    </details>
+  </aside>
+
+  <main id="main" class="results" tabindex="-1">
+    <div class="toolbar">
+      <p class="summary" id="summary" tabindex="-1"><span id="summary-text">{{ site.data.venue_count }} venues</span></p>
+      <div class="toolbar-ctrls">
+        <div class="seg" role="group" aria-label="Sort by">
+          <span class="seg-k" aria-hidden="true">Sort</span>
+          <button type="button" class="seg-b sort-btn" data-sort="deadline" aria-pressed="true">Deadline</button>
+          <button type="button" class="seg-b sort-btn" data-sort="event" aria-pressed="false">Event date</button>
+        </div>
+        <div class="seg" role="group" aria-label="View">
+          <button type="button" class="seg-b view-btn" data-view="list" aria-pressed="true"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><span class="seg-l">List</span></button>
+          <button type="button" class="seg-b view-btn" data-view="table" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-table"/></svg><span class="seg-l">Table</span></button>
+          <button type="button" class="seg-b view-btn" data-view="timeline" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-timeline"/></svg><span class="seg-l">Timeline</span></button>
+        </div>
       </div>
-      <!-- Past Events Section -->
-      <div class="row">
-          <div class="col-xs-12">
-            <div id="past-events-section">
-              <div class="past-deadlines">
-                <span>Past Deadlines</span> 
-                <span class="glyphicon glyphicon-chevron-down"></span>
-              </div>
-              <div id="past-events-list" style="display: none;">
-                <!-- Past events will be dynamically inserted here -->
-              </div>
-            </div>
-          </div>
-      </div>
-      <footer>
-        Maintained by <a class="footer-text" href="https://ajithsuresh.github.io/">Ajith Suresh</a>. Based on <a  class="footer-text" href="https://sec-deadlines.github.io">sec-deadlines</a>.
-      </footer>
+      <ul class="active" id="active" aria-label="Active filters"></ul>
     </div>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.countdown/2.2.0/jquery.countdown.min.js" integrity="sha512-lteuRD+aUENrZPTXWFRPTBcDDxIGWe5uu0apPEn+3ZKYDwDaEErIK9rvR0QzUGmUQ55KFE2RqGTVoZsKctGMVw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.1/moment.min.js" integrity="sha512-qTXRIMyZIFb8iQcfjXWCO8+M5Tbc38Qi5WzdPOYZHIlZpzBHG3L3by84BBBOiRGiEb7KKtAOAs5qYdUiZiQNNQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment-timezone/0.5.34/moment-timezone-with-data-10-year-range.min.js" integrity="sha512-d11VXfxQMn+sZuIgzHITdIuInr4cVRGV/uLiSI643WH/J+p4gPFYSHXRMR2v+w4Rn2TSyzJjsZjc0M7+Qd+UXw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/store.js/2.0.12/store.legacy.min.js" integrity="sha512-3yZTInL4yLU1ajnca35KTk6YE4RPHJU2y+jbhHAykE9OzMHpc2BIJghNsbkBNacIJWLLUmUkLEGPDDWrFY2zzw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="{{ site.baseurl}}/static/js/main.js" async></script>
-  </body>
-</html>
+    <div id="view-list" class="view">
+      <h2 class="sr-only">Upcoming deadlines</h2>
+      <div class="list" id="list">
+        {%- for v in site.data.venues %}
+        {%- if v.sort_key[0] < 2 %}{% include venue.html v=v %}{% endif %}
+        {%- endfor %}
+      </div>
+      <p class="empty" id="empty" hidden>No upcoming deadlines match. <button type="button" class="link-btn" id="empty-clear">Clear filters</button></p>
+
+      <section class="archive" id="archive" aria-labelledby="archive-h">
+        <h2 class="archive-h" id="archive-h">Past Deadlines <span class="archive-n" id="archive-n"></span></h2>
+        <p class="archive-p">Closed calls stay here, grouped by year, so last year's dates are still useful for planning.</p>
+        <div id="archive-groups">
+          <details class="archive-year" data-year="build">
+            <summary>Closed before {{ site.time | date: "%-d %b %Y" }}</summary>
+            <div class="list">
+              {%- for v in site.data.venues %}
+              {%- if v.sort_key[0] == 2 %}{% include venue.html v=v %}{% endif %}
+              {%- endfor %}
+            </div>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <div id="view-table" class="view" hidden></div>
+    <div id="view-timeline" class="view" hidden></div>
+  </main>
+</div>
+
+<div class="bulkbar" id="bulkbar" role="region" aria-label="Selected venues" hidden>
+  <div class="bulkbar-in">
+    <span class="bulk-n" id="bulk-n">0 selected</span>
+    <button type="button" class="btn btn-primary js-cal" data-scope="selected" aria-haspopup="dialog" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Export .ics</button>
+    <button type="button" class="btn js-cal" data-scope="filtered" aria-haspopup="dialog" aria-expanded="false">Export all filtered <span id="bulk-filtered"></span></button>
+    <button type="button" class="btn-icon" id="bulk-clear"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span class="sr-only">Clear selection</span></button>
+  </div>
+</div>
+
+<dialog class="dialog" id="subscribe" aria-labelledby="sub-h">
+  <form method="dialog" class="dialog-in">
+    <div class="dialog-head">
+      <h2 id="sub-h">Subscribe to a Calendar Feed</h2>
+      <button class="btn-icon" value="close" aria-label="Close"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <p class="dialog-p">Subscribed feeds update by themselves (usually within 12–24 hours) when a deadline is added or extended. Events keep stable IDs, so updates never duplicate.</p>
+    <div class="feed-list">
+      <div class="feed">
+        <span class="feed-name">All deadlines</span>
+        <code class="feed-url" data-path="{{ site.data.feeds.all }}">{{ site.url }}{{ site.data.feeds.all }}</code>
+        <span class="feed-acts">
+          <button type="button" class="btn btn-sm js-copy-feed" data-path="{{ site.data.feeds.all }}"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>Copy URL</button>
+          <a class="btn btn-sm js-webcal" data-path="{{ site.data.feeds.all }}" href="{{ site.data.feeds.all | prepend: site.baseurl }}">Open</a>
+          <a class="btn btn-sm js-gcal-sub" data-path="{{ site.data.feeds.all }}" href="https://calendar.google.com/calendar/r" target="_blank" rel="noopener">Google</a>
+        </span>
+      </div>
+      {%- for g in site.data.feeds.groups %}
+      <details class="feed-group">
+        <summary>By {{ g.label | downcase }}</summary>
+        {%- for it in g.items %}{% if it.count > 0 %}
+        <div class="feed">
+          <span class="feed-name">{{ it.name }} <span class="feed-n">{{ it.count }}</span></span>
+          <span class="feed-acts">
+            <button type="button" class="btn btn-sm js-copy-feed" data-path="{{ it.path }}"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>Copy URL</button>
+            <a class="btn btn-sm js-webcal" data-path="{{ it.path }}" href="{{ it.path | prepend: site.baseurl }}">Open</a>
+          </span>
+        </div>
+        {%- endif %}{% endfor %}
+      </details>
+      {%- endfor %}
+    </div>
+    <details class="howto">
+      <summary>How to Subscribe</summary>
+      <dl>
+        <dt>Google Calendar</dt><dd>Other calendars → <b>+</b> → <b>From URL</b>, then paste the feed URL. Google ignores reminders in subscribed feeds; set notifications on the calendar instead.</dd>
+        <dt>Apple Calendar</dt><dd>File → <b>New Calendar Subscription…</b>, paste the URL, and set Auto-refresh to every hour or day. On iPhone, tapping <b>Open</b> subscribes directly.</dd>
+        <dt>Outlook</dt><dd>Add calendar → <b>Subscribe from web</b>, then paste the URL.</dd>
+      </dl>
+    </details>
+  </form>
+</dialog>
+
+<dialog class="dialog" id="tz-dialog" aria-labelledby="tz-h">
+  <form method="dialog" class="dialog-in" id="tz-form">
+    <div class="dialog-head">
+      <h2 id="tz-h">Show Times in Another Zone</h2>
+      <button class="btn-icon" value="cancel" aria-label="Close"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <label for="tz-input" class="field-l">Time zone (IANA name)</label>
+    <input id="tz-input" name="tz" class="field" list="tz-options" placeholder="e.g. Asia/Kolkata…" autocomplete="off" spellcheck="false">
+    <datalist id="tz-options"></datalist>
+    <p class="field-err" id="tz-err" hidden>Unknown time zone. Pick one from the list.</p>
+    <div class="dialog-foot">
+      <button class="btn" value="cancel">Cancel</button>
+      <button class="btn btn-primary" value="ok" id="tz-ok">Use This Zone</button>
+    </div>
+  </form>
+</dialog>
+
+<noscript><style>.js-select, .v-actions button, .toolbar-ctrls, .bulkbar, #open-subscribe, #export-starred, .quick { display: none !important; }</style></noscript>

@@ -48,11 +48,17 @@ def _get_type_tag(entry: dict) -> str:
 
 # ── Entry text formatter ───────────────────────────────────────────────────────
 
+# Must match _data/SCHEMA.md. `name` stays first: entries are located by "^- name:".
 _FIELD_ORDER = [
-    "name", "description", "year", "link",
-    "abdeadline", "deadline", "rebut", "timezone",
-    "date", "place", "comment", "conference", "tags",
+    "name", "id", "description", "year", "link", "portal", "timezone", "rolling",
+    "abstract", "deadline", "extended_from", "rebuttal", "early_reject", "notification",
+    "start", "end", "date", "place", "conference", "parent", "comment", "tags",
 ]
+_LIST_FIELDS = {"abstract", "deadline", "extended_from", "early_reject", "notification"}
+
+
+def _q(v: object) -> str:
+    return "null" if v is None else f'"{v}"'
 
 # Commas are safe in YAML block scalars — only quote chars that truly need it
 _NEEDS_QUOTE = re.compile(r'[:#\{\}\[\]\|>&\*!\"]')
@@ -77,14 +83,32 @@ def format_entry(entry: dict) -> str:
             continue
         val = entry[field]
 
-        if field == "deadline":
+        if field in _LIST_FIELDS:
             vals = val if isinstance(val, list) else [val]
             if len(vals) == 1:
-                lines.append(f'  deadline: ["{vals[0]}"]')
+                lines.append(f"  {field}: [{_q(vals[0])}]")
             else:
-                lines.append("  deadline:")
+                lines.append(f"  {field}:")
                 for d in vals:
-                    lines.append(f'    - "{d}"')
+                    lines.append(f"    - {_q(d)}")
+            continue
+
+        if field == "rebuttal":
+            pairs = val if val and isinstance(val[0], list) else [val]
+            if len(pairs) == 1:
+                lines.append(f"  rebuttal: [{_q(pairs[0][0])}, {_q(pairs[0][1])}]")
+            else:
+                lines.append("  rebuttal:")
+                for a, b in pairs:
+                    lines.append(f"    - [{_q(a)}, {_q(b)}]")
+            continue
+
+        if field in ("start", "end"):
+            lines.append(f"  {field}: {_q(val)}")
+            continue
+
+        if field == "rolling":
+            lines.append("  rolling: true")
             continue
 
         if field == "tags":
@@ -189,7 +213,7 @@ def _conservative_merge(existing: dict, new: dict) -> dict:
     - Always update: deadline, link (core facts that change each year)
     - Update only if field already exists in the original: every other field
     - Never add a field that wasn't in the original (prevents hallucinated fields
-      like `conference` or `abdeadline` appearing out of nowhere)
+      like `conference` or `abstract` appearing out of nowhere)
     - Remove EXP / EXPCFP status tags since we are upgrading to a fuller status
     """
     merged = dict(existing)
@@ -203,8 +227,8 @@ def _conservative_merge(existing: dict, new: dict) -> dict:
 
     # Fields updated only when they already exist in the original
     update_if_present = {
-        "abdeadline", "rebut", "date", "place", "comment",
-        "timezone", "description",
+        "abstract", "rebuttal", "early_reject", "notification", "start", "end",
+        "date", "place", "comment", "timezone", "description",
     }
     for field in update_if_present:
         if field in existing and new.get(field):
@@ -216,14 +240,21 @@ def _conservative_merge(existing: dict, new: dict) -> dict:
     return merged
 
 
+# Dates tied to one edition; never carried into the next year's entry.
+YEAR_BOUND_FIELDS = ("abstract", "extended_from", "rebuttal", "early_reject", "notification", "start", "end", "date")
+
+
 def _merge_new_year(prior: dict, new: dict) -> dict:
     """
     Build the entry for a new year from *prior* (template) and *new* (LLM output).
 
     Rules:
     - Always take from new:  year, link, tags
-    - Take from new if non-empty, else keep prior:  deadline, abdeadline, rebut,
-                                                     date, place, comment, timezone
+    - Take from new if non-empty, else keep prior:  deadline, place, comment, timezone
+    - Take from new if non-empty, else drop:  abstract, extended_from, rebuttal, early_reject,
+                                              notification, start, end, date
+      (last year's dates would fail validation: event year != year, notification
+      before the new paper deadline)
     - Always keep from prior:  name, description, conference  (stable across years)
     - Never add a field that didn't exist in prior (blocks hallucinated fields)
     """
@@ -233,15 +264,19 @@ def _merge_new_year(prior: dict, new: dict) -> dict:
     # Always override with the new year / link
     merged["year"] = new["year"]
     merged["link"] = new["link"]
+    # A new edition gets a new stable id (old links keep pointing at the old year).
+    merged["id"] = new.get("id") or merged.get("id")
 
     # Override with LLM value if it found something real; else keep prior's value
     # as a placeholder so the field isn't lost
-    for field in ("deadline", "abdeadline", "rebut", "date", "place",
-                  "comment", "timezone"):
+    for field in ("deadline", "abstract", "extended_from", "rebuttal", "early_reject", "notification",
+                  "start", "end", "date", "place", "comment", "timezone"):
         val = new.get(field)
         real = val and val != ["TBD"] and val != "TBD"
         if real:
             merged[field] = val
+        elif field in YEAR_BOUND_FIELDS:
+            merged.pop(field, None)
         # else: leave prior's value in place (acts as a human-review placeholder)
 
     # Tags: use new tags (domain/type/CORE already verified by pipeline)
@@ -388,7 +423,7 @@ def apply_change(content: str, new_entry: dict) -> tuple[str, str]:
 
     # ── Insert new entry ──────────────────────────────────────────────────────
     # If a prior-year entry exists, use it as the field template so we never
-    # lose fields like place, comment, rebut that the LLM may have missed.
+    # lose fields like place, comment, rebuttal that the LLM may have missed.
     prior_entries = [
         e for e in all_entries
         if _norm_name(e.get("name", "")) == needle

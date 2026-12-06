@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask on Telegram
+    url: https://t.me/+sm414tMmhGhhNTA0
+    about: Too busy for a form? Drop the link in the Telegram group and we will add it.
+  - name: Data format and schema
+    url: https://github.com/mpc-deadlines/mpc-deadlines.github.io/blob/main/_data/SCHEMA.md
+    about: Prefer a pull request? The schema explains every field in _data/conferences.yml.

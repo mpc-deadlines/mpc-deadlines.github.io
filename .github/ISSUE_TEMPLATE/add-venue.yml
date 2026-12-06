@@ -1,0 +1,87 @@
+name: Add a venue
+description: Suggest a conference, journal, workshop, poster track, school or award that is not listed yet.
+title: "[Add] "
+labels: [new-venue]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! Please check the venue is in scope: it has a call for papers, mentions MPC / privacy-preserving computation / cryptography / security in its topics, and is peer reviewed.
+        Dates: use `YYYY-MM-DD HH:MM` exactly as the CFP states them, and say which time zone they are in.
+  - type: input
+    id: name
+    attributes: { label: Short name (no year), placeholder: "ACM CCS" }
+    validations: { required: true }
+  - type: input
+    id: description
+    attributes: { label: Full name, placeholder: "ACM Conference on Computer and Communications Security" }
+    validations: { required: true }
+  - type: input
+    id: year
+    attributes: { label: Year the event takes place, placeholder: "2027" }
+    validations: { required: true }
+  - type: input
+    id: link
+    attributes: { label: Call for papers / homepage URL, placeholder: "https://…" }
+    validations: { required: true }
+  - type: dropdown
+    id: type
+    attributes:
+      label: Publication type
+      options: [Conference, Journal, Workshop, Poster track, Crypto school, Miscellaneous]
+    validations: { required: true }
+  - type: checkboxes
+    id: domain
+    attributes:
+      label: Research domain (pick all that apply)
+      options:
+        - label: Theory
+        - label: Practical
+        - label: Applied
+        - label: Machine Learning
+        - label: Hardware
+        - label: SoKs
+        - label: Position papers
+  - type: dropdown
+    id: core
+    attributes:
+      label: CORE ranking (conferences)
+      description: Look it up on https://portal.core.edu.au/conf-ranks/
+      options: ["A*", "A", "B", "C", "National", "Unranked", "Not classified", "Not applicable (not a conference)"]
+  - type: dropdown
+    id: timezone
+    attributes:
+      label: Time zone the deadlines are stated in
+      options: ["AoE (UTC−12)", "UTC", "US Pacific (America/Los_Angeles)", "US Eastern (America/New_York)", "Central European (Europe/Berlin)", "Other (write it in the notes)"]
+    validations: { required: true }
+  - type: textarea
+    id: abstract
+    attributes:
+      label: Abstract / registration deadline(s)
+      description: One per line, one per submission round, `YYYY-MM-DD HH:MM`.
+      placeholder: "2027-01-07 23:59"
+  - type: textarea
+    id: deadline
+    attributes:
+      label: Paper deadline(s)
+      description: One per line, one per submission round, `YYYY-MM-DD HH:MM`.
+      placeholder: "2027-01-14 23:59\n2027-04-29 23:59"
+    validations: { required: true }
+  - type: textarea
+    id: milestones
+    attributes:
+      label: Rebuttal, early reject and notification dates
+      description: Per round, `YYYY-MM-DD`. Leave empty if unknown.
+      placeholder: "Rebuttal: 2027-03-17 to 2027-03-20\nNotification: 2027-04-09"
+  - type: input
+    id: dates
+    attributes: { label: Event dates, placeholder: "2027-11-15 to 2027-11-19" }
+  - type: input
+    id: place
+    attributes: { label: Location, placeholder: "Atlanta, USA" }
+  - type: input
+    id: conference
+    attributes: { label: Co-located with (workshops / poster tracks), placeholder: "ACM CCS" }
+  - type: textarea
+    id: notes
+    attributes: { label: Notes, description: "Anything else worth showing (tracks, proceedings, rolling submissions…)." }

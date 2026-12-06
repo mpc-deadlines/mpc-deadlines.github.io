@@ -1,0 +1,17 @@
+{%- assign v = include.v -%}
+{%- if v.event -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": {{ v.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "startDate": {{ v.event.start | jsonify }},
+  "endDate": {{ v.event.end | jsonify }},
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "url": {{ v.link | jsonify }}{% if v.place %},
+  "location": { "@type": "Place", "name": {{ v.place | jsonify }}, "address": {{ v.place | jsonify }} }{% endif %}
+}
+</script>
+{%- endif -%}
