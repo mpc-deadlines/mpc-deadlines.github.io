@@ -54,9 +54,9 @@
         <span class="r-ms r-abstract"><span class="r-k">Abstract</span> <time class="js-t" datetime="{{ r.abstract.utc }}" data-src="{{ r.abstract.time }} {{ r.abstract.zone }}">{{ r.abstract.date | date: "%-d %b %Y" }} {{ r.abstract.time }} {{ r.abstract.zone }}</time></span>
         {%- endif %}
         <span class="r-ms r-paper"><span class="r-k">Paper</span> <time class="js-t" datetime="{{ r.paper.utc }}" data-src="{{ r.paper.time }} {{ r.paper.zone }}">{{ r.paper.date | date: "%-d %b %Y" }} {{ r.paper.time }} {{ r.paper.zone }}</time>{% if r.extended_from %} <span class="r-ext">extended from <s>{{ r.extended_from.date | date: "%-d %b" }}</s></span>{% endif %}</span>
-        {%- if r.rebuttal %}<span class="r-ms"><span class="r-k">Rebuttal</span> {{ r.rebuttal.label }}</span>{% endif %}
-        {%- if r.early_reject %}<span class="r-ms"><span class="r-k">Early reject</span> {{ r.early_reject.label }}</span>{% endif %}
-        {%- if r.notification %}<span class="r-ms"><span class="r-k">Notification</span> {{ r.notification.label }}</span>{% endif %}
+        {%- if r.rebuttal %}<span class="r-ms" data-until="{{ r.rebuttal.end }}"><span class="r-k">Rebuttal</span> <span class="r-v">{{ r.rebuttal.label }}</span></span>{% endif %}
+        {%- if r.early_reject %}<span class="r-ms" data-until="{{ r.early_reject.date }}"><span class="r-k">Early reject</span> <span class="r-v">{{ r.early_reject.label }}</span></span>{% endif %}
+        {%- if r.notification %}<span class="r-ms" data-until="{{ r.notification.date }}"><span class="r-k">Notification</span> <span class="r-v">{{ r.notification.label }}</span></span>{% endif %}
       </li>
       {%- endfor %}
     </ol>
