@@ -7,6 +7,12 @@ on:
 permissions:
   contents: write
 
+# One deploy at a time. A newer push waits, and replaces any deploy still queued,
+# since it builds the latest main anyway.
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -23,7 +29,39 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      # The PR Preview workflow also pushes to gh-pages (for example, removing a
+      # preview when a merge closes its PR). If both push at once, the later push
+      # is rejected. Each attempt clones gh-pages afresh, so a retry publishes on
+      # top of the other commit.
       - name: Deploy to gh-pages
+        id: deploy1
+        continue-on-error: true
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          keep_files: true
+
+      - name: Wait before retrying
+        if: steps.deploy1.outcome == 'failure'
+        run: sleep 20
+
+      - name: Deploy to gh-pages (retry)
+        id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        continue-on-error: true
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          keep_files: true
+
+      - name: Wait before final retry
+        if: steps.deploy2.outcome == 'failure'
+        run: sleep 45
+
+      - name: Deploy to gh-pages (final retry)
+        if: steps.deploy2.outcome == 'failure'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
