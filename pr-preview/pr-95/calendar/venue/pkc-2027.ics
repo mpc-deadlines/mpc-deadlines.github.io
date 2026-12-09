@@ -1,0 +1,92 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PKC 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:pkc-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART:20260817T115900Z
+DTEND:20260817T115900Z
+SUMMARY:PKC 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-08-16 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Practice and Theory of Public Key Cryptography\nE
+ vent: 1–4 Mar 2027 · Taipei\, Taiwan\nCFP: https://pkc.iacr.org/2027/\n
+ Details: https://mpc-deadlines.github.io/venue/pkc-2027/
+URL:https://mpc-deadlines.github.io/venue/pkc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pkc-2027-rebuttal@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261017
+SUMMARY:PKC 2027 · Rebuttal window
+DESCRIPTION:Rebuttal window: 9–16 Oct 2026\nInternational Conference on P
+ ractice and Theory of Public Key Cryptography\nEvent: 1–4 Mar 2027 · Ta
+ ipei\, Taiwan\nCFP: https://pkc.iacr.org/2027/\nDetails: https://mpc-deadl
+ ines.github.io/venue/pkc-2027/
+URL:https://mpc-deadlines.github.io/venue/pkc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pkc-2027-early-reject@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:PKC 2027 · Early reject
+DESCRIPTION:Early reject: 9 Oct 2026\nInternational Conference on Practice 
+ and Theory of Public Key Cryptography\nEvent: 1–4 Mar 2027 · Taipei\, T
+ aiwan\nCFP: https://pkc.iacr.org/2027/\nDetails: https://mpc-deadlines.git
+ hub.io/venue/pkc-2027/
+URL:https://mpc-deadlines.github.io/venue/pkc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pkc-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:PKC 2027 · Notification
+DESCRIPTION:Notification: 26 Nov 2026\nInternational Conference on Practice
+  and Theory of Public Key Cryptography\nEvent: 1–4 Mar 2027 · Taipei\, 
+ Taiwan\nCFP: https://pkc.iacr.org/2027/\nDetails: https://mpc-deadlines.gi
+ thub.io/venue/pkc-2027/
+URL:https://mpc-deadlines.github.io/venue/pkc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pkc-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:PKC 2027
+DESCRIPTION:PKC 2027 (International Conference on Practice and Theory of Pu
+ blic Key Cryptography)\nInternational Conference on Practice and Theory of
+  Public Key Cryptography\nEvent: 1–4 Mar 2027 · Taipei\, Taiwan\nCFP: h
+ ttps://pkc.iacr.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/
+ pkc-2027/
+LOCATION:Taipei\, Taiwan
+URL:https://mpc-deadlines.github.io/venue/pkc-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

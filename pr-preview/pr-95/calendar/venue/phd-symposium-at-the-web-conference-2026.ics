@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PhD Symposium at The Web Conference 2026
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:phd-symposium-at-the-web-conference-2026-paper@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART:20260106T115900Z
+DTEND:20260106T115900Z
+SUMMARY:PhD Symposium at The Web Conference 2026 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-01-05 23:59 AoE (UTC−12)\nThe
+  Web Conference (WWW)\nEvent: 30 Jun 2026 · Dubai\, UAE\nCFP: https://www
+ 2026.thewebconf.org/calls/phd-symposium.html\nDetails: https://mpc-deadlin
+ es.github.io/venue/phd-symposium-at-the-web-conference-2026/
+URL:https://mpc-deadlines.github.io/venue/phd-symposium-at-the-web-conferen
+ ce-2026/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:phd-symposium-at-the-web-conference-2026-notification@mpc-deadlines.git
+ hub.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:PhD Symposium at The Web Conference 2026 · Notification
+DESCRIPTION:Notification: 3 Feb 2026\nThe Web Conference (WWW)\nEvent: 30 J
+ un 2026 · Dubai\, UAE\nCFP: https://www2026.thewebconf.org/calls/phd-symp
+ osium.html\nDetails: https://mpc-deadlines.github.io/venue/phd-symposium-a
+ t-the-web-conference-2026/
+URL:https://mpc-deadlines.github.io/venue/phd-symposium-at-the-web-conferen
+ ce-2026/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:phd-symposium-at-the-web-conference-2026-event@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:PhD Symposium at The Web Conference 2026
+DESCRIPTION:PhD Symposium at The Web Conference 2026 (The Web Conference (W
+ WW))\nThe Web Conference (WWW)\nEvent: 30 Jun 2026 · Dubai\, UAE\nCFP: ht
+ tps://www2026.thewebconf.org/calls/phd-symposium.html\nDetails: https://mp
+ c-deadlines.github.io/venue/phd-symposium-at-the-web-conference-2026/
+LOCATION:Dubai\, UAE
+URL:https://mpc-deadlines.github.io/venue/phd-symposium-at-the-web-conferen
+ ce-2026/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

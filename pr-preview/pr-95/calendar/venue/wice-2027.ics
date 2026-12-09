@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WICE 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wice-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART:20261219T115900Z
+DTEND:20261219T115900Z
+SUMMARY:WICE 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-12-18 23:59 AoE (UTC−12)\n1st
+  Workshop on Incentives and Contribution Evaluation\nEvent: 3 May 2027 · 
+ Reykjavik\, Iceland\nCFP: https://wice-satml.github.io\nDetails: https://m
+ pc-deadlines.github.io/venue/wice-2027/
+URL:https://mpc-deadlines.github.io/venue/wice-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wice-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:WICE 2027 · Notification
+DESCRIPTION:Notification: 31 Jan 2027\n1st Workshop on Incentives and Contr
+ ibution Evaluation\nEvent: 3 May 2027 · Reykjavik\, Iceland\nCFP: https:/
+ /wice-satml.github.io\nDetails: https://mpc-deadlines.github.io/venue/wice
+ -2027/
+URL:https://mpc-deadlines.github.io/venue/wice-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wice-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:WICE 2027
+DESCRIPTION:WICE 2027 (1st Workshop on Incentives and Contribution Evaluati
+ on)\n1st Workshop on Incentives and Contribution Evaluation\nEvent: 3 May 
+ 2027 · Reykjavik\, Iceland\nCFP: https://wice-satml.github.io\nDetails: h
+ ttps://mpc-deadlines.github.io/venue/wice-2027/
+LOCATION:Reykjavik\, Iceland
+URL:https://mpc-deadlines.github.io/venue/wice-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

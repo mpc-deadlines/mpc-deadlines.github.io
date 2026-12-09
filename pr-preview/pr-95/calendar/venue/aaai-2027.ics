@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AAAI 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:aaai-2027-abstract@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART:20260722T115900Z
+DTEND:20260722T115900Z
+SUMMARY:AAAI 2027 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2026-07-21 23:59 AoE (UTC−12)
+ \nConference on Artificial Intelligence\nEvent: 16–23 Feb 2027 · Montre
+ al\, Canada\nCFP: https://aaai.org/conference/aaai/aaai-27/\nDetails: http
+ s://mpc-deadlines.github.io/venue/aaai-2027/
+URL:https://mpc-deadlines.github.io/venue/aaai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aaai-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART:20260729T115900Z
+DTEND:20260729T115900Z
+SUMMARY:AAAI 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-07-28 23:59 AoE (UTC−12)\nCon
+ ference on Artificial Intelligence\nEvent: 16–23 Feb 2027 · Montreal\, 
+ Canada\nCFP: https://aaai.org/conference/aaai/aaai-27/\nDetails: https://m
+ pc-deadlines.github.io/venue/aaai-2027/
+URL:https://mpc-deadlines.github.io/venue/aaai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aaai-2027-rebuttal@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261026
+SUMMARY:AAAI 2027 · Rebuttal window
+DESCRIPTION:Rebuttal window: 19–25 Oct 2026\nConference on Artificial Int
+ elligence\nEvent: 16–23 Feb 2027 · Montreal\, Canada\nCFP: https://aaai
+ .org/conference/aaai/aaai-27/\nDetails: https://mpc-deadlines.github.io/ve
+ nue/aaai-2027/
+URL:https://mpc-deadlines.github.io/venue/aaai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aaai-2027-early-reject@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:AAAI 2027 · Early reject
+DESCRIPTION:Early reject: 24 Sep 2026\nConference on Artificial Intelligenc
+ e\nEvent: 16–23 Feb 2027 · Montreal\, Canada\nCFP: https://aaai.org/con
+ ference/aaai/aaai-27/\nDetails: https://mpc-deadlines.github.io/venue/aaai
+ -2027/
+URL:https://mpc-deadlines.github.io/venue/aaai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aaai-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:AAAI 2027 · Notification
+DESCRIPTION:Notification: 30 Nov 2026\nConference on Artificial Intelligenc
+ e\nEvent: 16–23 Feb 2027 · Montreal\, Canada\nCFP: https://aaai.org/con
+ ference/aaai/aaai-27/\nDetails: https://mpc-deadlines.github.io/venue/aaai
+ -2027/
+URL:https://mpc-deadlines.github.io/venue/aaai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aaai-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270224
+SUMMARY:AAAI 2027
+DESCRIPTION:AAAI 2027 (Conference on Artificial Intelligence)\nConference o
+ n Artificial Intelligence\nEvent: 16–23 Feb 2027 · Montreal\, Canada\nC
+ FP: https://aaai.org/conference/aaai/aaai-27/\nDetails: https://mpc-deadli
+ nes.github.io/venue/aaai-2027/
+LOCATION:Montreal\, Canada
+URL:https://mpc-deadlines.github.io/venue/aaai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

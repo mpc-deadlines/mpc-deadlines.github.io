@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ITCS 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:itcs-2027-abstract@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART:20260902T235900Z
+DTEND:20260902T235900Z
+SUMMARY:ITCS 2027 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2026-09-02 16:59 UTC (UTC+0)\nI
+ nnovations in Theoretical Computer Science\nEvent: 12–15 Jan 2027 · UC 
+ Berkeley\nCFP: http://itcs-conf.org/\nDetails: https://mpc-deadlines.githu
+ b.io/venue/itcs-2027/
+URL:https://mpc-deadlines.github.io/venue/itcs-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itcs-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART:20260904T235900Z
+DTEND:20260904T235900Z
+SUMMARY:ITCS 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-09-04 16:59 UTC (UTC+0)\nInnova
+ tions in Theoretical Computer Science\nEvent: 12–15 Jan 2027 · UC Berke
+ ley\nCFP: http://itcs-conf.org/\nDetails: https://mpc-deadlines.github.io/
+ venue/itcs-2027/
+URL:https://mpc-deadlines.github.io/venue/itcs-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itcs-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:ITCS 2027 · Notification
+DESCRIPTION:Notification: 6 Nov 2026\nInnovations in Theoretical Computer S
+ cience\nEvent: 12–15 Jan 2027 · UC Berkeley\nCFP: http://itcs-conf.org/
+ \nDetails: https://mpc-deadlines.github.io/venue/itcs-2027/
+URL:https://mpc-deadlines.github.io/venue/itcs-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itcs-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:ITCS 2027
+DESCRIPTION:ITCS 2027 (Innovations in Theoretical Computer Science)\nInnova
+ tions in Theoretical Computer Science\nEvent: 12–15 Jan 2027 · UC Berke
+ ley\nCFP: http://itcs-conf.org/\nDetails: https://mpc-deadlines.github.io/
+ venue/itcs-2027/
+LOCATION:UC Berkeley
+URL:https://mpc-deadlines.github.io/venue/itcs-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

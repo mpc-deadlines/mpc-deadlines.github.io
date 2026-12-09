@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LATINCRYPT 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:latincrypt-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART:20270517T115900Z
+DTEND:20270517T115900Z
+SUMMARY:LATINCRYPT 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-05-16 23:59 AoE (UTC−12)\nInt
+ ernational Conference On Cryptology And Information Security In Latin Amer
+ ica\nEvent: 1–3 Oct 2027 · Medellín\, Colombia\nStatus: expected (CFP 
+ not yet published)\nCFP: https://ciencias.medellin.unal.edu.co/eventos/lat
+ incrypt/\nDetails: https://mpc-deadlines.github.io/venue/latincrypt-2027/
+URL:https://mpc-deadlines.github.io/venue/latincrypt-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:latincrypt-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:LATINCRYPT 2027 · Notification
+DESCRIPTION:Notification: 18 Jul 2027\nInternational Conference On Cryptolo
+ gy And Information Security In Latin America\nEvent: 1–3 Oct 2027 · Med
+ ellín\, Colombia\nStatus: expected (CFP not yet published)\nCFP: https://
+ ciencias.medellin.unal.edu.co/eventos/latincrypt/\nDetails: https://mpc-de
+ adlines.github.io/venue/latincrypt-2027/
+URL:https://mpc-deadlines.github.io/venue/latincrypt-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:latincrypt-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:LATINCRYPT 2027
+DESCRIPTION:LATINCRYPT 2027 (International Conference On Cryptology And Inf
+ ormation Security In Latin America)\nInternational Conference On Cryptolog
+ y And Information Security In Latin America\nEvent: 1–3 Oct 2027 · Mede
+ llín\, Colombia\nStatus: expected (CFP not yet published)\nCFP: https://c
+ iencias.medellin.unal.edu.co/eventos/latincrypt/\nDetails: https://mpc-dea
+ dlines.github.io/venue/latincrypt-2027/
+LOCATION:Medellín\, Colombia
+URL:https://mpc-deadlines.github.io/venue/latincrypt-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

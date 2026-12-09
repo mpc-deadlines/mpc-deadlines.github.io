@@ -1,0 +1,154 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KDD 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:kdd-2027-abstract-r1@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART:20260720T115900Z
+DTEND:20260720T115900Z
+SUMMARY:KDD 2027 · Abstract deadline (round 1/2)
+DESCRIPTION:Abstract registration deadline: 2026-07-19 23:59 AoE (UTC−12)
+ \nSIGKDD Conference on Knowledge Discovery and Data Mining\nEvent: 1–5 A
+ ug 2027 · San Jose\, USA\nCFP: https://kdd2027.kdd.org\nDetails: https://
+ mpc-deadlines.github.io/venue/kdd-2027/
+URL:https://mpc-deadlines.github.io/venue/kdd-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART:20260727T115900Z
+DTEND:20260727T115900Z
+SUMMARY:KDD 2027 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2026-07-26 23:59 AoE (UTC−12)\nSIG
+ KDD Conference on Knowledge Discovery and Data Mining\nEvent: 1–5 Aug 20
+ 27 · San Jose\, USA\nCFP: https://kdd2027.kdd.org\nDetails: https://mpc-d
+ eadlines.github.io/venue/kdd-2027/
+URL:https://mpc-deadlines.github.io/venue/kdd-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-rebuttal-r1@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20261014
+SUMMARY:KDD 2027 · Rebuttal window (round 1/2)
+DESCRIPTION:Rebuttal window: 29 Sep – 13 Oct 2026\nSIGKDD Conference on K
+ nowledge Discovery and Data Mining\nEvent: 1–5 Aug 2027 · San Jose\, US
+ A\nCFP: https://kdd2027.kdd.org\nDetails: https://mpc-deadlines.github.io/
+ venue/kdd-2027/
+URL:https://mpc-deadlines.github.io/venue/kdd-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:KDD 2027 · Notification (round 1/2)
+DESCRIPTION:Notification: 14 Nov 2026\nSIGKDD Conference on Knowledge Disco
+ very and Data Mining\nEvent: 1–5 Aug 2027 · San Jose\, USA\nCFP: https:
+ //kdd2027.kdd.org\nDetails: https://mpc-deadlines.github.io/venue/kdd-2027
+ /
+URL:https://mpc-deadlines.github.io/venue/kdd-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-abstract-r2@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART:20270119T115900Z
+DTEND:20270119T115900Z
+SUMMARY:KDD 2027 · Abstract deadline (round 2/2)
+DESCRIPTION:Abstract registration deadline: 2027-01-18 23:59 AoE (UTC−12)
+ \nSIGKDD Conference on Knowledge Discovery and Data Mining\nEvent: 1–5 A
+ ug 2027 · San Jose\, USA\nCFP: https://kdd2027.kdd.org\nDetails: https://
+ mpc-deadlines.github.io/venue/kdd-2027/
+URL:https://mpc-deadlines.github.io/venue/kdd-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART:20270126T115900Z
+DTEND:20270126T115900Z
+SUMMARY:KDD 2027 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2027-01-25 23:59 AoE (UTC−12)\nSIG
+ KDD Conference on Knowledge Discovery and Data Mining\nEvent: 1–5 Aug 20
+ 27 · San Jose\, USA\nCFP: https://kdd2027.kdd.org\nDetails: https://mpc-d
+ eadlines.github.io/venue/kdd-2027/
+URL:https://mpc-deadlines.github.io/venue/kdd-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-rebuttal-r2@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270405
+SUMMARY:KDD 2027 · Rebuttal window (round 2/2)
+DESCRIPTION:Rebuttal window: 22 Mar – 4 Apr 2027\nSIGKDD Conference on Kn
+ owledge Discovery and Data Mining\nEvent: 1–5 Aug 2027 · San Jose\, USA
+ \nCFP: https://kdd2027.kdd.org\nDetails: https://mpc-deadlines.github.io/v
+ enue/kdd-2027/
+URL:https://mpc-deadlines.github.io/venue/kdd-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:KDD 2027 · Notification (round 2/2)
+DESCRIPTION:Notification: 3 May 2027\nSIGKDD Conference on Knowledge Discov
+ ery and Data Mining\nEvent: 1–5 Aug 2027 · San Jose\, USA\nCFP: https:/
+ /kdd2027.kdd.org\nDetails: https://mpc-deadlines.github.io/venue/kdd-2027/
+URL:https://mpc-deadlines.github.io/venue/kdd-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kdd-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261209T033154Z
+SEQUENCE:29946451
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270806
+SUMMARY:KDD 2027
+DESCRIPTION:KDD 2027 (SIGKDD Conference on Knowledge Discovery and Data Min
+ ing)\nSIGKDD Conference on Knowledge Discovery and Data Mining\nEvent: 1
+ –5 Aug 2027 · San Jose\, USA\nCFP: https://kdd2027.kdd.org\nDetails: ht
+ tps://mpc-deadlines.github.io/venue/kdd-2027/
+LOCATION:San Jose\, USA
+URL:https://mpc-deadlines.github.io/venue/kdd-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
