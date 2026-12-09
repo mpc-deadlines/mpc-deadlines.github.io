@@ -9,122 +9,92 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 URL:https://mpc-deadlines.github.io/calendar/domain/hardware.ics
 BEGIN:VEVENT
-UID:isca-2027-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
-DTSTART:20261111T115900Z
-DTEND:20261111T115900Z
-SUMMARY:ISCA 2027 · Abstract deadline (round 1/2)
-DESCRIPTION:Abstract registration deadline: 2026-11-10 23:59 AoE (UTC−12)
+UID:isca-industry-track-2027-abstract@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
+DTSTART:20261207T115900Z
+DTEND:20261207T115900Z
+SUMMARY:ISCA (Industry Track) 2027 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2026-12-06 23:59 AoE (UTC−12)
  \nInternational Symposium on Computer Architecture\nEvent: 5–9 Jun 2027 
- · Atlanta\, GA\, USA\nCFP: https://iscaconf.org/isca2027\nDetails: https:
- //mpc-deadlines.github.io/venue/isca-2027/
-URL:https://mpc-deadlines.github.io/venue/isca-2027/
+ · Atlanta\, GA\, USA\nCFP: https://iscaconf.org/isca2027/submit/industry.
+ php\nDetails: https://mpc-deadlines.github.io/venue/isca-industry-track-20
+ 27/
+URL:https://mpc-deadlines.github.io/venue/isca-industry-track-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:isca-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
-DTSTART:20261118T115900Z
-DTEND:20261118T115900Z
-SUMMARY:ISCA 2027 · Paper deadline (round 1/2)
-DESCRIPTION:Paper submission deadline: 2026-11-17 23:59 AoE (UTC−12)\nInt
+UID:isca-industry-track-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
+DTSTART:20261214T115900Z
+DTEND:20261214T115900Z
+SUMMARY:ISCA (Industry Track) 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-12-13 23:59 AoE (UTC−12)\nInt
  ernational Symposium on Computer Architecture\nEvent: 5–9 Jun 2027 · At
- lanta\, GA\, USA\nCFP: https://iscaconf.org/isca2027\nDetails: https://mpc
- -deadlines.github.io/venue/isca-2027/
-URL:https://mpc-deadlines.github.io/venue/isca-2027/
+ lanta\, GA\, USA\nCFP: https://iscaconf.org/isca2027/submit/industry.php\n
+ Details: https://mpc-deadlines.github.io/venue/isca-industry-track-2027/
+URL:https://mpc-deadlines.github.io/venue/isca-industry-track-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:isca-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
-DTSTART;VALUE=DATE:20270327
-DTEND;VALUE=DATE:20270328
-SUMMARY:ISCA 2027 · Notification (round 1/2)
-DESCRIPTION:Notification: 27 Mar 2027\nInternational Symposium on Computer 
+UID:isca-industry-track-2027-rebuttal@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270227
+SUMMARY:ISCA (Industry Track) 2027 · Rebuttal window
+DESCRIPTION:Rebuttal window: 15–26 Feb 2027\nInternational Symposium on C
+ omputer Architecture\nEvent: 5–9 Jun 2027 · Atlanta\, GA\, USA\nCFP: ht
+ tps://iscaconf.org/isca2027/submit/industry.php\nDetails: https://mpc-dead
+ lines.github.io/venue/isca-industry-track-2027/
+URL:https://mpc-deadlines.github.io/venue/isca-industry-track-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isca-industry-track-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:ISCA (Industry Track) 2027 · Notification
+DESCRIPTION:Notification: 26 Mar 2027\nInternational Symposium on Computer 
  Architecture\nEvent: 5–9 Jun 2027 · Atlanta\, GA\, USA\nCFP: https://is
- caconf.org/isca2027\nDetails: https://mpc-deadlines.github.io/venue/isca-2
- 027/
-URL:https://mpc-deadlines.github.io/venue/isca-2027/
+ caconf.org/isca2027/submit/industry.php\nDetails: https://mpc-deadlines.gi
+ thub.io/venue/isca-industry-track-2027/
+URL:https://mpc-deadlines.github.io/venue/isca-industry-track-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:isca-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
-DTSTART:20261206T115900Z
-DTEND:20261206T115900Z
-SUMMARY:ISCA 2027 · Abstract deadline (round 2/2)
-DESCRIPTION:Abstract registration deadline: 2026-12-05 23:59 AoE (UTC−12)
- \nInternational Symposium on Computer Architecture\nEvent: 5–9 Jun 2027 
- · Atlanta\, GA\, USA\nCFP: https://iscaconf.org/isca2027\nDetails: https:
- //mpc-deadlines.github.io/venue/isca-2027/
-URL:https://mpc-deadlines.github.io/venue/isca-2027/
-CATEGORIES:Conferences
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:isca-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
-DTSTART:20261213T115900Z
-DTEND:20261213T115900Z
-SUMMARY:ISCA 2027 · Paper deadline (round 2/2)
-DESCRIPTION:Paper submission deadline: 2026-12-12 23:59 AoE (UTC−12)\nInt
- ernational Symposium on Computer Architecture\nEvent: 5–9 Jun 2027 · At
- lanta\, GA\, USA\nCFP: https://iscaconf.org/isca2027\nDetails: https://mpc
- -deadlines.github.io/venue/isca-2027/
-URL:https://mpc-deadlines.github.io/venue/isca-2027/
-CATEGORIES:Conferences
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:isca-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
-DTSTART;VALUE=DATE:20270327
-DTEND;VALUE=DATE:20270328
-SUMMARY:ISCA 2027 · Notification (round 2/2)
-DESCRIPTION:Notification: 27 Mar 2027\nInternational Symposium on Computer 
- Architecture\nEvent: 5–9 Jun 2027 · Atlanta\, GA\, USA\nCFP: https://is
- caconf.org/isca2027\nDetails: https://mpc-deadlines.github.io/venue/isca-2
- 027/
-URL:https://mpc-deadlines.github.io/venue/isca-2027/
-CATEGORIES:Conferences
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:isca-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+UID:isca-industry-track-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270610
-SUMMARY:ISCA 2027
-DESCRIPTION:ISCA 2027 (International Symposium on Computer Architecture)\nI
- nternational Symposium on Computer Architecture\nEvent: 5–9 Jun 2027 · 
- Atlanta\, GA\, USA\nCFP: https://iscaconf.org/isca2027\nDetails: https://m
- pc-deadlines.github.io/venue/isca-2027/
+SUMMARY:ISCA (Industry Track) 2027
+DESCRIPTION:ISCA (Industry Track) 2027 (International Symposium on Computer
+  Architecture)\nInternational Symposium on Computer Architecture\nEvent: 5
+ –9 Jun 2027 · Atlanta\, GA\, USA\nCFP: https://iscaconf.org/isca2027/su
+ bmit/industry.php\nDetails: https://mpc-deadlines.github.io/venue/isca-ind
+ ustry-track-2027/
 LOCATION:Atlanta\, GA\, USA
-URL:https://mpc-deadlines.github.io/venue/isca-2027/
+URL:https://mpc-deadlines.github.io/venue/isca-industry-track-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:safe-ai-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART:20260522T115900Z
 DTEND:20260522T115900Z
 SUMMARY:SAFE-AI 2026 · Paper deadline
@@ -139,8 +109,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:safe-ai-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
 SUMMARY:SAFE-AI 2026 · Notification
@@ -155,8 +125,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:safe-ai-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:SAFE-AI 2026
@@ -172,8 +142,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:systempc-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART:20260711T115900Z
 DTEND:20260711T115900Z
 SUMMARY:SysteMPC 2026 · Paper deadline
@@ -188,8 +158,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:systempc-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:SysteMPC 2026 · Notification
@@ -204,8 +174,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:systempc-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
 SUMMARY:SysteMPC 2026
@@ -221,8 +191,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asianhost-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART:20260715T115900Z
 DTEND:20260715T115900Z
 SUMMARY:AsianHOST 2026 · Paper deadline
@@ -237,8 +207,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asianhost-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:AsianHOST 2026 · Notification
@@ -253,8 +223,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asianhost-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:AsianHOST 2026
@@ -270,8 +240,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-host-2027-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART:20260716T115900Z
 DTEND:20260716T115900Z
 SUMMARY:IEEE HOST 2027 · Abstract deadline (round 1/2)
@@ -287,8 +257,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-host-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART:20260723T115900Z
 DTEND:20260723T115900Z
 SUMMARY:IEEE HOST 2027 · Paper deadline (round 1/2)
@@ -304,8 +274,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-host-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:IEEE HOST 2027 · Notification (round 1/2)
@@ -320,8 +290,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-host-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART:20261102T115900Z
 DTEND:20261102T115900Z
 SUMMARY:IEEE HOST 2027 · Abstract deadline (round 2/2)
@@ -337,8 +307,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-host-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART:20261109T115900Z
 DTEND:20261109T115900Z
 SUMMARY:IEEE HOST 2027 · Paper deadline (round 2/2)
@@ -354,8 +324,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-host-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:IEEE HOST 2027 · Notification (round 2/2)
@@ -369,9 +339,90 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:isca-2027-abstract@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
+DTSTART:20261110T115900Z
+DTEND:20261110T115900Z
+SUMMARY:ISCA 2027 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2026-11-09 23:59 AoE (UTC−12)
+ \nInternational Symposium on Computer Architecture\nEvent: 5–9 Jun 2027 
+ · Atlanta\, GA\, USA\nCFP: https://iscaconf.org/isca2027\nDetails: https:
+ //mpc-deadlines.github.io/venue/isca-2027/
+URL:https://mpc-deadlines.github.io/venue/isca-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isca-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
+DTSTART:20261117T115900Z
+DTEND:20261117T115900Z
+SUMMARY:ISCA 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-11-16 23:59 AoE (UTC−12)\nInt
+ ernational Symposium on Computer Architecture\nEvent: 5–9 Jun 2027 · At
+ lanta\, GA\, USA\nCFP: https://iscaconf.org/isca2027\nDetails: https://mpc
+ -deadlines.github.io/venue/isca-2027/
+URL:https://mpc-deadlines.github.io/venue/isca-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isca-2027-rebuttal@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270309
+SUMMARY:ISCA 2027 · Rebuttal window
+DESCRIPTION:Rebuttal window: 16 Feb – 8 Mar 2027\nInternational Symposium
+  on Computer Architecture\nEvent: 5–9 Jun 2027 · Atlanta\, GA\, USA\nCF
+ P: https://iscaconf.org/isca2027\nDetails: https://mpc-deadlines.github.io
+ /venue/isca-2027/
+URL:https://mpc-deadlines.github.io/venue/isca-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isca-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:ISCA 2027 · Notification
+DESCRIPTION:Notification: 26 Mar 2027\nInternational Symposium on Computer 
+ Architecture\nEvent: 5–9 Jun 2027 · Atlanta\, GA\, USA\nCFP: https://is
+ caconf.org/isca2027\nDetails: https://mpc-deadlines.github.io/venue/isca-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/isca-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isca-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270610
+SUMMARY:ISCA 2027
+DESCRIPTION:ISCA 2027 (International Symposium on Computer Architecture)\nI
+ nternational Symposium on Computer Architecture\nEvent: 5–9 Jun 2027 · 
+ Atlanta\, GA\, USA\nCFP: https://iscaconf.org/isca2027\nDetails: https://m
+ pc-deadlines.github.io/venue/isca-2027/
+LOCATION:Atlanta\, GA\, USA
+URL:https://mpc-deadlines.github.io/venue/isca-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dac-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART:20261112T115900Z
 DTEND:20261112T115900Z
 SUMMARY:DAC 2027 · Abstract deadline
@@ -386,8 +437,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dac-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART:20261119T115900Z
 DTEND:20261119T115900Z
 SUMMARY:DAC 2027 · Paper deadline
@@ -402,8 +453,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dac-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:DAC 2027 · Notification
@@ -417,8 +468,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dac-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261206T154752Z
-SEQUENCE:29942867
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270715
 SUMMARY:DAC 2027

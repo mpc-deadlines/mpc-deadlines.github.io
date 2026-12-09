@@ -113,14 +113,18 @@ export function blockedBy(avoid) {
   return (v) => tests.some((t) => t(v));
 }
 
+// SoK, position and industry mark a kind of track, not a research area.
+const TRACK_TAGS = new Set(["SOK", "POS", "IND"]);
+const areas = (v) => v.domains.map((d) => d.tag).filter((t) => !TRACK_TAGS.has(t));
+
 export function passes(v, start, opts) {
   if (!opts.types.includes(v.type.tag)) return false;
   if (opts.core) {
     if (!v.core || RANK[v.core.tag] === undefined || RANK[v.core.tag] > RANK[opts.core]) return false;
   }
-  if (opts.related && start.domains.length) {
-    const mine = new Set(start.domains.map((d) => d.tag));
-    if (!v.domains.some((d) => mine.has(d.tag))) return false;
+  if (opts.related) {
+    const mine = new Set(areas(start));
+    if (mine.size && !areas(v).some((t) => mine.has(t))) return false;
   }
   return true;
 }

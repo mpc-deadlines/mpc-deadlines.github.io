@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ISCA (Industry Track) 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:isca-industry-track-2027-abstract@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
+DTSTART:20261207T115900Z
+DTEND:20261207T115900Z
+SUMMARY:ISCA (Industry Track) 2027 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2026-12-06 23:59 AoE (UTC−12)
+ \nInternational Symposium on Computer Architecture\nEvent: 5–9 Jun 2027 
+ · Atlanta\, GA\, USA\nCFP: https://iscaconf.org/isca2027/submit/industry.
+ php\nDetails: https://mpc-deadlines.github.io/venue/isca-industry-track-20
+ 27/
+URL:https://mpc-deadlines.github.io/venue/isca-industry-track-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isca-industry-track-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
+DTSTART:20261214T115900Z
+DTEND:20261214T115900Z
+SUMMARY:ISCA (Industry Track) 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2026-12-13 23:59 AoE (UTC−12)\nInt
+ ernational Symposium on Computer Architecture\nEvent: 5–9 Jun 2027 · At
+ lanta\, GA\, USA\nCFP: https://iscaconf.org/isca2027/submit/industry.php\n
+ Details: https://mpc-deadlines.github.io/venue/isca-industry-track-2027/
+URL:https://mpc-deadlines.github.io/venue/isca-industry-track-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isca-industry-track-2027-rebuttal@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270227
+SUMMARY:ISCA (Industry Track) 2027 · Rebuttal window
+DESCRIPTION:Rebuttal window: 15–26 Feb 2027\nInternational Symposium on C
+ omputer Architecture\nEvent: 5–9 Jun 2027 · Atlanta\, GA\, USA\nCFP: ht
+ tps://iscaconf.org/isca2027/submit/industry.php\nDetails: https://mpc-dead
+ lines.github.io/venue/isca-industry-track-2027/
+URL:https://mpc-deadlines.github.io/venue/isca-industry-track-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isca-industry-track-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:ISCA (Industry Track) 2027 · Notification
+DESCRIPTION:Notification: 26 Mar 2027\nInternational Symposium on Computer 
+ Architecture\nEvent: 5–9 Jun 2027 · Atlanta\, GA\, USA\nCFP: https://is
+ caconf.org/isca2027/submit/industry.php\nDetails: https://mpc-deadlines.gi
+ thub.io/venue/isca-industry-track-2027/
+URL:https://mpc-deadlines.github.io/venue/isca-industry-track-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isca-industry-track-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261209T061551Z
+SEQUENCE:29946615
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270610
+SUMMARY:ISCA (Industry Track) 2027
+DESCRIPTION:ISCA (Industry Track) 2027 (International Symposium on Computer
+  Architecture)\nInternational Symposium on Computer Architecture\nEvent: 5
+ –9 Jun 2027 · Atlanta\, GA\, USA\nCFP: https://iscaconf.org/isca2027/su
+ bmit/industry.php\nDetails: https://mpc-deadlines.github.io/venue/isca-ind
+ ustry-track-2027/
+LOCATION:Atlanta\, GA\, USA
+URL:https://mpc-deadlines.github.io/venue/isca-industry-track-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
