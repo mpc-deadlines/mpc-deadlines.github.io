@@ -78,7 +78,7 @@ with exactly one entry per round**.
 
 Defined in [`filters.yml`](filters.yml):
 
-- **Research domain**, at least one for conferences, journals, workshops and posters: `THEORY`, `PRACT`, `APPLIED`, `PPML`, `HW`, `SOK`, `POS`
+- **Research domain**, at least one for conferences, journals, workshops and posters: `THEORY`, `PRACT`, `APPLIED`, `PPML`, `HW`, `SOK`, `POS`, `IND`
 - **Publication type**, exactly one: `CNF`, `JRN`, `WK`, `PS`, `CRS`, `MISC`
 - **CORE rank**, at most one, required for `CNF`: `COREAS` (A*), `COREA`, `COREB`, `COREC`, `COREN` (National), `COREU` (Unranked), `COREO` (Not classified). Entries without one are filtered as "Not classified".
 - **Status**, optional:

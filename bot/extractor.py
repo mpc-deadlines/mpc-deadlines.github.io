@@ -109,7 +109,7 @@ _TOOL: dict = {
                 "type": "array",
                 "items": {
                     "type": "string",
-                    "enum": ["THEORY", "PRACT", "APPLIED", "PPML", "HW", "SOK", "POS"],
+                    "enum": ["THEORY", "PRACT", "APPLIED", "PPML", "HW", "SOK", "POS", "IND"],
                 },
                 "description": "Pick ALL that apply. See system prompt for definitions.",
             },
@@ -173,6 +173,7 @@ DOMAIN TAGS (pick all that apply):
   HW      – hardware security / implementations
   SOK     – systematization-of-knowledge papers track
   POS     – position papers track
+  IND     – industry / industrial / applied data science paper track (use only when the page is that track's own call)
 
 TYPE TAG (pick exactly one):
   CNF  – conference

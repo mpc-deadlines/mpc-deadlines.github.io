@@ -40,7 +40,7 @@ All feeds are generated at build time from [`_data/conferences.yml`](_data/confe
 |---|---|
 | All deadlines | `https://mpc-deadlines.github.io/calendar/all.ics` |
 | Publication type | `/calendar/type/<conferences \| journals \| workshops \| posters \| schools \| misc>.ics` |
-| Research domain | `/calendar/domain/<theory \| practical \| applied \| ml \| hardware \| sok \| position>.ics` |
+| Research domain | `/calendar/domain/<theory \| practical \| applied \| ml \| hardware \| sok \| position \| industry>.ics` |
 | CORE rank | `/calendar/core/<a-star \| a \| b \| c \| national \| unranked \| not-classified>.ics` |
 | Single venue | `/calendar/venue/<id>.ics` |
 
@@ -98,7 +98,7 @@ A few rules:
 
 ### Tags
 
-Every entry has one publication type (`CNF`, `JRN`, `WK`, `PS`, `CRS`, `MISC`). Conferences, journals, workshops and posters also need at least one research domain (`THEORY`, `PRACT`, `APPLIED`, `PPML`, `HW`, `SOK`, `POS`), and conferences need one CORE rank (`COREAS`, `COREA`, `COREB`, `COREC`, `COREN`, `COREU`, `COREO`). Two status tags cover venues without a CFP yet:
+Every entry has one publication type (`CNF`, `JRN`, `WK`, `PS`, `CRS`, `MISC`). Conferences, journals, workshops and posters also need at least one research domain (`THEORY`, `PRACT`, `APPLIED`, `PPML`, `HW`, `SOK`, `POS`, `IND`), and conferences need one CORE rank (`COREAS`, `COREA`, `COREB`, `COREC`, `COREN`, `COREU`, `COREO`). Two status tags cover venues without a CFP yet:
 
 - `EXP`: announced, CFP not out yet. Dates follow the previous edition.
 - `EXPCFP`: event confirmed with dates and location, CFP pending.
