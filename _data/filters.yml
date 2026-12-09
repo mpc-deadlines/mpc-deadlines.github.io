@@ -12,6 +12,7 @@ filter1: # Research Domain
   - {name: Hardware, tag: HW, slug: hardware, short: HW}
   - {name: SoKs, tag: SOK, slug: sok, short: SoK}
   - {name: Position, tag: POS, slug: position, short: Position}
+  - {name: Industry, tag: IND, slug: industry, short: Industry}
 
 filter2: # Publication Type
   - {name: Conferences, tag: CNF, slug: conferences, short: Conf}

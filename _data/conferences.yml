@@ -303,7 +303,7 @@
   place: "Athens, Greece"
   parent: vldb-2027
   comment: One author should have industry affiliation.
-  tags: [THEORY, PRACT, APPLIED, CNF, COREAS, EXPCFP]
+  tags: [THEORY, PRACT, APPLIED, IND, CNF, COREAS, EXPCFP]
 
 # CORE A
 
@@ -1592,7 +1592,7 @@
   end: "2026-09-11"
   place: "Naples, Italy"
   parent: ecmlpkdd-2026
-  tags: [PRACT, CNF, PPML, COREA]
+  tags: [PRACT, CNF, PPML, IND, COREA]
 
 - name: ICLR
   id: iclr-2027
@@ -1658,21 +1658,45 @@
   link: "https://kdd2027.kdd.org"
   abstract:
     - "2026-07-19 23:59"
-    - null
+    - "2027-01-18 23:59"
   deadline:
     - "2026-07-26 23:59"
-    - "2027-01-28 23:59"
+    - "2027-01-25 23:59"
   rebuttal:
     - ["2026-09-29", "2026-10-13"]
-    - ["2027-04-04", "2027-04-18"]
+    - ["2027-03-22", "2027-04-04"]
   notification:
     - "2026-11-14"
-    - "2027-05-19"
-  start: "2027-08-09"
-  end: "2027-08-13"
+    - "2027-05-03"
+  start: "2027-08-01"
+  end: "2027-08-05"
   place: "San Jose, USA"
-  comment: "Cycle 2: abstract listed as February 03, which falls after the listed paper deadline; the CFP only says 'February 2027' (unconfirmed)."
+  comment: The Applied Data Science Track has its own call.
   tags: [PRACT, PPML, CNF, COREAS]
+
+- name: KDD (Applied Data Science Track)
+  id: kdd-ads-track-2027
+  description: SIGKDD Conference on Knowledge Discovery and Data Mining
+  year: 2027
+  link: "https://kdd2027.kdd.org/applied-data-science-ads-track-call-for-papers/"
+  abstract:
+    - "2026-07-19 23:59"
+    - "2027-01-18 23:59"
+  deadline:
+    - "2026-07-26 23:59"
+    - "2027-01-25 23:59"
+  rebuttal:
+    - ["2026-09-29", "2026-10-13"]
+    - ["2027-03-22", "2027-04-04"]
+  notification:
+    - "2026-11-14"
+    - "2027-05-03"
+  start: "2027-08-01"
+  end: "2027-08-05"
+  place: "San Jose, USA"
+  parent: kdd-2027
+  comment: Deployed applications only; post-launch results are required. Single-blind review.
+  tags: [PRACT, PPML, IND, CNF, COREAS]
 
 - name: NeurIPS
   id: neurips-2026
@@ -1765,18 +1789,31 @@
   description: International Symposium on Computer Architecture
   year: 2027
   link: "https://iscaconf.org/isca2027"
-  abstract:
-    - "2026-11-10 23:59"
-    - "2026-12-05 23:59"
-  deadline:
-    - "2026-11-17 23:59"
-    - "2026-12-12 23:59"
-  notification: "2027-03-27"
+  abstract: "2026-11-09 23:59"
+  deadline: "2026-11-16 23:59"
+  rebuttal: ["2027-02-16", "2027-03-08"]
+  notification: "2027-03-26"
   start: "2027-06-05"
   end: "2027-06-09"
   place: "Atlanta, GA, USA"
-  comment: December deadline for Industrial Track.
+  comment: The Industry Track has its own deadline.
   tags: [HW, APPLIED, CNF, COREAS]
+
+- name: ISCA (Industry Track)
+  id: isca-industry-track-2027
+  description: International Symposium on Computer Architecture
+  year: 2027
+  link: "https://iscaconf.org/isca2027/submit/industry.php"
+  abstract: "2026-12-06 23:59"
+  deadline: "2026-12-13 23:59"
+  rebuttal: ["2027-02-15", "2027-02-26"]
+  notification: "2027-03-26"
+  start: "2027-06-05"
+  end: "2027-06-09"
+  place: "Atlanta, GA, USA"
+  parent: isca-2027
+  comment: The first author and most authors must work in industry.
+  tags: [HW, APPLIED, IND, CNF, COREAS]
 
 # Miscellaneous
 
