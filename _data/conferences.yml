@@ -1484,18 +1484,6 @@
   comment: "Interactive lectures, hands-on labs, and real-world applications of Federated Learning."
   tags: [CRS]
 
-- name: IAS Winter School
-  id: ias-winter-school-2026
-  description: Winter School on Cryptography and Machine Learning
-  year: 2026
-  link: "https://ai4i.it/ias-winter-school-2026/"
-  deadline: ["2026-01-19 23:59"]
-  start: "2026-02-02"
-  end: "2026-02-05"
-  place: "Turin, Italy"
-  comment: Free registration with financial support.
-  tags: [CRS]
-
 - name: Real World AI Security
   id: real-world-ai-security-2026
   description: The Real World AI Security conference
