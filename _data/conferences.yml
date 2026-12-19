@@ -670,19 +670,19 @@
   tags: [THEORY, CNF, COREB]
 
 - name: SAC
-  id: sac-2026
+  id: sac-2027
   description: Conference on Selected Areas in Cryptography
-  year: 2026
-  link: "https://sacworkshop.org/SAC26/"
+  year: 2027
+  link: "https://sacworkshop.org/SAC27/"
   deadline:
-    - "2026-02-02 23:59"
-    - "2026-05-11 23:59"
+    - "2027-02-08 23:59"
+    - "2027-05-17 23:59"
   notification:
-    - "2026-03-19"
-    - "2026-06-25"
-  start: "2026-08-26"
-  end: "2026-08-28"
-  place: "Ottawa, Ontario"
+    - "2027-03-24"
+    - "2027-06-30"
+  start: "2027-08-23"
+  end: "2027-08-27"
+  place: "Victoria, British Columbia"
   tags: [THEORY, PRACT, CNF, COREB]
 
 - name: TCC
