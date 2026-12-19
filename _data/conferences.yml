@@ -1435,15 +1435,15 @@
   tags: [PRACT, PS]
 
 - name: NDSS
-  id: ndss-2026
+  id: ndss-2027
   description: Network and Distributed System Security Symposium
-  year: 2026
-  link: "https://www.ndss-symposium.org/ndss2026/submissions/call-for-posters/"
-  deadline: ["2026-01-20 23:59"]
-  notification: "2026-02-03"
-  start: "2026-02-23"
-  end: "2026-02-27"
-  place: "San Diego, CA, USA"
+  year: 2027
+  link: "https://www.ndss-symposium.org/ndss2027/submissions/call-for-posters/"
+  deadline: ["2027-01-08 23:59"]
+  notification: "2027-01-25"
+  start: "2027-03-22"
+  end: "2027-03-26"
+  place: "Seoul, South Korea"
   tags: [PRACT, APPLIED, PS]
 
 - name: PoPETS
