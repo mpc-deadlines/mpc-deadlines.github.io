@@ -986,15 +986,15 @@
   tags: [APPLIED, SOK, WK]
 
 - name: CPSS
-  id: cpss-2026
+  id: cpss-2027
   description: ACM Cyber-Physical System Security Workshop
-  year: 2026
-  link: "https://cpss26.github.io"
-  deadline: ["2026-01-31 23:59"]
-  notification: "2026-03-15"
-  start: "2026-06-02"
-  end: "2026-06-02"
-  place: "Bangalore, India"
+  year: 2027
+  link: "https://cpss-workshop.github.io/2027/"
+  deadline: ["2027-02-20 23:59"]
+  notification: "2027-04-20"
+  start: "2027-07-13"
+  end: "2027-07-13"
+  place: "Macau, China"
   conference: AsiaCCS
   comment: Has proceedings.
   tags: [PRACT, APPLIED, WK]
