@@ -1578,6 +1578,21 @@
   end: "2027-05-06"
   place: "Montreal, Canada"
   tags: [PRACT, CNF, PPML, COREA]
+  
+- name: ECAI
+  id: ecai-2027
+  description: European Conference on Artificial Intelligence
+  year: 2027
+  link: "https://ecai2027.org"
+  abstract: ["2027-04-26 23:59"]
+  deadline: ["2027-04-30 23:59"]
+  rebuttal: ["2027-06-26", "2027-06-30"]
+  early_reject: "2027-06-11"
+  notification: "2027-07-16"
+  start: "2027-10-02"
+  end: "2027-10-07"
+  place: "Athens, Greece"
+  tags: [PRACT, CNF, PPML, COREA]
 
 - name: ECMLPKDD
   id: ecmlpkdd-2026
@@ -1633,19 +1648,20 @@
   comment: Special track on Position papers.
   tags: [PRACT, POS, CNF, PPML, COREAS]
 
-- name: IJCAI-ECAI
-  id: ijcai-ecai-2026
+- name: IJCAI
+  id: ijcai-2027
   description: International Joint Conference on Artificial Intelligence
-  year: 2026
-  link: "https://2026.ijcai.org"
-  abstract: ["2026-01-12 23:59"]
-  deadline: ["2026-01-19 23:59"]
-  rebuttal: ["2026-04-06", "2026-04-09"]
-  early_reject: "2026-03-04"
-  notification: "2026-04-29"
-  start: "2026-08-15"
-  end: "2026-08-21"
-  place: "Bremen, Germany"
+  year: 2027
+  link: "https://2027.ijcai.org"
+  abstract: ["2027-01-04 23:59"]
+  deadline: ["2027-01-11 23:59"]
+  rebuttal: ["2027-03-30", "2027-04-02"]
+  early_reject: "2027-02-25"
+  notification: "2027-04-21"
+  start: "2027-08-07"
+  end: "2027-08-13"
+  place: "Kyoto, Japan"
+  comment: "Satellite event in Hengqin, China"
   tags: [PRACT, CNF, PPML, COREAS]
 
 - name: IEEE SaTML
