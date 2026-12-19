@@ -1624,15 +1624,15 @@
   tags: [PRACT, CNF, PPML, COREAS]
 
 - name: ICML
-  id: icml-2026
+  id: icml-2027
   description: International Conference on Machine Learning
-  year: 2026
-  link: "https://icml.cc/Conferences/2026"
-  abstract: ["2026-01-23 23:59"]
-  deadline: ["2026-01-28 23:59"]
-  start: "2026-07-07"
-  end: "2026-07-12"
-  place: "COEX Convention & Exhibition Center, Seoul Korea"
+  year: 2027
+  link: "https://icml.cc/Conferences/2027"
+  abstract: ["2027-01-14 23:59"]
+  deadline: ["2027-01-22 23:59"]
+  start: "2027-07-31"
+  end: "2027-08-06"
+  place: "Rio de Janeiro, Brazil"
   comment: Special track on Position papers.
   tags: [PRACT, POS, CNF, PPML, COREAS]
 
