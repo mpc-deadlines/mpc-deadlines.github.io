@@ -631,15 +631,15 @@
   tags: [THEORY, PRACT, CNF, COREB]
 
 - name: IEEE ISIT
-  id: ieee-isit-2026
+  id: ieee-isit-2027
   description: IEEE International Symposium on Information Theory
-  year: 2026
-  link: "https://2026.ieee-isit.org"
-  deadline: ["2026-01-16 23:59"]
-  notification: "2026-04-01"
-  start: "2026-06-28"
-  end: "2026-07-03"
-  place: "Guangzhou, China"
+  year: 2027
+  link: "https://2027.ieee-isit.org"
+  deadline: ["2027-01-10 23:59"]
+  notification: "2027-03-27"
+  start: "2027-06-27"
+  end: "2027-07-02"
+  place: "Sorrento, Italy"
   tags: [THEORY, CNF, COREB]
 
 - name: IEEE ITW
