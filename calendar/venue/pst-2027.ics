@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PST 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:pst-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART:20270411T115900Z
+DTEND:20270411T115900Z
+SUMMARY:PST 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-04-10 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Privacy\, Security\, and Trust\nEvent: 25–27 Au
+ g 2027 · United Kingdom\nCFP: https://pstnet.ca/pst2027/\nDetails: https:
+ //mpc-deadlines.github.io/venue/pst-2027/
+URL:https://mpc-deadlines.github.io/venue/pst-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pst-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:PST 2027 · Notification
+DESCRIPTION:Notification: 7 Jun 2027\nInternational Conference on Privacy\,
+  Security\, and Trust\nEvent: 25–27 Aug 2027 · United Kingdom\nCFP: htt
+ ps://pstnet.ca/pst2027/\nDetails: https://mpc-deadlines.github.io/venue/ps
+ t-2027/
+URL:https://mpc-deadlines.github.io/venue/pst-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pst-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:PST 2027
+DESCRIPTION:PST 2027 (International Conference on Privacy\, Security\, and 
+ Trust)\nInternational Conference on Privacy\, Security\, and Trust\nEvent:
+  25–27 Aug 2027 · United Kingdom\nCFP: https://pstnet.ca/pst2027/\nDeta
+ ils: https://mpc-deadlines.github.io/venue/pst-2027/
+LOCATION:United Kingdom
+URL:https://mpc-deadlines.github.io/venue/pst-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

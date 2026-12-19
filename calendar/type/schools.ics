@@ -9,50 +9,58 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 URL:https://mpc-deadlines.github.io/calendar/type/schools.ics
 BEGIN:VEVENT
-UID:cryptography-and-machine-learning-winter-school-2027-paper@mpc-deadline
- s.github.io
-DTSTAMP:20261209T061551Z
-SEQUENCE:29946615
-DTSTART:20261216T115900Z
-DTEND:20261216T115900Z
-SUMMARY:Cryptography and Machine Learning Winter School 2027 · Paper deadl
- ine
-DESCRIPTION:Paper submission deadline: 2026-12-15 23:59 AoE (UTC−12)\nCry
- ptography and Machine Learning 2027 Winter School\nEvent: 25–28 Jan 2027
-  · Milan\, Italy\nCFP: https://bidsa.unibocconi.eu/cryptography-and-machi
- ne-learning-2027-winter-school\nDetails: https://mpc-deadlines.github.io/v
- enue/cryptography-and-machine-learning-winter-school-2027/
-URL:https://mpc-deadlines.github.io/venue/cryptography-and-machine-learning
- -winter-school-2027/
+UID:tpmpc-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART:20270116T115900Z
+DTEND:20270116T115900Z
+SUMMARY:TPMPC 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-01-15 23:59 AoE (UTC−12)\nThe
+ ory and Practice of Multi-Party Computation Workshop\nEvent: 7–9 Apr 202
+ 7 · Amsterdam\nCFP: https://www.multipartycomputation.com/tpmpc-2027\nDet
+ ails: https://mpc-deadlines.github.io/venue/tpmpc-2027/
+URL:https://mpc-deadlines.github.io/venue/tpmpc-2027/
 CATEGORIES:Crypto Schools
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cryptography-and-machine-learning-winter-school-2027-event@mpc-deadline
- s.github.io
-DTSTAMP:20261209T061551Z
-SEQUENCE:29946615
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270129
-SUMMARY:Cryptography and Machine Learning Winter School 2027
-DESCRIPTION:Cryptography and Machine Learning Winter School 2027 (Cryptogra
- phy and Machine Learning 2027 Winter School)\nCryptography and Machine Lea
- rning 2027 Winter School\nEvent: 25–28 Jan 2027 · Milan\, Italy\nCFP: h
- ttps://bidsa.unibocconi.eu/cryptography-and-machine-learning-2027-winter-s
- chool\nDetails: https://mpc-deadlines.github.io/venue/cryptography-and-mac
- hine-learning-winter-school-2027/
-LOCATION:Milan\, Italy
-URL:https://mpc-deadlines.github.io/venue/cryptography-and-machine-learning
- -winter-school-2027/
+UID:tpmpc-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:TPMPC 2027 · Notification
+DESCRIPTION:Notification: 12 Feb 2027\nTheory and Practice of Multi-Party C
+ omputation Workshop\nEvent: 7–9 Apr 2027 · Amsterdam\nCFP: https://www.
+ multipartycomputation.com/tpmpc-2027\nDetails: https://mpc-deadlines.githu
+ b.io/venue/tpmpc-2027/
+URL:https://mpc-deadlines.github.io/venue/tpmpc-2027/
+CATEGORIES:Crypto Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tpmpc-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:TPMPC 2027
+DESCRIPTION:TPMPC 2027 (Theory and Practice of Multi-Party Computation Work
+ shop)\nTheory and Practice of Multi-Party Computation Workshop\nEvent: 7
+ –9 Apr 2027 · Amsterdam\nCFP: https://www.multipartycomputation.com/tpm
+ pc-2027\nDetails: https://mpc-deadlines.github.io/venue/tpmpc-2027/
+LOCATION:Amsterdam
+URL:https://mpc-deadlines.github.io/venue/tpmpc-2027/
 CATEGORIES:Crypto Schools
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ias-winter-school-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261209T061551Z
-SEQUENCE:29946615
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
 DTSTART:20260120T115900Z
 DTEND:20260120T115900Z
 SUMMARY:IAS Winter School 2026 · Paper deadline
@@ -67,8 +75,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ias-winter-school-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261209T061551Z
-SEQUENCE:29946615
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
 DTSTART;VALUE=DATE:20260202
 DTEND;VALUE=DATE:20260206
 SUMMARY:IAS Winter School 2026
@@ -84,8 +92,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tpdp-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261209T061551Z
-SEQUENCE:29946615
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
 DTSTART:20260219T115900Z
 DTEND:20260219T115900Z
 SUMMARY:TPDP 2026 · Paper deadline
@@ -100,8 +108,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tpdp-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261209T061551Z
-SEQUENCE:29946615
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
 DTSTART;VALUE=DATE:20260402
 DTEND;VALUE=DATE:20260403
 SUMMARY:TPDP 2026 · Notification
@@ -116,8 +124,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tpdp-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261209T061551Z
-SEQUENCE:29946615
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260603
 SUMMARY:TPDP 2026
@@ -132,59 +140,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tpmpc-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261209T061551Z
-SEQUENCE:29946615
-DTSTART:20260303T115900Z
-DTEND:20260303T115900Z
-SUMMARY:TPMPC 2026 · Paper deadline
-DESCRIPTION:Paper submission deadline: 2026-03-02 23:59 AoE (UTC−12)\nThe
- ory and Practice of Multi-Party Computation Workshop\nEvent: 18–21 May 2
- 026 · Aarhus\, Denmark\nCFP: https://www.multipartycomputation.com/tpmpc-
- 2026\nDetails: https://mpc-deadlines.github.io/venue/tpmpc-2026/
-URL:https://mpc-deadlines.github.io/venue/tpmpc-2026/
-CATEGORIES:Crypto Schools
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tpmpc-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261209T061551Z
-SEQUENCE:29946615
-DTSTART;VALUE=DATE:20260331
-DTEND;VALUE=DATE:20260401
-SUMMARY:TPMPC 2026 · Notification
-DESCRIPTION:Notification: 31 Mar 2026\nTheory and Practice of Multi-Party C
- omputation Workshop\nEvent: 18–21 May 2026 · Aarhus\, Denmark\nCFP: htt
- ps://www.multipartycomputation.com/tpmpc-2026\nDetails: https://mpc-deadli
- nes.github.io/venue/tpmpc-2026/
-URL:https://mpc-deadlines.github.io/venue/tpmpc-2026/
-CATEGORIES:Crypto Schools
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tpmpc-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261209T061551Z
-SEQUENCE:29946615
-DTSTART;VALUE=DATE:20260518
-DTEND;VALUE=DATE:20260522
-SUMMARY:TPMPC 2026
-DESCRIPTION:TPMPC 2026 (Theory and Practice of Multi-Party Computation Work
- shop)\nTheory and Practice of Multi-Party Computation Workshop\nEvent: 18
- –21 May 2026 · Aarhus\, Denmark\nCFP: https://www.multipartycomputation
- .com/tpmpc-2026\nDetails: https://mpc-deadlines.github.io/venue/tpmpc-2026
- /
-LOCATION:Aarhus\, Denmark
-URL:https://mpc-deadlines.github.io/venue/tpmpc-2026/
-CATEGORIES:Crypto Schools
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:real-world-ai-security-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261209T061551Z
-SEQUENCE:29946615
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
 DTSTART:20260616T115900Z
 DTEND:20260616T115900Z
 SUMMARY:Real World AI Security 2026 · Paper deadline
@@ -199,8 +157,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:real-world-ai-security-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261209T061551Z
-SEQUENCE:29946615
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260626
 SUMMARY:Real World AI Security 2026
@@ -217,8 +175,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:federated-machine-learning-international-summer-school-2026-paper@mpc-d
  eadlines.github.io
-DTSTAMP:20261209T061551Z
-SEQUENCE:29946615
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
 DTSTART:20260816T115900Z
 DTEND:20260816T115900Z
 SUMMARY:Federated Machine Learning International Summer School 2026 · Pape
@@ -237,8 +195,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:federated-machine-learning-international-summer-school-2026-event@mpc-d
  eadlines.github.io
-DTSTAMP:20261209T061551Z
-SEQUENCE:29946615
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261028
 SUMMARY:Federated Machine Learning International Summer School 2026
@@ -251,6 +209,47 @@ DESCRIPTION:Federated Machine Learning International Summer School 2026 (Fe
 LOCATION:Paris\, France
 URL:https://mpc-deadlines.github.io/venue/federated-machine-learning-intern
  ational-summer-school-2026/
+CATEGORIES:Crypto Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cryptography-and-machine-learning-winter-school-2027-paper@mpc-deadline
+ s.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART:20261216T115900Z
+DTEND:20261216T115900Z
+SUMMARY:Cryptography and Machine Learning Winter School 2027 · Paper deadl
+ ine
+DESCRIPTION:Paper submission deadline: 2026-12-15 23:59 AoE (UTC−12)\nCry
+ ptography and Machine Learning 2027 Winter School\nEvent: 25–28 Jan 2027
+  · Milan\, Italy\nCFP: https://bidsa.unibocconi.eu/cryptography-and-machi
+ ne-learning-2027-winter-school\nDetails: https://mpc-deadlines.github.io/v
+ enue/cryptography-and-machine-learning-winter-school-2027/
+URL:https://mpc-deadlines.github.io/venue/cryptography-and-machine-learning
+ -winter-school-2027/
+CATEGORIES:Crypto Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cryptography-and-machine-learning-winter-school-2027-event@mpc-deadline
+ s.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270129
+SUMMARY:Cryptography and Machine Learning Winter School 2027
+DESCRIPTION:Cryptography and Machine Learning Winter School 2027 (Cryptogra
+ phy and Machine Learning 2027 Winter School)\nCryptography and Machine Lea
+ rning 2027 Winter School\nEvent: 25–28 Jan 2027 · Milan\, Italy\nCFP: h
+ ttps://bidsa.unibocconi.eu/cryptography-and-machine-learning-2027-winter-s
+ chool\nDetails: https://mpc-deadlines.github.io/venue/cryptography-and-mac
+ hine-learning-winter-school-2027/
+LOCATION:Milan\, Italy
+URL:https://mpc-deadlines.github.io/venue/cryptography-and-machine-learning
+ -winter-school-2027/
 CATEGORIES:Crypto Schools
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

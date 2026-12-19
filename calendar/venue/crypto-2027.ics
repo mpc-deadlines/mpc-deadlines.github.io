@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CRYPTO 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:crypto-2027-abstract@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART:20270205T075900Z
+DTEND:20270205T075900Z
+SUMMARY:CRYPTO 2027 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2027-02-04 23:59 UTC (UTC+0)\nI
+ nternational Cryptology Conference\nEvent: 16–19 Aug 2027 · Santa Barba
+ ra\, USA\nCFP: https://crypto.iacr.org/2027\nDetails: https://mpc-deadline
+ s.github.io/venue/crypto-2027/
+URL:https://mpc-deadlines.github.io/venue/crypto-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART:20270212T075900Z
+DTEND:20270212T075900Z
+SUMMARY:CRYPTO 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-02-11 23:59 UTC (UTC+0)\nIntern
+ ational Cryptology Conference\nEvent: 16–19 Aug 2027 · Santa Barbara\, 
+ USA\nCFP: https://crypto.iacr.org/2027\nDetails: https://mpc-deadlines.git
+ hub.io/venue/crypto-2027/
+URL:https://mpc-deadlines.github.io/venue/crypto-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-2027-rebuttal@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270405
+SUMMARY:CRYPTO 2027 · Rebuttal window
+DESCRIPTION:Rebuttal window: 28 Mar – 4 Apr 2027\nInternational Cryptolog
+ y Conference\nEvent: 16–19 Aug 2027 · Santa Barbara\, USA\nCFP: https:/
+ /crypto.iacr.org/2027\nDetails: https://mpc-deadlines.github.io/venue/cryp
+ to-2027/
+URL:https://mpc-deadlines.github.io/venue/crypto-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-2027-early-reject@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:CRYPTO 2027 · Early reject
+DESCRIPTION:Early reject: 28 Mar 2027\nInternational Cryptology Conference\
+ nEvent: 16–19 Aug 2027 · Santa Barbara\, USA\nCFP: https://crypto.iacr.
+ org/2027\nDetails: https://mpc-deadlines.github.io/venue/crypto-2027/
+URL:https://mpc-deadlines.github.io/venue/crypto-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:CRYPTO 2027 · Notification
+DESCRIPTION:Notification: 7 May 2027\nInternational Cryptology Conference\n
+ Event: 16–19 Aug 2027 · Santa Barbara\, USA\nCFP: https://crypto.iacr.o
+ rg/2027\nDetails: https://mpc-deadlines.github.io/venue/crypto-2027/
+URL:https://mpc-deadlines.github.io/venue/crypto-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270820
+SUMMARY:CRYPTO 2027
+DESCRIPTION:CRYPTO 2027 (International Cryptology Conference)\nInternationa
+ l Cryptology Conference\nEvent: 16–19 Aug 2027 · Santa Barbara\, USA\nC
+ FP: https://crypto.iacr.org/2027\nDetails: https://mpc-deadlines.github.io
+ /venue/crypto-2027/
+LOCATION:Santa Barbara\, USA
+URL:https://mpc-deadlines.github.io/venue/crypto-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

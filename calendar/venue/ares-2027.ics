@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ARES 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ares-2027-abstract@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART:20270305T115900Z
+DTEND:20270305T115900Z
+SUMMARY:ARES 2027 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2027-03-04 23:59 AoE (UTC−12)
+ \nInternational Conference on Availability\, Reliability and Security\nEve
+ nt: 24–27 Aug 2027 · Venice\, Italy\nCFP: https://www.ares-conference.e
+ u\nDetails: https://mpc-deadlines.github.io/venue/ares-2027/
+URL:https://mpc-deadlines.github.io/venue/ares-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ares-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART:20270312T115900Z
+DTEND:20270312T115900Z
+SUMMARY:ARES 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-03-11 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Availability\, Reliability and Security\nEvent: 2
+ 4–27 Aug 2027 · Venice\, Italy\nCFP: https://www.ares-conference.eu\nDe
+ tails: https://mpc-deadlines.github.io/venue/ares-2027/
+URL:https://mpc-deadlines.github.io/venue/ares-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ares-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:ARES 2027 · Notification
+DESCRIPTION:Notification: 13 May 2027\nInternational Conference on Availabi
+ lity\, Reliability and Security\nEvent: 24–27 Aug 2027 · Venice\, Italy
+ \nCFP: https://www.ares-conference.eu\nDetails: https://mpc-deadlines.gith
+ ub.io/venue/ares-2027/
+URL:https://mpc-deadlines.github.io/venue/ares-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ares-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270828
+SUMMARY:ARES 2027
+DESCRIPTION:ARES 2027 (International Conference on Availability\, Reliabili
+ ty and Security)\nInternational Conference on Availability\, Reliability a
+ nd Security\nEvent: 24–27 Aug 2027 · Venice\, Italy\nCFP: https://www.a
+ res-conference.eu\nDetails: https://mpc-deadlines.github.io/venue/ares-202
+ 7/
+LOCATION:Venice\, Italy
+URL:https://mpc-deadlines.github.io/venue/ares-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

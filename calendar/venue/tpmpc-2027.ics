@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TPMPC 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tpmpc-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART:20270116T115900Z
+DTEND:20270116T115900Z
+SUMMARY:TPMPC 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-01-15 23:59 AoE (UTC−12)\nThe
+ ory and Practice of Multi-Party Computation Workshop\nEvent: 7–9 Apr 202
+ 7 · Amsterdam\nCFP: https://www.multipartycomputation.com/tpmpc-2027\nDet
+ ails: https://mpc-deadlines.github.io/venue/tpmpc-2027/
+URL:https://mpc-deadlines.github.io/venue/tpmpc-2027/
+CATEGORIES:Crypto Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tpmpc-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:TPMPC 2027 · Notification
+DESCRIPTION:Notification: 12 Feb 2027\nTheory and Practice of Multi-Party C
+ omputation Workshop\nEvent: 7–9 Apr 2027 · Amsterdam\nCFP: https://www.
+ multipartycomputation.com/tpmpc-2027\nDetails: https://mpc-deadlines.githu
+ b.io/venue/tpmpc-2027/
+URL:https://mpc-deadlines.github.io/venue/tpmpc-2027/
+CATEGORIES:Crypto Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tpmpc-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:TPMPC 2027
+DESCRIPTION:TPMPC 2027 (Theory and Practice of Multi-Party Computation Work
+ shop)\nTheory and Practice of Multi-Party Computation Workshop\nEvent: 7
+ –9 Apr 2027 · Amsterdam\nCFP: https://www.multipartycomputation.com/tpm
+ pc-2027\nDetails: https://mpc-deadlines.github.io/venue/tpmpc-2027/
+LOCATION:Amsterdam
+URL:https://mpc-deadlines.github.io/venue/tpmpc-2027/
+CATEGORIES:Crypto Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

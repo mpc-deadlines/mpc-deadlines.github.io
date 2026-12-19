@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PhD Symposium at The Web Conference 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:phd-symposium-at-the-web-conference-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART:20270107T115900Z
+DTEND:20270107T115900Z
+SUMMARY:PhD Symposium at The Web Conference 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-01-06 23:59 AoE (UTC−12)\nThe
+  Web Conference (WWW)\nEvent: 10–14 May 2027 · Dublin\, Ireland\nCFP: h
+ ttps://www2027.thewebconf.org/phd-symposium/\nDetails: https://mpc-deadlin
+ es.github.io/venue/phd-symposium-at-the-web-conference-2027/
+URL:https://mpc-deadlines.github.io/venue/phd-symposium-at-the-web-conferen
+ ce-2027/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:phd-symposium-at-the-web-conference-2027-notification@mpc-deadlines.git
+ hub.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:PhD Symposium at The Web Conference 2027 · Notification
+DESCRIPTION:Notification: 1 Feb 2027\nThe Web Conference (WWW)\nEvent: 10
+ –14 May 2027 · Dublin\, Ireland\nCFP: https://www2027.thewebconf.org/ph
+ d-symposium/\nDetails: https://mpc-deadlines.github.io/venue/phd-symposium
+ -at-the-web-conference-2027/
+URL:https://mpc-deadlines.github.io/venue/phd-symposium-at-the-web-conferen
+ ce-2027/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:phd-symposium-at-the-web-conference-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270515
+SUMMARY:PhD Symposium at The Web Conference 2027
+DESCRIPTION:PhD Symposium at The Web Conference 2027 (The Web Conference (W
+ WW))\nThe Web Conference (WWW)\nEvent: 10–14 May 2027 · Dublin\, Irelan
+ d\nCFP: https://www2027.thewebconf.org/phd-symposium/\nDetails: https://mp
+ c-deadlines.github.io/venue/phd-symposium-at-the-web-conference-2027/
+LOCATION:Dublin\, Ireland
+URL:https://mpc-deadlines.github.io/venue/phd-symposium-at-the-web-conferen
+ ce-2027/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

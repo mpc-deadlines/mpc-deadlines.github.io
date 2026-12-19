@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RWMPC 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rwmpc-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART:20270202T115900Z
+DTEND:20270202T115900Z
+SUMMARY:RWMPC 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-02-01 23:59 AoE (UTC−12)\nRea
+ l World MPC\nEvent: 8 Apr 2027 · Seattle\nCFP: https://www.mpcalliance.or
+ g/real-world-mpc-2027\nDetails: https://mpc-deadlines.github.io/venue/rwmp
+ c-2027/
+URL:https://mpc-deadlines.github.io/venue/rwmpc-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rwmpc-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:RWMPC 2027 · Notification
+DESCRIPTION:Notification: 15 Feb 2027\nReal World MPC\nEvent: 8 Apr 2027 ·
+  Seattle\nCFP: https://www.mpcalliance.org/real-world-mpc-2027\nDetails: h
+ ttps://mpc-deadlines.github.io/venue/rwmpc-2027/
+URL:https://mpc-deadlines.github.io/venue/rwmpc-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rwmpc-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T105623Z
+SEQUENCE:29961296
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:RWMPC 2027
+DESCRIPTION:RWMPC 2027 (Real World MPC)\nReal World MPC\nEvent: 8 Apr 2027 
+ · Seattle\nCFP: https://www.mpcalliance.org/real-world-mpc-2027\nDetails:
+  https://mpc-deadlines.github.io/venue/rwmpc-2027/
+LOCATION:Seattle
+URL:https://mpc-deadlines.github.io/venue/rwmpc-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

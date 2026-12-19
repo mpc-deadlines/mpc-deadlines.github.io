@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mpc-deadlines.github.io/</loc>
-    <lastmod>2026-12-09T06:15:51+00:00</lastmod>
+    <lastmod>2026-12-19T10:56:23+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -29,7 +29,7 @@
   <url>
     <loc>https://mpc-deadlines.github.io/venue/acm-asiaccs-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/acm-ccs-2027-posters/</loc>
@@ -49,7 +49,7 @@
   <url>
     <loc>https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/acm-sigmod-pods-sigmod-2027/</loc>
@@ -122,9 +122,9 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/ares-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/ares-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/asiacrypt-2026/</loc>
@@ -172,14 +172,14 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/crypto-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/crypto-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/cryptography-and-machine-learning-winter-school-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/ct-rsac-2027/</loc>
@@ -362,7 +362,7 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/ieee-icdcs-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/ieee-icdcs-2027/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -439,7 +439,7 @@
   <url>
     <loc>https://mpc-deadlines.github.io/venue/isca-industry-track-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/itc-2026/</loc>
@@ -537,9 +537,9 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/phd-symposium-at-the-web-conference-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/phd-symposium-at-the-web-conference-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/pkc-2027/</loc>
@@ -555,6 +555,11 @@
     <loc>https://mpc-deadlines.github.io/venue/ppml-crypto-2026/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://mpc-deadlines.github.io/venue/pst-2027/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/real-world-ai-security-2026/</loc>
@@ -577,9 +582,9 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/rwmpc-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/rwmpc-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/sac-2026/</loc>
@@ -652,9 +657,9 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/tpmpc-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/tpmpc-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/trust-2027/</loc>
