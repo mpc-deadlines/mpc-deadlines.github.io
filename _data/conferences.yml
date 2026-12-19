@@ -36,18 +36,20 @@
   tags: [THEORY, CNF, COREAS]
 
 - name: CRYPTO
-  id: crypto-2026
+  id: crypto-2027
   description: International Cryptology Conference
-  year: 2026
-  link: "https://crypto.iacr.org/2026"
+  year: 2027
+  link: "https://crypto.iacr.org/2027"
   timezone: America/Los_Angeles
-  deadline: ["2026-02-12 23:59"]
-  rebuttal: ["2026-04-07", "2026-04-13"]
-  early_reject: "2026-04-07"
-  notification: "2026-05-04"
-  start: "2026-08-17"
-  end: "2026-08-20"
+  abstract: ["2027-02-04 23:59"]
+  deadline: ["2027-02-11 23:59"]
+  rebuttal: ["2027-03-28", "2027-04-04"]
+  early_reject: "2027-03-28"
+  notification: "2027-05-07"
+  start: "2027-08-16"
+  end: "2027-08-19"
   place: "Santa Barbara, USA"
+  comment: "Initial Screening"
   tags: [THEORY, CNF, COREAS]
 
 - name: EUROCRYPT
