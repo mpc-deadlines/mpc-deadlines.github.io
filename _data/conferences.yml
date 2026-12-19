@@ -1583,31 +1583,31 @@
   tags: [PRACT, CNF, PPML, COREA]
 
 - name: ECMLPKDD
-  id: ecmlpkdd-2026
+  id: ecmlpkdd-2027
   description: European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases
-  year: 2026
-  link: "https://ecmlpkdd.org/2026/"
-  abstract: ["2026-03-05 23:59"]
-  deadline: ["2026-03-12 23:59"]
-  notification: "2026-05-27"
-  start: "2026-09-07"
-  end: "2026-09-11"
-  place: "Naples, Italy"
+  year: 2027
+  link: "https://ecmlpkdd.org/2027/"
+  abstract: ["2027-03-05 23:59"]
+  deadline: ["2027-03-12 23:59"]
+  notification: "2027-05-27"
+  start: "2027-08-30"
+  end: "2027-09-03"
+  place: "Eindhoven, Netherlands"
   comment: Applied Data Science and Industrial Tracks.
-  tags: [PRACT, CNF, PPML, COREA]
+  tags: [PRACT, CNF, PPML, COREA, EXPCFP]
 
 - name: ECMLPKDD (Industrial)
-  id: ecmlpkdd-industrial-2026
+  id: ecmlpkdd-industrial-2027
   description: European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases
-  year: 2026
-  link: "https://ecmlpkdd.org/2026/"
-  deadline: ["2026-04-26 23:59"]
-  notification: "2026-05-27"
-  start: "2026-09-07"
-  end: "2026-09-11"
-  place: "Naples, Italy"
-  parent: ecmlpkdd-2026
-  tags: [PRACT, CNF, PPML, IND, COREA]
+  year: 2027
+  link: "https://ecmlpkdd.org/2027/"
+  deadline: ["2027-04-26 23:59"]
+  notification: "2027-05-27"
+  start: "2027-08-30"
+  end: "2027-09-03"
+  place: "Eindhoven, Netherlands"
+  parent: ecmlpkdd-2027
+  tags: [PRACT, CNF, PPML, IND, COREA, EXPCFP]
 
 - name: ICLR
   id: iclr-2027
