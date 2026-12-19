@@ -367,17 +367,15 @@
   deadline:
     - "2026-07-15 23:59"
     - "2026-10-15 23:59"
-    - "2027-01-15 23:59"
-    - "2027-04-15 23:59"
+    - "2027-02-15 23:59"
   rebuttal:
     - ["2026-08-23", "2026-08-28"]
     - ["2026-11-23", "2026-11-28"]
-    - ["2027-02-23", "2027-02-28"]
-    - ["2027-05-23", "2027-05-28"]
+    - ["2027-04-17", "2027-04-24"]
   start: "2027-09-06"
   end: "2027-09-09"
   place: "Cancún, Mexico"
-  comment: Extended-review long paper spanning two issues. Long paper requires pre-approval.
+  comment: Extended-review long paper spanning two issues. Three submission cycles.
   tags: [PRACT, APPLIED, SOK, CNF, COREA]
 
 - name: DISC
