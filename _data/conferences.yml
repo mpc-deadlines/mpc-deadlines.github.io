@@ -1357,7 +1357,7 @@
 # Posters
 
 - name: ACM ASIACCS
-  id: acm-asiaccs-2027
+  id: acm-asiaccs-poster-2027
   description: ACM Asia Conference on Computer and Communications Security
   year: 2027
   link: "https://asiaccs2027.cityu.edu.mo/call-for-posters/index.html"
@@ -1366,6 +1366,7 @@
   start: "2027-07-12"
   end: "2027-07-16"
   place: "Macau, China"
+  parent: acm-asiaccs-2027
   comment: Has proceedings.
   tags: [PRACT, PS, EXPCFP]
 
@@ -1435,7 +1436,7 @@
   tags: [PRACT, PS]
 
 - name: NDSS
-  id: ndss-2027
+  id: ndss-poster-2027
   description: Network and Distributed System Security Symposium
   year: 2027
   link: "https://www.ndss-symposium.org/ndss2027/submissions/call-for-posters/"
@@ -1444,6 +1445,7 @@
   start: "2027-03-22"
   end: "2027-03-26"
   place: "Seoul, South Korea"
+  parent: ndss-2027
   tags: [PRACT, APPLIED, PS]
 
 - name: PoPETS
