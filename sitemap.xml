@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mpc-deadlines.github.io/</loc>
-    <lastmod>2026-12-19T10:56:23+00:00</lastmod>
+    <lastmod>2026-12-19T11:56:45+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -22,14 +22,14 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/acm-asiaccs-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/acm-asiaccs-2027/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/acm-asiaccs-2027/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/acm-asiaccs-poster-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/acm-ccs-2027-posters/</loc>
@@ -42,9 +42,9 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/acm-podc-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/acm-podc-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/acm-sigmod-pods-pods-2027/</loc>
@@ -97,9 +97,9 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/africacrypt-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/africacrypt-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/aisec-2026/</loc>
@@ -112,9 +112,9 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/apkc-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/apkc-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/arcticcrypt-2025/</loc>
@@ -167,9 +167,9 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/cpss-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/cpss-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/crypto-2027/</loc>
@@ -217,14 +217,19 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/ecmlpkdd-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/ecai-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/ecmlpkdd-industrial-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/ecmlpkdd-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mpc-deadlines.github.io/venue/ecmlpkdd-industrial-2027/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/enigma-at-usenix-security-2026/</loc>
@@ -232,9 +237,9 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/esorics-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/esorics-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/eurocrypt-2027/</loc>
@@ -302,11 +307,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/ias-winter-school-2026/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
     <loc>https://mpc-deadlines.github.io/venue/icdcn-2027/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
@@ -322,9 +322,9 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/icml-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/icml-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/ieee-cns-2027/</loc>
@@ -339,7 +339,7 @@
   <url>
     <loc>https://mpc-deadlines.github.io/venue/ieee-cybersecurity-award-for-practice-2026/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/ieee-euro-sp-2027-posters/</loc>
@@ -364,7 +364,7 @@
   <url>
     <loc>https://mpc-deadlines.github.io/venue/ieee-icdcs-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/ieee-infocom-2027/</loc>
@@ -372,9 +372,9 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/ieee-isit-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/ieee-isit-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/ieee-itw-2027/</loc>
@@ -422,9 +422,9 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/ijcai-ecai-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/ijcai-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/indocrypt-2026/</loc>
@@ -507,14 +507,14 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/ndss-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/ndss-2027/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/ndss-2027/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/ndss-poster-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/neurips-2026/</loc>
@@ -587,9 +587,9 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mpc-deadlines.github.io/venue/sac-2026/</loc>
+    <loc>https://mpc-deadlines.github.io/venue/sac-2027/</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mpc-deadlines.github.io/venue/safe-ai-2026/</loc>

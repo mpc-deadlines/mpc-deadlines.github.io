@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IJCAI 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ijcai-2027-abstract@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270105T115900Z
+DTEND:20270105T115900Z
+SUMMARY:IJCAI 2027 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2027-01-04 23:59 AoE (UTC−12)
+ \nInternational Joint Conference on Artificial Intelligence\nEvent: 7–13
+  Aug 2027 · Kyoto\, Japan\nCFP: https://2027.ijcai.org\nDetails: https://
+ mpc-deadlines.github.io/venue/ijcai-2027/
+URL:https://mpc-deadlines.github.io/venue/ijcai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270112T115900Z
+DTEND:20270112T115900Z
+SUMMARY:IJCAI 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-01-11 23:59 AoE (UTC−12)\nInt
+ ernational Joint Conference on Artificial Intelligence\nEvent: 7–13 Aug 
+ 2027 · Kyoto\, Japan\nCFP: https://2027.ijcai.org\nDetails: https://mpc-d
+ eadlines.github.io/venue/ijcai-2027/
+URL:https://mpc-deadlines.github.io/venue/ijcai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-rebuttal@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270403
+SUMMARY:IJCAI 2027 · Rebuttal window
+DESCRIPTION:Rebuttal window: 30 Mar – 2 Apr 2027\nInternational Joint Con
+ ference on Artificial Intelligence\nEvent: 7–13 Aug 2027 · Kyoto\, Japa
+ n\nCFP: https://2027.ijcai.org\nDetails: https://mpc-deadlines.github.io/v
+ enue/ijcai-2027/
+URL:https://mpc-deadlines.github.io/venue/ijcai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-early-reject@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:IJCAI 2027 · Early reject
+DESCRIPTION:Early reject: 25 Feb 2027\nInternational Joint Conference on Ar
+ tificial Intelligence\nEvent: 7–13 Aug 2027 · Kyoto\, Japan\nCFP: https
+ ://2027.ijcai.org\nDetails: https://mpc-deadlines.github.io/venue/ijcai-20
+ 27/
+URL:https://mpc-deadlines.github.io/venue/ijcai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:IJCAI 2027 · Notification
+DESCRIPTION:Notification: 21 Apr 2027\nInternational Joint Conference on Ar
+ tificial Intelligence\nEvent: 7–13 Aug 2027 · Kyoto\, Japan\nCFP: https
+ ://2027.ijcai.org\nDetails: https://mpc-deadlines.github.io/venue/ijcai-20
+ 27/
+URL:https://mpc-deadlines.github.io/venue/ijcai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270814
+SUMMARY:IJCAI 2027
+DESCRIPTION:IJCAI 2027 (International Joint Conference on Artificial Intell
+ igence)\nInternational Joint Conference on Artificial Intelligence\nEvent:
+  7–13 Aug 2027 · Kyoto\, Japan\nCFP: https://2027.ijcai.org\nDetails: h
+ ttps://mpc-deadlines.github.io/venue/ijcai-2027/
+LOCATION:Kyoto\, Japan
+URL:https://mpc-deadlines.github.io/venue/ijcai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NDSS 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ndss-poster-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270109T115900Z
+DTEND:20270109T115900Z
+SUMMARY:NDSS 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-01-08 23:59 AoE (UTC−12)\nNet
+ work and Distributed System Security Symposium\nEvent: 22–26 Mar 2027 ·
+  Seoul\, South Korea\nCFP: https://www.ndss-symposium.org/ndss2027/submiss
+ ions/call-for-posters/\nDetails: https://mpc-deadlines.github.io/venue/nds
+ s-poster-2027/
+URL:https://mpc-deadlines.github.io/venue/ndss-poster-2027/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndss-poster-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:NDSS 2027 · Notification
+DESCRIPTION:Notification: 25 Jan 2027\nNetwork and Distributed System Secur
+ ity Symposium\nEvent: 22–26 Mar 2027 · Seoul\, South Korea\nCFP: https:
+ //www.ndss-symposium.org/ndss2027/submissions/call-for-posters/\nDetails: 
+ https://mpc-deadlines.github.io/venue/ndss-poster-2027/
+URL:https://mpc-deadlines.github.io/venue/ndss-poster-2027/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndss-poster-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270327
+SUMMARY:NDSS 2027
+DESCRIPTION:NDSS 2027 (Network and Distributed System Security Symposium)\n
+ Network and Distributed System Security Symposium\nEvent: 22–26 Mar 2027
+  · Seoul\, South Korea\nCFP: https://www.ndss-symposium.org/ndss2027/subm
+ issions/call-for-posters/\nDetails: https://mpc-deadlines.github.io/venue/
+ ndss-poster-2027/
+LOCATION:Seoul\, South Korea
+URL:https://mpc-deadlines.github.io/venue/ndss-poster-2027/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

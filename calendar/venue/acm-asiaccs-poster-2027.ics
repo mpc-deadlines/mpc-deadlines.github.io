@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACM ASIACCS 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:acm-asiaccs-poster-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270208T115900Z
+DTEND:20270208T115900Z
+SUMMARY:ACM ASIACCS 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-02-07 23:59 AoE (UTC−12)\nACM
+  Asia Conference on Computer and Communications Security\nEvent: 12–16 J
+ ul 2027 · Macau\, China\nStatus: expected (CFP not yet published)\nCFP: h
+ ttps://asiaccs2027.cityu.edu.mo/call-for-posters/index.html\nDetails: http
+ s://mpc-deadlines.github.io/venue/acm-asiaccs-poster-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-asiaccs-poster-2027/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-asiaccs-poster-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:ACM ASIACCS 2027 · Notification
+DESCRIPTION:Notification: 7 Mar 2027\nACM Asia Conference on Computer and C
+ ommunications Security\nEvent: 12–16 Jul 2027 · Macau\, China\nStatus: 
+ expected (CFP not yet published)\nCFP: https://asiaccs2027.cityu.edu.mo/ca
+ ll-for-posters/index.html\nDetails: https://mpc-deadlines.github.io/venue/
+ acm-asiaccs-poster-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-asiaccs-poster-2027/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-asiaccs-poster-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270717
+SUMMARY:ACM ASIACCS 2027
+DESCRIPTION:ACM ASIACCS 2027 (ACM Asia Conference on Computer and Communica
+ tions Security)\nACM Asia Conference on Computer and Communications Securi
+ ty\nEvent: 12–16 Jul 2027 · Macau\, China\nStatus: expected (CFP not ye
+ t published)\nCFP: https://asiaccs2027.cityu.edu.mo/call-for-posters/index
+ .html\nDetails: https://mpc-deadlines.github.io/venue/acm-asiaccs-poster-2
+ 027/
+LOCATION:Macau\, China
+URL:https://mpc-deadlines.github.io/venue/acm-asiaccs-poster-2027/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

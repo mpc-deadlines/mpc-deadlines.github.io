@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ECMLPKDD 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ecmlpkdd-2027-abstract@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270306T115900Z
+DTEND:20270306T115900Z
+SUMMARY:ECMLPKDD 2027 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2027-03-05 23:59 AoE (UTC−12)
+ \nEuropean Conference on Machine Learning and Principles and Practice of K
+ nowledge Discovery in Databases\nEvent: 30 Aug – 3 Sep 2027 · Eindhoven
+ \, Netherlands\nStatus: expected (CFP not yet published)\nCFP: https://ecm
+ lpkdd.org/2027/\nDetails: https://mpc-deadlines.github.io/venue/ecmlpkdd-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/ecmlpkdd-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecmlpkdd-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270313T115900Z
+DTEND:20270313T115900Z
+SUMMARY:ECMLPKDD 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-03-12 23:59 AoE (UTC−12)\nEur
+ opean Conference on Machine Learning and Principles and Practice of Knowle
+ dge Discovery in Databases\nEvent: 30 Aug – 3 Sep 2027 · Eindhoven\, Ne
+ therlands\nStatus: expected (CFP not yet published)\nCFP: https://ecmlpkdd
+ .org/2027/\nDetails: https://mpc-deadlines.github.io/venue/ecmlpkdd-2027/
+URL:https://mpc-deadlines.github.io/venue/ecmlpkdd-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecmlpkdd-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:ECMLPKDD 2027 · Notification
+DESCRIPTION:Notification: 27 May 2027\nEuropean Conference on Machine Learn
+ ing and Principles and Practice of Knowledge Discovery in Databases\nEvent
+ : 30 Aug – 3 Sep 2027 · Eindhoven\, Netherlands\nStatus: expected (CFP 
+ not yet published)\nCFP: https://ecmlpkdd.org/2027/\nDetails: https://mpc-
+ deadlines.github.io/venue/ecmlpkdd-2027/
+URL:https://mpc-deadlines.github.io/venue/ecmlpkdd-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecmlpkdd-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270904
+SUMMARY:ECMLPKDD 2027
+DESCRIPTION:ECMLPKDD 2027 (European Conference on Machine Learning and Prin
+ ciples and Practice of Knowledge Discovery in Databases)\nEuropean Confere
+ nce on Machine Learning and Principles and Practice of Knowledge Discovery
+  in Databases\nEvent: 30 Aug – 3 Sep 2027 · Eindhoven\, Netherlands\nSt
+ atus: expected (CFP not yet published)\nCFP: https://ecmlpkdd.org/2027/\nD
+ etails: https://mpc-deadlines.github.io/venue/ecmlpkdd-2027/
+LOCATION:Eindhoven\, Netherlands
+URL:https://mpc-deadlines.github.io/venue/ecmlpkdd-2027/
+CATEGORIES:Conferences
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

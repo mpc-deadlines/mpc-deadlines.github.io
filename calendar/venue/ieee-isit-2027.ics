@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IEEE ISIT 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ieee-isit-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270111T115900Z
+DTEND:20270111T115900Z
+SUMMARY:IEEE ISIT 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-01-10 23:59 AoE (UTC−12)\nIEE
+ E International Symposium on Information Theory\nEvent: 27 Jun – 2 Jul 2
+ 027 · Sorrento\, Italy\nCFP: https://2027.ieee-isit.org\nDetails: https:/
+ /mpc-deadlines.github.io/venue/ieee-isit-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-isit-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-isit-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:IEEE ISIT 2027 · Notification
+DESCRIPTION:Notification: 27 Mar 2027\nIEEE International Symposium on Info
+ rmation Theory\nEvent: 27 Jun – 2 Jul 2027 · Sorrento\, Italy\nCFP: htt
+ ps://2027.ieee-isit.org\nDetails: https://mpc-deadlines.github.io/venue/ie
+ ee-isit-2027/
+URL:https://mpc-deadlines.github.io/venue/ieee-isit-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-isit-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270703
+SUMMARY:IEEE ISIT 2027
+DESCRIPTION:IEEE ISIT 2027 (IEEE International Symposium on Information The
+ ory)\nIEEE International Symposium on Information Theory\nEvent: 27 Jun 
+ – 2 Jul 2027 · Sorrento\, Italy\nCFP: https://2027.ieee-isit.org\nDetai
+ ls: https://mpc-deadlines.github.io/venue/ieee-isit-2027/
+LOCATION:Sorrento\, Italy
+URL:https://mpc-deadlines.github.io/venue/ieee-isit-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

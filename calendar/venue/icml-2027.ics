@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ICML 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:icml-2027-abstract@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270115T115900Z
+DTEND:20270115T115900Z
+SUMMARY:ICML 2027 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2027-01-14 23:59 AoE (UTC−12)
+ \nInternational Conference on Machine Learning\nEvent: 31 Jul – 6 Aug 20
+ 27 · Rio de Janeiro\, Brazil\nCFP: https://icml.cc/Conferences/2027\nDeta
+ ils: https://mpc-deadlines.github.io/venue/icml-2027/
+URL:https://mpc-deadlines.github.io/venue/icml-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icml-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270123T115900Z
+DTEND:20270123T115900Z
+SUMMARY:ICML 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-01-22 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Machine Learning\nEvent: 31 Jul – 6 Aug 2027 ·
+  Rio de Janeiro\, Brazil\nCFP: https://icml.cc/Conferences/2027\nDetails: 
+ https://mpc-deadlines.github.io/venue/icml-2027/
+URL:https://mpc-deadlines.github.io/venue/icml-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icml-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270807
+SUMMARY:ICML 2027
+DESCRIPTION:ICML 2027 (International Conference on Machine Learning)\nInter
+ national Conference on Machine Learning\nEvent: 31 Jul – 6 Aug 2027 · R
+ io de Janeiro\, Brazil\nCFP: https://icml.cc/Conferences/2027\nDetails: ht
+ tps://mpc-deadlines.github.io/venue/icml-2027/
+LOCATION:Rio de Janeiro\, Brazil
+URL:https://mpc-deadlines.github.io/venue/icml-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

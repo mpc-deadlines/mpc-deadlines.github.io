@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AfricaCrypt 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:africacrypt-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270116T115900Z
+DTEND:20270116T115900Z
+SUMMARY:AfricaCrypt 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-01-15 23:59 AoE (UTC−12)\nInt
+ ernational Conference on Cryptology\nEvent: 7–9 Jul 2027 · ABIDJAN\, C
+ ÔTE D'IVOIRE\nCFP: https://africacrypt2027.ci\nDetails: https://mpc-deadl
+ ines.github.io/venue/africacrypt-2027/
+URL:https://mpc-deadlines.github.io/venue/africacrypt-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:africacrypt-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:AfricaCrypt 2027 · Notification
+DESCRIPTION:Notification: 15 Apr 2027\nInternational Conference on Cryptolo
+ gy\nEvent: 7–9 Jul 2027 · ABIDJAN\, CÔTE D'IVOIRE\nCFP: https://africa
+ crypt2027.ci\nDetails: https://mpc-deadlines.github.io/venue/africacrypt-2
+ 027/
+URL:https://mpc-deadlines.github.io/venue/africacrypt-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:africacrypt-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+SUMMARY:AfricaCrypt 2027
+DESCRIPTION:AfricaCrypt 2027 (International Conference on Cryptology)\nInte
+ rnational Conference on Cryptology\nEvent: 7–9 Jul 2027 · ABIDJAN\, CÔ
+ TE D'IVOIRE\nCFP: https://africacrypt2027.ci\nDetails: https://mpc-deadlin
+ es.github.io/venue/africacrypt-2027/
+LOCATION:ABIDJAN\, CÔTE D'IVOIRE
+URL:https://mpc-deadlines.github.io/venue/africacrypt-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

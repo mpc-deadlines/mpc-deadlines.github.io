@@ -10,8 +10,8 @@ X-PUBLISHED-TTL:PT12H
 URL:https://mpc-deadlines.github.io/calendar/domain/industry.ics
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART:20260720T115900Z
 DTEND:20260720T115900Z
 SUMMARY:KDD (Applied Data Science Track) 2027 · Abstract deadline (round 1
@@ -28,8 +28,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART:20260727T115900Z
 DTEND:20260727T115900Z
 SUMMARY:KDD (Applied Data Science Track) 2027 · Paper deadline (round 1/2)
@@ -45,8 +45,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-rebuttal-r1@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20261014
 SUMMARY:KDD (Applied Data Science Track) 2027 · Rebuttal window (round 1/2
@@ -62,8 +62,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:KDD (Applied Data Science Track) 2027 · Notification (round 1/2)
@@ -78,8 +78,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART:20270119T115900Z
 DTEND:20270119T115900Z
 SUMMARY:KDD (Applied Data Science Track) 2027 · Abstract deadline (round 2
@@ -96,8 +96,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART:20270126T115900Z
 DTEND:20270126T115900Z
 SUMMARY:KDD (Applied Data Science Track) 2027 · Paper deadline (round 2/2)
@@ -113,8 +113,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-rebuttal-r2@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270405
 SUMMARY:KDD (Applied Data Science Track) 2027 · Rebuttal window (round 2/2
@@ -130,8 +130,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:KDD (Applied Data Science Track) 2027 · Notification (round 2/2)
@@ -146,8 +146,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270806
 SUMMARY:KDD (Applied Data Science Track) 2027
@@ -164,8 +164,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-industrial-track-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART:20270303T115900Z
 DTEND:20270303T115900Z
 SUMMARY:VLDB (Industrial Track) 2027 · Paper deadline
@@ -181,8 +181,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-industrial-track-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:VLDB (Industrial Track) 2027 · Notification
@@ -198,8 +198,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-industrial-track-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270828
 SUMMARY:VLDB (Industrial Track) 2027
@@ -215,61 +215,64 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ecmlpkdd-industrial-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
-DTSTART:20260427T115900Z
-DTEND:20260427T115900Z
-SUMMARY:ECMLPKDD (Industrial) 2026 · Paper deadline
-DESCRIPTION:Paper submission deadline: 2026-04-26 23:59 AoE (UTC−12)\nEur
+UID:ecmlpkdd-industrial-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270427T115900Z
+DTEND:20270427T115900Z
+SUMMARY:ECMLPKDD (Industrial) 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-04-26 23:59 AoE (UTC−12)\nEur
  opean Conference on Machine Learning and Principles and Practice of Knowle
- dge Discovery in Databases\nEvent: 7–11 Sep 2026 · Naples\, Italy\nCFP:
-  https://ecmlpkdd.org/2026/\nDetails: https://mpc-deadlines.github.io/venu
- e/ecmlpkdd-industrial-2026/
-URL:https://mpc-deadlines.github.io/venue/ecmlpkdd-industrial-2026/
+ dge Discovery in Databases\nEvent: 30 Aug – 3 Sep 2027 · Eindhoven\, Ne
+ therlands\nStatus: expected (CFP not yet published)\nCFP: https://ecmlpkdd
+ .org/2027/\nDetails: https://mpc-deadlines.github.io/venue/ecmlpkdd-indust
+ rial-2027/
+URL:https://mpc-deadlines.github.io/venue/ecmlpkdd-industrial-2027/
 CATEGORIES:Conferences
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ecmlpkdd-industrial-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
-DTSTART;VALUE=DATE:20260527
-DTEND;VALUE=DATE:20260528
-SUMMARY:ECMLPKDD (Industrial) 2026 · Notification
-DESCRIPTION:Notification: 27 May 2026\nEuropean Conference on Machine Learn
+UID:ecmlpkdd-industrial-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:ECMLPKDD (Industrial) 2027 · Notification
+DESCRIPTION:Notification: 27 May 2027\nEuropean Conference on Machine Learn
  ing and Principles and Practice of Knowledge Discovery in Databases\nEvent
- : 7–11 Sep 2026 · Naples\, Italy\nCFP: https://ecmlpkdd.org/2026/\nDeta
- ils: https://mpc-deadlines.github.io/venue/ecmlpkdd-industrial-2026/
-URL:https://mpc-deadlines.github.io/venue/ecmlpkdd-industrial-2026/
+ : 30 Aug – 3 Sep 2027 · Eindhoven\, Netherlands\nStatus: expected (CFP 
+ not yet published)\nCFP: https://ecmlpkdd.org/2027/\nDetails: https://mpc-
+ deadlines.github.io/venue/ecmlpkdd-industrial-2027/
+URL:https://mpc-deadlines.github.io/venue/ecmlpkdd-industrial-2027/
 CATEGORIES:Conferences
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ecmlpkdd-industrial-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
-DTSTART;VALUE=DATE:20260907
-DTEND;VALUE=DATE:20260912
-SUMMARY:ECMLPKDD (Industrial) 2026
-DESCRIPTION:ECMLPKDD (Industrial) 2026 (European Conference on Machine Lear
+UID:ecmlpkdd-industrial-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270904
+SUMMARY:ECMLPKDD (Industrial) 2027
+DESCRIPTION:ECMLPKDD (Industrial) 2027 (European Conference on Machine Lear
  ning and Principles and Practice of Knowledge Discovery in Databases)\nEur
  opean Conference on Machine Learning and Principles and Practice of Knowle
- dge Discovery in Databases\nEvent: 7–11 Sep 2026 · Naples\, Italy\nCFP:
-  https://ecmlpkdd.org/2026/\nDetails: https://mpc-deadlines.github.io/venu
- e/ecmlpkdd-industrial-2026/
-LOCATION:Naples\, Italy
-URL:https://mpc-deadlines.github.io/venue/ecmlpkdd-industrial-2026/
+ dge Discovery in Databases\nEvent: 30 Aug – 3 Sep 2027 · Eindhoven\, Ne
+ therlands\nStatus: expected (CFP not yet published)\nCFP: https://ecmlpkdd
+ .org/2027/\nDetails: https://mpc-deadlines.github.io/venue/ecmlpkdd-indust
+ rial-2027/
+LOCATION:Eindhoven\, Netherlands
+URL:https://mpc-deadlines.github.io/venue/ecmlpkdd-industrial-2027/
 CATEGORIES:Conferences
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isca-industry-track-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART:20261207T115900Z
 DTEND:20261207T115900Z
 SUMMARY:ISCA (Industry Track) 2027 · Abstract deadline
@@ -285,8 +288,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isca-industry-track-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART:20261214T115900Z
 DTEND:20261214T115900Z
 SUMMARY:ISCA (Industry Track) 2027 · Paper deadline
@@ -301,8 +304,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isca-industry-track-2027-rebuttal@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270227
 SUMMARY:ISCA (Industry Track) 2027 · Rebuttal window
@@ -317,8 +320,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isca-industry-track-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:ISCA (Industry Track) 2027 · Notification
@@ -333,8 +336,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:isca-industry-track-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270610
 SUMMARY:ISCA (Industry Track) 2027

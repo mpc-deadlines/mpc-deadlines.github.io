@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APKC 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:apkc-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270121T115900Z
+DTEND:20270121T115900Z
+SUMMARY:APKC 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-01-20 23:59 AoE (UTC−12)\nACM
+  ASIA Public-Key Cryptography Workshop\nEvent: 2 Jun 2027 · Macau\, China
+ \nStatus: expected (CFP not yet published)\nCFP: https://iseclab.ec.t.kana
+ zawa-u.ac.jp/en/APKC2026.html\nDetails: https://mpc-deadlines.github.io/ve
+ nue/apkc-2027/
+URL:https://mpc-deadlines.github.io/venue/apkc-2027/
+CATEGORIES:Workshops
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apkc-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:APKC 2027 · Notification
+DESCRIPTION:Notification: 30 Mar 2027\nACM ASIA Public-Key Cryptography Wor
+ kshop\nEvent: 2 Jun 2027 · Macau\, China\nStatus: expected (CFP not yet p
+ ublished)\nCFP: https://iseclab.ec.t.kanazawa-u.ac.jp/en/APKC2026.html\nDe
+ tails: https://mpc-deadlines.github.io/venue/apkc-2027/
+URL:https://mpc-deadlines.github.io/venue/apkc-2027/
+CATEGORIES:Workshops
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apkc-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:APKC 2027
+DESCRIPTION:APKC 2027 (ACM ASIA Public-Key Cryptography Workshop)\nACM ASIA
+  Public-Key Cryptography Workshop\nEvent: 2 Jun 2027 · Macau\, China\nSta
+ tus: expected (CFP not yet published)\nCFP: https://iseclab.ec.t.kanazawa-
+ u.ac.jp/en/APKC2026.html\nDetails: https://mpc-deadlines.github.io/venue/a
+ pkc-2027/
+LOCATION:Macau\, China
+URL:https://mpc-deadlines.github.io/venue/apkc-2027/
+CATEGORIES:Workshops
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

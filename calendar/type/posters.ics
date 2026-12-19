@@ -9,9 +9,113 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 URL:https://mpc-deadlines.github.io/calendar/type/posters.ics
 BEGIN:VEVENT
+UID:ndss-poster-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270109T115900Z
+DTEND:20270109T115900Z
+SUMMARY:NDSS 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-01-08 23:59 AoE (UTC−12)\nNet
+ work and Distributed System Security Symposium\nEvent: 22–26 Mar 2027 ·
+  Seoul\, South Korea\nCFP: https://www.ndss-symposium.org/ndss2027/submiss
+ ions/call-for-posters/\nDetails: https://mpc-deadlines.github.io/venue/nds
+ s-poster-2027/
+URL:https://mpc-deadlines.github.io/venue/ndss-poster-2027/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndss-poster-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:NDSS 2027 · Notification
+DESCRIPTION:Notification: 25 Jan 2027\nNetwork and Distributed System Secur
+ ity Symposium\nEvent: 22–26 Mar 2027 · Seoul\, South Korea\nCFP: https:
+ //www.ndss-symposium.org/ndss2027/submissions/call-for-posters/\nDetails: 
+ https://mpc-deadlines.github.io/venue/ndss-poster-2027/
+URL:https://mpc-deadlines.github.io/venue/ndss-poster-2027/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndss-poster-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270327
+SUMMARY:NDSS 2027
+DESCRIPTION:NDSS 2027 (Network and Distributed System Security Symposium)\n
+ Network and Distributed System Security Symposium\nEvent: 22–26 Mar 2027
+  · Seoul\, South Korea\nCFP: https://www.ndss-symposium.org/ndss2027/subm
+ issions/call-for-posters/\nDetails: https://mpc-deadlines.github.io/venue/
+ ndss-poster-2027/
+LOCATION:Seoul\, South Korea
+URL:https://mpc-deadlines.github.io/venue/ndss-poster-2027/
+CATEGORIES:Posters
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-asiaccs-poster-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270208T115900Z
+DTEND:20270208T115900Z
+SUMMARY:ACM ASIACCS 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-02-07 23:59 AoE (UTC−12)\nACM
+  Asia Conference on Computer and Communications Security\nEvent: 12–16 J
+ ul 2027 · Macau\, China\nStatus: expected (CFP not yet published)\nCFP: h
+ ttps://asiaccs2027.cityu.edu.mo/call-for-posters/index.html\nDetails: http
+ s://mpc-deadlines.github.io/venue/acm-asiaccs-poster-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-asiaccs-poster-2027/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-asiaccs-poster-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:ACM ASIACCS 2027 · Notification
+DESCRIPTION:Notification: 7 Mar 2027\nACM Asia Conference on Computer and C
+ ommunications Security\nEvent: 12–16 Jul 2027 · Macau\, China\nStatus: 
+ expected (CFP not yet published)\nCFP: https://asiaccs2027.cityu.edu.mo/ca
+ ll-for-posters/index.html\nDetails: https://mpc-deadlines.github.io/venue/
+ acm-asiaccs-poster-2027/
+URL:https://mpc-deadlines.github.io/venue/acm-asiaccs-poster-2027/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-asiaccs-poster-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270717
+SUMMARY:ACM ASIACCS 2027
+DESCRIPTION:ACM ASIACCS 2027 (ACM Asia Conference on Computer and Communica
+ tions Security)\nACM Asia Conference on Computer and Communications Securi
+ ty\nEvent: 12–16 Jul 2027 · Macau\, China\nStatus: expected (CFP not ye
+ t published)\nCFP: https://asiaccs2027.cityu.edu.mo/call-for-posters/index
+ .html\nDetails: https://mpc-deadlines.github.io/venue/acm-asiaccs-poster-2
+ 027/
+LOCATION:Macau\, China
+URL:https://mpc-deadlines.github.io/venue/acm-asiaccs-poster-2027/
+CATEGORIES:Posters
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ieee-sp-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART:20270321T115900Z
 DTEND:20270321T115900Z
 SUMMARY:IEEE S&P 2027 · Paper deadline
@@ -26,8 +130,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-euro-sp-2027-posters-paper@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART:20270501T115900Z
 DTEND:20270501T115900Z
 SUMMARY:IEEE Euro S&P 2027 · Paper deadline
@@ -43,8 +147,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-euro-sp-2027-posters-notification@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:IEEE Euro S&P 2027 · Notification
@@ -60,8 +164,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-euro-sp-2027-posters-event@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270705
 SUMMARY:IEEE Euro S&P 2027
@@ -78,8 +182,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-posters-paper@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART:20270724T115900Z
 DTEND:20270724T115900Z
 SUMMARY:ACM CCS 2027 · Paper deadline
@@ -95,8 +199,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-posters-notification@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:ACM CCS 2027 · Notification
@@ -112,8 +216,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-posters-event@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20271011
 DTEND;VALUE=DATE:20271016
 SUMMARY:ACM CCS 2027
@@ -129,110 +233,9 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ndss-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
-DTSTART:20260121T115900Z
-DTEND:20260121T115900Z
-SUMMARY:NDSS 2026 · Paper deadline
-DESCRIPTION:Paper submission deadline: 2026-01-20 23:59 AoE (UTC−12)\nNet
- work and Distributed System Security Symposium\nEvent: 23–27 Feb 2026 ·
-  San Diego\, CA\, USA\nCFP: https://www.ndss-symposium.org/ndss2026/submis
- sions/call-for-posters/\nDetails: https://mpc-deadlines.github.io/venue/nd
- ss-2026/
-URL:https://mpc-deadlines.github.io/venue/ndss-2026/
-CATEGORIES:Posters
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ndss-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
-DTSTART;VALUE=DATE:20260203
-DTEND;VALUE=DATE:20260204
-SUMMARY:NDSS 2026 · Notification
-DESCRIPTION:Notification: 3 Feb 2026\nNetwork and Distributed System Securi
- ty Symposium\nEvent: 23–27 Feb 2026 · San Diego\, CA\, USA\nCFP: https:
- //www.ndss-symposium.org/ndss2026/submissions/call-for-posters/\nDetails: 
- https://mpc-deadlines.github.io/venue/ndss-2026/
-URL:https://mpc-deadlines.github.io/venue/ndss-2026/
-CATEGORIES:Posters
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ndss-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
-DTSTART;VALUE=DATE:20260223
-DTEND;VALUE=DATE:20260228
-SUMMARY:NDSS 2026
-DESCRIPTION:NDSS 2026 (Network and Distributed System Security Symposium)\n
- Network and Distributed System Security Symposium\nEvent: 23–27 Feb 2026
-  · San Diego\, CA\, USA\nCFP: https://www.ndss-symposium.org/ndss2026/sub
- missions/call-for-posters/\nDetails: https://mpc-deadlines.github.io/venue
- /ndss-2026/
-LOCATION:San Diego\, CA\, USA
-URL:https://mpc-deadlines.github.io/venue/ndss-2026/
-CATEGORIES:Posters
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:acm-asiaccs-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
-DTSTART:20260208T115900Z
-DTEND:20260208T115900Z
-SUMMARY:ACM ASIACCS 2026 · Paper deadline
-DESCRIPTION:Paper submission deadline: 2026-02-07 23:59 AoE (UTC−12)\nACM
-  Asia Conference on Computer and Communications Security\nEvent: 1–6 Jun
-  2026 · Bangalore\, India\nCFP: https://asiaccs2026.cse.iitkgp.ac.in/\nDe
- tails: https://mpc-deadlines.github.io/venue/acm-asiaccs-2026/
-URL:https://mpc-deadlines.github.io/venue/acm-asiaccs-2026/
-CATEGORIES:Posters
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:acm-asiaccs-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
-DTSTART;VALUE=DATE:20260307
-DTEND;VALUE=DATE:20260308
-SUMMARY:ACM ASIACCS 2026 · Notification
-DESCRIPTION:Notification: 7 Mar 2026\nACM Asia Conference on Computer and C
- ommunications Security\nEvent: 1–6 Jun 2026 · Bangalore\, India\nCFP: h
- ttps://asiaccs2026.cse.iitkgp.ac.in/\nDetails: https://mpc-deadlines.githu
- b.io/venue/acm-asiaccs-2026/
-URL:https://mpc-deadlines.github.io/venue/acm-asiaccs-2026/
-CATEGORIES:Posters
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:acm-asiaccs-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
-DTSTART;VALUE=DATE:20260601
-DTEND;VALUE=DATE:20260607
-SUMMARY:ACM ASIACCS 2026
-DESCRIPTION:ACM ASIACCS 2026 (ACM Asia Conference on Computer and Communica
- tions Security)\nACM Asia Conference on Computer and Communications Securi
- ty\nEvent: 1–6 Jun 2026 · Bangalore\, India\nCFP: https://asiaccs2026.c
- se.iitkgp.ac.in/\nDetails: https://mpc-deadlines.github.io/venue/acm-asiac
- cs-2026/
-LOCATION:Bangalore\, India
-URL:https://mpc-deadlines.github.io/venue/acm-asiaccs-2026/
-CATEGORIES:Posters
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:popets-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART:20260711T115900Z
 DTEND:20260711T115900Z
 SUMMARY:PoPETS 2026 · Paper deadline
@@ -247,8 +250,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:popets-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20260720
 DTEND;VALUE=DATE:20260726
 SUMMARY:PoPETS 2026
@@ -264,8 +267,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ches-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART:20260802T115900Z
 DTEND:20260802T115900Z
 SUMMARY:CHES 2026 · Paper deadline
@@ -280,8 +283,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ches-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:CHES 2026 · Notification
@@ -296,8 +299,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ches-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261016
 SUMMARY:CHES 2026
@@ -313,8 +316,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acsac-2026-posters-paper@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART:20260920T115900Z
 DTEND:20260920T115900Z
 SUMMARY:ACSAC 2026 · Paper deadline
@@ -329,8 +332,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acsac-2026-posters-event@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261212
 SUMMARY:ACSAC 2026

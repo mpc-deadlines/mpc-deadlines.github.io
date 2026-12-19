@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ESORICS 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:esorics-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270109T115900Z
+DTEND:20270109T115900Z
+SUMMARY:ESORICS 2027 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2027-01-08 23:59 AoE (UTC−12)\nEur
+ opean Symposium on Research in Computer Security\nEvent: 13–17 Sep 2027 
+ · Vienna\, Austria\nCFP: https://www.esorics2027.org\nDetails: https://mp
+ c-deadlines.github.io/venue/esorics-2027/
+URL:https://mpc-deadlines.github.io/venue/esorics-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:ESORICS 2027 · Notification (round 1/2)
+DESCRIPTION:Notification: 10 Mar 2027\nEuropean Symposium on Research in Co
+ mputer Security\nEvent: 13–17 Sep 2027 · Vienna\, Austria\nCFP: https:/
+ /www.esorics2027.org\nDetails: https://mpc-deadlines.github.io/venue/esori
+ cs-2027/
+URL:https://mpc-deadlines.github.io/venue/esorics-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270421T115900Z
+DTEND:20270421T115900Z
+SUMMARY:ESORICS 2027 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2027-04-20 23:59 AoE (UTC−12)\nEur
+ opean Symposium on Research in Computer Security\nEvent: 13–17 Sep 2027 
+ · Vienna\, Austria\nCFP: https://www.esorics2027.org\nDetails: https://mp
+ c-deadlines.github.io/venue/esorics-2027/
+URL:https://mpc-deadlines.github.io/venue/esorics-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:ESORICS 2027 · Notification (round 2/2)
+DESCRIPTION:Notification: 12 Jun 2027\nEuropean Symposium on Research in Co
+ mputer Security\nEvent: 13–17 Sep 2027 · Vienna\, Austria\nCFP: https:/
+ /www.esorics2027.org\nDetails: https://mpc-deadlines.github.io/venue/esori
+ cs-2027/
+URL:https://mpc-deadlines.github.io/venue/esorics-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270918
+SUMMARY:ESORICS 2027
+DESCRIPTION:ESORICS 2027 (European Symposium on Research in Computer Securi
+ ty)\nEuropean Symposium on Research in Computer Security\nEvent: 13–17 S
+ ep 2027 · Vienna\, Austria\nCFP: https://www.esorics2027.org\nDetails: ht
+ tps://mpc-deadlines.github.io/venue/esorics-2027/
+LOCATION:Vienna\, Austria
+URL:https://mpc-deadlines.github.io/venue/esorics-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

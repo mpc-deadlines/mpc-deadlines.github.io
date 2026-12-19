@@ -9,12 +9,12 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ieee-icdcs-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
-DTSTART:20260108T115900Z
-DTEND:20260108T115900Z
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270107T115900Z
+DTEND:20270107T115900Z
 SUMMARY:IEEE ICDCS 2027 · Abstract deadline
-DESCRIPTION:Abstract registration deadline: 2026-01-07 23:59 AoE (UTC−12)
+DESCRIPTION:Abstract registration deadline: 2027-01-06 23:59 AoE (UTC−12)
  \nIEEE International Conference on Distributed Computing Systems\nEvent: 5
  –8 Jul 2027 · Melbourne\, Australia\nCFP: https://icdcs2027.icdcs.org\n
  Details: https://mpc-deadlines.github.io/venue/ieee-icdcs-2027/
@@ -25,12 +25,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-icdcs-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
-DTSTART:20260115T115900Z
-DTEND:20260115T115900Z
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270114T115900Z
+DTEND:20270114T115900Z
 SUMMARY:IEEE ICDCS 2027 · Paper deadline
-DESCRIPTION:Paper submission deadline: 2026-01-14 23:59 AoE (UTC−12)\nIEE
+DESCRIPTION:Paper submission deadline: 2027-01-13 23:59 AoE (UTC−12)\nIEE
  E International Conference on Distributed Computing Systems\nEvent: 5–8 
  Jul 2027 · Melbourne\, Australia\nCFP: https://icdcs2027.icdcs.org\nDetai
  ls: https://mpc-deadlines.github.io/venue/ieee-icdcs-2027/
@@ -41,15 +41,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-icdcs-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
-DTSTART;VALUE=DATE:20260402
-DTEND;VALUE=DATE:20260403
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
 SUMMARY:IEEE ICDCS 2027 · Notification
-DESCRIPTION:Notification: 2 Apr 2026\nIEEE International Conference on Dist
- ributed Computing Systems\nEvent: 5–8 Jul 2027 · Melbourne\, Australia\
- nCFP: https://icdcs2027.icdcs.org\nDetails: https://mpc-deadlines.github.i
- o/venue/ieee-icdcs-2027/
+DESCRIPTION:Notification: 18 Apr 2027\nIEEE International Conference on Dis
+ tributed Computing Systems\nEvent: 5–8 Jul 2027 · Melbourne\, Australia
+ \nCFP: https://icdcs2027.icdcs.org\nDetails: https://mpc-deadlines.github.
+ io/venue/ieee-icdcs-2027/
 URL:https://mpc-deadlines.github.io/venue/ieee-icdcs-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -57,8 +57,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-icdcs-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261219T105623Z
-SEQUENCE:29961296
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270709
 SUMMARY:IEEE ICDCS 2027

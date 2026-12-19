@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CPSS 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:cpss-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270221T115900Z
+DTEND:20270221T115900Z
+SUMMARY:CPSS 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-02-20 23:59 AoE (UTC−12)\nACM
+  Cyber-Physical System Security Workshop\nEvent: 13 Jul 2027 · Macau\, Ch
+ ina\nCFP: https://cpss-workshop.github.io/2027/\nDetails: https://mpc-dead
+ lines.github.io/venue/cpss-2027/
+URL:https://mpc-deadlines.github.io/venue/cpss-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cpss-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:CPSS 2027 · Notification
+DESCRIPTION:Notification: 20 Apr 2027\nACM Cyber-Physical System Security W
+ orkshop\nEvent: 13 Jul 2027 · Macau\, China\nCFP: https://cpss-workshop.g
+ ithub.io/2027/\nDetails: https://mpc-deadlines.github.io/venue/cpss-2027/
+URL:https://mpc-deadlines.github.io/venue/cpss-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cpss-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:CPSS 2027
+DESCRIPTION:CPSS 2027 (ACM Cyber-Physical System Security Workshop)\nACM Cy
+ ber-Physical System Security Workshop\nEvent: 13 Jul 2027 · Macau\, China
+ \nCFP: https://cpss-workshop.github.io/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/cpss-2027/
+LOCATION:Macau\, China
+URL:https://mpc-deadlines.github.io/venue/cpss-2027/
+CATEGORIES:Workshops
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

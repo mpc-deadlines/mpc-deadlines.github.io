@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SAC 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:sac-2027-paper-r1@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270209T115900Z
+DTEND:20270209T115900Z
+SUMMARY:SAC 2027 · Paper deadline (round 1/2)
+DESCRIPTION:Paper submission deadline: 2027-02-08 23:59 AoE (UTC−12)\nCon
+ ference on Selected Areas in Cryptography\nEvent: 23–27 Aug 2027 · Vict
+ oria\, British Columbia\nCFP: https://sacworkshop.org/SAC27/\nDetails: htt
+ ps://mpc-deadlines.github.io/venue/sac-2027/
+URL:https://mpc-deadlines.github.io/venue/sac-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sac-2027-notification-r1@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:SAC 2027 · Notification (round 1/2)
+DESCRIPTION:Notification: 24 Mar 2027\nConference on Selected Areas in Cryp
+ tography\nEvent: 23–27 Aug 2027 · Victoria\, British Columbia\nCFP: htt
+ ps://sacworkshop.org/SAC27/\nDetails: https://mpc-deadlines.github.io/venu
+ e/sac-2027/
+URL:https://mpc-deadlines.github.io/venue/sac-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sac-2027-paper-r2@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270518T115900Z
+DTEND:20270518T115900Z
+SUMMARY:SAC 2027 · Paper deadline (round 2/2)
+DESCRIPTION:Paper submission deadline: 2027-05-17 23:59 AoE (UTC−12)\nCon
+ ference on Selected Areas in Cryptography\nEvent: 23–27 Aug 2027 · Vict
+ oria\, British Columbia\nCFP: https://sacworkshop.org/SAC27/\nDetails: htt
+ ps://mpc-deadlines.github.io/venue/sac-2027/
+URL:https://mpc-deadlines.github.io/venue/sac-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sac-2027-notification-r2@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:SAC 2027 · Notification (round 2/2)
+DESCRIPTION:Notification: 30 Jun 2027\nConference on Selected Areas in Cryp
+ tography\nEvent: 23–27 Aug 2027 · Victoria\, British Columbia\nCFP: htt
+ ps://sacworkshop.org/SAC27/\nDetails: https://mpc-deadlines.github.io/venu
+ e/sac-2027/
+URL:https://mpc-deadlines.github.io/venue/sac-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sac-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270828
+SUMMARY:SAC 2027
+DESCRIPTION:SAC 2027 (Conference on Selected Areas in Cryptography)\nConfer
+ ence on Selected Areas in Cryptography\nEvent: 23–27 Aug 2027 · Victori
+ a\, British Columbia\nCFP: https://sacworkshop.org/SAC27/\nDetails: https:
+ //mpc-deadlines.github.io/venue/sac-2027/
+LOCATION:Victoria\, British Columbia
+URL:https://mpc-deadlines.github.io/venue/sac-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

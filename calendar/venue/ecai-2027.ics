@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ECAI 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ecai-2027-abstract@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270427T115900Z
+DTEND:20270427T115900Z
+SUMMARY:ECAI 2027 · Abstract deadline
+DESCRIPTION:Abstract registration deadline: 2027-04-26 23:59 AoE (UTC−12)
+ \nEuropean Conference on Artificial Intelligence\nEvent: 2–7 Oct 2027 ·
+  Athens\, Greece\nCFP: https://ecai2027.org\nDetails: https://mpc-deadline
+ s.github.io/venue/ecai-2027/
+URL:https://mpc-deadlines.github.io/venue/ecai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecai-2027-paper@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART:20270501T115900Z
+DTEND:20270501T115900Z
+SUMMARY:ECAI 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-04-30 23:59 AoE (UTC−12)\nEur
+ opean Conference on Artificial Intelligence\nEvent: 2–7 Oct 2027 · Athe
+ ns\, Greece\nCFP: https://ecai2027.org\nDetails: https://mpc-deadlines.git
+ hub.io/venue/ecai-2027/
+URL:https://mpc-deadlines.github.io/venue/ecai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecai-2027-rebuttal@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270701
+SUMMARY:ECAI 2027 · Rebuttal window
+DESCRIPTION:Rebuttal window: 26–30 Jun 2027\nEuropean Conference on Artif
+ icial Intelligence\nEvent: 2–7 Oct 2027 · Athens\, Greece\nCFP: https:/
+ /ecai2027.org\nDetails: https://mpc-deadlines.github.io/venue/ecai-2027/
+URL:https://mpc-deadlines.github.io/venue/ecai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecai-2027-early-reject@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:ECAI 2027 · Early reject
+DESCRIPTION:Early reject: 11 Jun 2027\nEuropean Conference on Artificial In
+ telligence\nEvent: 2–7 Oct 2027 · Athens\, Greece\nCFP: https://ecai202
+ 7.org\nDetails: https://mpc-deadlines.github.io/venue/ecai-2027/
+URL:https://mpc-deadlines.github.io/venue/ecai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecai-2027-notification@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:ECAI 2027 · Notification
+DESCRIPTION:Notification: 16 Jul 2027\nEuropean Conference on Artificial In
+ telligence\nEvent: 2–7 Oct 2027 · Athens\, Greece\nCFP: https://ecai202
+ 7.org\nDetails: https://mpc-deadlines.github.io/venue/ecai-2027/
+URL:https://mpc-deadlines.github.io/venue/ecai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecai-2027-event@mpc-deadlines.github.io
+DTSTAMP:20261219T115645Z
+SEQUENCE:29961356
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271008
+SUMMARY:ECAI 2027
+DESCRIPTION:ECAI 2027 (European Conference on Artificial Intelligence)\nEur
+ opean Conference on Artificial Intelligence\nEvent: 2–7 Oct 2027 · Athe
+ ns\, Greece\nCFP: https://ecai2027.org\nDetails: https://mpc-deadlines.git
+ hub.io/venue/ecai-2027/
+LOCATION:Athens\, Greece
+URL:https://mpc-deadlines.github.io/venue/ecai-2027/
+CATEGORIES:Conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
