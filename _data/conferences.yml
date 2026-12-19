@@ -805,15 +805,15 @@
   tags: [PRACT, APPLIED, CNF, COREO]
 
 - name: AfricaCrypt
-  id: africacrypt-2026
+  id: africacrypt-2027
   description: International Conference on Cryptology
-  year: 2026
-  link: "https://www.africacrypt2026.tn"
-  deadline: ["2026-03-01 23:59"]
-  notification: "2026-04-20"
-  start: "2026-07-08"
-  end: "2026-07-10"
-  place: "Hammamet, Tunisia"
+  year: 2027
+  link: "https://africacrypt2027.ci"
+  deadline: ["2027-01-15 23:59"]
+  notification: "2027-04-15"
+  start: "2027-07-07"
+  end: "2027-07-09"
+  place: "ABIDJAN, CÔTE D'IVOIRE"
   tags: [THEORY, PRACT, CNF, COREO]
 
 - name: ArcticCrypt
