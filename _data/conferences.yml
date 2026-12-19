@@ -700,6 +700,18 @@
 
 # CORE C
 
+- name: PST
+  id: pst-2027
+  description: International Conference on Privacy, Security, and Trust
+  year: 2027
+  link: "https://pstnet.ca/pst2027/"
+  deadline: ["2027-04-10 23:59"]
+  notification: "2027-06-07"
+  start: "2027-08-25"
+  end: "2027-08-27"
+  place: "United Kingdom"
+  tags: [PRACT, APPLIED, CNF, COREC]
+
 - name: SECRYPT
   id: secrypt-2026
   description: International Conference on Information Security and Cryptography
