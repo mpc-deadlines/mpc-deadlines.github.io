@@ -1509,15 +1509,15 @@
   tags: [CRS]
 
 - name: TPMPC
-  id: tpmpc-2026
+  id: tpmpc-2027
   description: Theory and Practice of Multi-Party Computation Workshop
-  year: 2026
-  link: "https://www.multipartycomputation.com/tpmpc-2026"
-  deadline: ["2026-03-02 23:59"]
-  notification: "2026-03-31"
-  start: "2026-05-18"
-  end: "2026-05-21"
-  place: "Aarhus, Denmark"
+  year: 2027
+  link: "https://www.multipartycomputation.com/tpmpc-2027"
+  deadline: ["2027-01-15 23:59"]
+  notification: "2027-02-12"
+  start: "2027-04-07"
+  end: "2027-04-09"
+  place: "Amsterdam"
   tags: [CRS]
 
 # Machine Learning and Data Science
