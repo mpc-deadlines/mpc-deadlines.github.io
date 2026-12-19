@@ -477,16 +477,16 @@
   tags: [PRACT, APPLIED, SOK, CNF, COREA]
 
 - name: IEEE ICDCS
-  id: ieee-icdcs-2026
+  id: ieee-icdcs-2027
   description: IEEE International Conference on Distributed Computing Systems
-  year: 2026
-  link: "https://icdcs2026.icdcs.org"
+  year: 2027
+  link: "https://icdcs2027.icdcs.org"
   abstract: ["2026-01-07 23:59"]
   deadline: ["2026-01-14 23:59"]
   notification: "2026-04-02"
-  start: "2026-07-22"
-  end: "2026-07-25"
-  place: South Korea
+  start: "2027-07-05"
+  end: "2027-07-08"
+  place: "Melbourne, Australia"
   tags: [THEORY, PRACT, CNF, COREA]
 
 - name: ITCS
@@ -1893,16 +1893,16 @@
   tags: [MISC]
 
 - name: PhD Symposium at The Web Conference
-  id: phd-symposium-at-the-web-conference-2026
+  id: phd-symposium-at-the-web-conference-2027
   description: The Web Conference (WWW)
-  year: 2026
-  link: "https://www2026.thewebconf.org/calls/phd-symposium.html"
-  deadline: ["2026-01-05 23:59"]
-  notification: "2026-02-03"
-  start: "2026-06-30"
-  end: "2026-06-30"
-  place: "Dubai, UAE"
-  comment: Has proceedings.
+  year: 2027
+  link: "https://www2027.thewebconf.org/phd-symposium/"
+  deadline: ["2027-01-06 23:59"]
+  notification: "2027-02-01"
+  start: "2027-05-10"
+  end: "2027-05-14"
+  place: "Dublin, Ireland"
+  comment: Included in companion proceedings.
   tags: [APPLIED, MISC]
 
 - name: PET-CON 2026.1
