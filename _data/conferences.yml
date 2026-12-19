@@ -593,16 +593,16 @@
   tags: [PRACT, APPLIED, SOK, CNF, COREB]
 
 - name: ARES
-  id: ares-2026
+  id: ares-2027
   description: "International Conference on Availability, Reliability and Security"
-  year: 2026
+  year: 2027
   link: "https://www.ares-conference.eu"
-  abstract: ["2026-03-02 23:59"]
-  deadline: ["2026-03-09 23:59"]
-  notification: "2026-05-13"
-  start: "2026-08-24"
-  end: "2026-08-27"
-  place: "Linköping, Sweden"
+  abstract: ["2027-03-04 23:59"]
+  deadline: ["2027-03-11 23:59"]
+  notification: "2027-05-13"
+  start: "2027-08-24"
+  end: "2027-08-27"
+  place: "Venice, Italy"
   comment: Short paper and SoKs.
   tags: [PRACT, SOK, CNF, COREB]
 
