@@ -1183,15 +1183,15 @@
   tags: [PRACT, APPLIED, WK, EXPCFP]
 
 - name: RWMPC
-  id: rwmpc-2026
+  id: rwmpc-2027
   description: Real World MPC
-  year: 2026
-  link: "https://www.mpcalliance.org/rwmpc-2026"
-  deadline: ["2026-01-31 23:59"]
-  notification: "2026-02-13"
-  start: "2026-03-07"
-  end: "2026-03-07"
-  place: "Taipei, Taiwan"
+  year: 2027
+  link: "https://www.mpcalliance.org/real-world-mpc-2027"
+  deadline: ["2027-02-01 23:59"]
+  notification: "2027-02-15"
+  start: "2027-04-08"
+  end: "2027-04-08"
+  place: "Seattle"
   conference: RWC
   tags: [PRACT, APPLIED, WK]
 
