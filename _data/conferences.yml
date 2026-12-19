@@ -958,18 +958,18 @@
   tags: [PRACT, PPML, SOK, WK]
 
 - name: APKC
-  id: apkc-2026
+  id: apkc-2027
   description: ACM ASIA Public-Key Cryptography Workshop
-  year: 2026
+  year: 2027
   link: "https://iseclab.ec.t.kanazawa-u.ac.jp/en/APKC2026.html"
-  deadline: ["2026-01-20 23:59"]
-  notification: "2026-03-30"
-  start: "2026-06-02"
-  end: "2026-06-02"
-  place: "Bangalore, India"
+  deadline: ["2027-01-20 23:59"]
+  notification: "2027-03-30"
+  start: "2027-06-02"
+  end: "2027-06-02"
+  place: "Macau, China"
   conference: ACM ASIACCS
   comment: Has proceedings.
-  tags: [THEORY, PRACT, WK]
+  tags: [THEORY, PRACT, WK, EXP]
 
 - name: CPSIoTSec
   id: cpsiotsec-2026
