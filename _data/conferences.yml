@@ -138,16 +138,16 @@
   tags: [PRACT, APPLIED, SOK, CNF, COREAS]
 
 - name: ACM PODC
-  id: acm-podc-2026
+  id: acm-podc-2027
   description: ACM Symposium on Principles of Distributed Computing
-  year: 2026
-  link: "https://www.podc.org/podc2026/"
-  abstract: ["2026-02-11 23:59"]
-  deadline: ["2026-02-16 23:59"]
-  notification: "2026-04-29"
-  start: "2026-06-06"
-  end: "2026-06-10"
-  place: "Egham, England"
+  year: 2027
+  link: "https://www.podc.org/podc2027/"
+  abstract: ["2027-02-02 23:59"]
+  deadline: ["2027-02-08 23:59"]
+  notification: "2027-04-29"
+  start: "2027-06-21"
+  end: "2027-06-25"
+  place: "Reykjavik, Iceland"
   comment: Includes Brief Announcements.
   tags: [THEORY, CNF, COREAS]
 
