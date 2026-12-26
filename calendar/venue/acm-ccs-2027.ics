@@ -9,152 +9,147 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:acm-ccs-2027-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261219T115645Z
-SEQUENCE:29961356
-DTSTART:20270108T115900Z
-DTEND:20270108T115900Z
+DTSTAMP:20261226T172330Z
+SEQUENCE:29971763
+DTSTART:20270112T115900Z
+DTEND:20270112T115900Z
 SUMMARY:ACM CCS 2027 · Abstract deadline (round 1/2)
-DESCRIPTION:Abstract registration deadline: 2027-01-07 23:59 AoE (UTC−12)
- \nACM Conference on Computer and Communications Security\nEvent: 15–19 N
- ov 2027 · Atlanta\, USA\nStatus: expected (CFP not yet published)\nCFP: h
- ttps://www.sigsac.org/ccs/CCS2027/\nDetails: https://mpc-deadlines.github.
- io/venue/acm-ccs-2027/
+DESCRIPTION:Abstract registration deadline: 2027-01-11 23:59 AoE (UTC−12)
+ \nACM Conference on Computer and Communications Security\nEvent: 11–15 O
+ ct 2027 · Atlanta\, USA\nCFP: https://www.sigsac.org/ccs/CCS2027/\nDetail
+ s: https://mpc-deadlines.github.io/venue/acm-ccs-2027/
 URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027/
 CATEGORIES:Conferences
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261219T115645Z
-SEQUENCE:29961356
-DTSTART:20270115T115900Z
-DTEND:20270115T115900Z
+DTSTAMP:20261226T172330Z
+SEQUENCE:29971763
+DTSTART:20270116T115900Z
+DTEND:20270116T115900Z
 SUMMARY:ACM CCS 2027 · Paper deadline (round 1/2)
-DESCRIPTION:Paper submission deadline: 2027-01-14 23:59 AoE (UTC−12)\nACM
-  Conference on Computer and Communications Security\nEvent: 15–19 Nov 20
- 27 · Atlanta\, USA\nStatus: expected (CFP not yet published)\nCFP: https:
- //www.sigsac.org/ccs/CCS2027/\nDetails: https://mpc-deadlines.github.io/ve
- nue/acm-ccs-2027/
+DESCRIPTION:Paper submission deadline: 2027-01-15 23:59 AoE (UTC−12)\nACM
+  Conference on Computer and Communications Security\nEvent: 11–15 Oct 20
+ 27 · Atlanta\, USA\nCFP: https://www.sigsac.org/ccs/CCS2027/\nDetails: ht
+ tps://mpc-deadlines.github.io/venue/acm-ccs-2027/
 URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027/
 CATEGORIES:Conferences
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-rebuttal-r1@mpc-deadlines.github.io
-DTSTAMP:20261219T115645Z
-SEQUENCE:29961356
-DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270321
+DTSTAMP:20261226T172330Z
+SEQUENCE:29971763
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270323
 SUMMARY:ACM CCS 2027 · Rebuttal window (round 1/2)
-DESCRIPTION:Rebuttal window: 17–20 Mar 2027\nACM Conference on Computer a
- nd Communications Security\nEvent: 15–19 Nov 2027 · Atlanta\, USA\nStat
- us: expected (CFP not yet published)\nCFP: https://www.sigsac.org/ccs/CCS2
- 027/\nDetails: https://mpc-deadlines.github.io/venue/acm-ccs-2027/
+DESCRIPTION:Rebuttal window: 15–22 Mar 2027\nACM Conference on Computer a
+ nd Communications Security\nEvent: 11–15 Oct 2027 · Atlanta\, USA\nCFP:
+  https://www.sigsac.org/ccs/CCS2027/\nDetails: https://mpc-deadlines.githu
+ b.io/venue/acm-ccs-2027/
 URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027/
 CATEGORIES:Conferences
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261219T115645Z
-SEQUENCE:29961356
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
+DTSTAMP:20261226T172330Z
+SEQUENCE:29971763
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
 SUMMARY:ACM CCS 2027 · Notification (round 1/2)
-DESCRIPTION:Notification: 9 Apr 2027\nACM Conference on Computer and Commun
- ications Security\nEvent: 15–19 Nov 2027 · Atlanta\, USA\nStatus: expec
- ted (CFP not yet published)\nCFP: https://www.sigsac.org/ccs/CCS2027/\nDet
- ails: https://mpc-deadlines.github.io/venue/acm-ccs-2027/
+DESCRIPTION:Notification: 14 Apr 2027\nACM Conference on Computer and Commu
+ nications Security\nEvent: 11–15 Oct 2027 · Atlanta\, USA\nCFP: https:/
+ /www.sigsac.org/ccs/CCS2027/\nDetails: https://mpc-deadlines.github.io/ven
+ ue/acm-ccs-2027/
 URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027/
 CATEGORIES:Conferences
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261219T115645Z
-SEQUENCE:29961356
-DTSTART:20270423T115900Z
-DTEND:20270423T115900Z
+DTSTAMP:20261226T172330Z
+SEQUENCE:29971763
+DTSTART:20270413T115900Z
+DTEND:20270413T115900Z
 SUMMARY:ACM CCS 2027 · Abstract deadline (round 2/2)
-DESCRIPTION:Abstract registration deadline: 2027-04-22 23:59 AoE (UTC−12)
- \nACM Conference on Computer and Communications Security\nEvent: 15–19 N
- ov 2027 · Atlanta\, USA\nStatus: expected (CFP not yet published)\nCFP: h
- ttps://www.sigsac.org/ccs/CCS2027/\nDetails: https://mpc-deadlines.github.
- io/venue/acm-ccs-2027/
+DESCRIPTION:Abstract registration deadline: 2027-04-12 23:59 AoE (UTC−12)
+ \nACM Conference on Computer and Communications Security\nEvent: 11–15 O
+ ct 2027 · Atlanta\, USA\nCFP: https://www.sigsac.org/ccs/CCS2027/\nDetail
+ s: https://mpc-deadlines.github.io/venue/acm-ccs-2027/
 URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027/
 CATEGORIES:Conferences
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261219T115645Z
-SEQUENCE:29961356
-DTSTART:20270430T115900Z
-DTEND:20270430T115900Z
+DTSTAMP:20261226T172330Z
+SEQUENCE:29971763
+DTSTART:20270420T115900Z
+DTEND:20270420T115900Z
 SUMMARY:ACM CCS 2027 · Paper deadline (round 2/2)
-DESCRIPTION:Paper submission deadline: 2027-04-29 23:59 AoE (UTC−12)\nACM
-  Conference on Computer and Communications Security\nEvent: 15–19 Nov 20
- 27 · Atlanta\, USA\nStatus: expected (CFP not yet published)\nCFP: https:
- //www.sigsac.org/ccs/CCS2027/\nDetails: https://mpc-deadlines.github.io/ve
- nue/acm-ccs-2027/
+DESCRIPTION:Paper submission deadline: 2027-04-19 23:59 AoE (UTC−12)\nACM
+  Conference on Computer and Communications Security\nEvent: 11–15 Oct 20
+ 27 · Atlanta\, USA\nCFP: https://www.sigsac.org/ccs/CCS2027/\nDetails: ht
+ tps://mpc-deadlines.github.io/venue/acm-ccs-2027/
 URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027/
 CATEGORIES:Conferences
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-rebuttal-r2@mpc-deadlines.github.io
-DTSTAMP:20261219T115645Z
-SEQUENCE:29961356
-DTSTART;VALUE=DATE:20270629
-DTEND;VALUE=DATE:20270702
+DTSTAMP:20261226T172330Z
+SEQUENCE:29971763
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270629
 SUMMARY:ACM CCS 2027 · Rebuttal window (round 2/2)
-DESCRIPTION:Rebuttal window: 29 Jun – 1 Jul 2027\nACM Conference on Compu
- ter and Communications Security\nEvent: 15–19 Nov 2027 · Atlanta\, USA\
- nStatus: expected (CFP not yet published)\nCFP: https://www.sigsac.org/ccs
- /CCS2027/\nDetails: https://mpc-deadlines.github.io/venue/acm-ccs-2027/
+DESCRIPTION:Rebuttal window: 21–28 Jun 2027\nACM Conference on Computer a
+ nd Communications Security\nEvent: 11–15 Oct 2027 · Atlanta\, USA\nCFP:
+  https://www.sigsac.org/ccs/CCS2027/\nDetails: https://mpc-deadlines.githu
+ b.io/venue/acm-ccs-2027/
 URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027/
 CATEGORIES:Conferences
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261219T115645Z
-SEQUENCE:29961356
-DTSTART;VALUE=DATE:20270717
-DTEND;VALUE=DATE:20270718
+DTSTAMP:20261226T172330Z
+SEQUENCE:29971763
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
 SUMMARY:ACM CCS 2027 · Notification (round 2/2)
-DESCRIPTION:Notification: 17 Jul 2027\nACM Conference on Computer and Commu
- nications Security\nEvent: 15–19 Nov 2027 · Atlanta\, USA\nStatus: expe
- cted (CFP not yet published)\nCFP: https://www.sigsac.org/ccs/CCS2027/\nDe
- tails: https://mpc-deadlines.github.io/venue/acm-ccs-2027/
+DESCRIPTION:Notification: 14 Jul 2027\nACM Conference on Computer and Commu
+ nications Security\nEvent: 11–15 Oct 2027 · Atlanta\, USA\nCFP: https:/
+ /www.sigsac.org/ccs/CCS2027/\nDetails: https://mpc-deadlines.github.io/ven
+ ue/acm-ccs-2027/
 URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027/
 CATEGORIES:Conferences
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261219T115645Z
-SEQUENCE:29961356
-DTSTART;VALUE=DATE:20271115
-DTEND;VALUE=DATE:20271120
+DTSTAMP:20261226T172330Z
+SEQUENCE:29971763
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271016
 SUMMARY:ACM CCS 2027
 DESCRIPTION:ACM CCS 2027 (ACM Conference on Computer and Communications Sec
- urity)\nACM Conference on Computer and Communications Security\nEvent: 15
- –19 Nov 2027 · Atlanta\, USA\nStatus: expected (CFP not yet published)\
- nCFP: https://www.sigsac.org/ccs/CCS2027/\nDetails: https://mpc-deadlines.
- github.io/venue/acm-ccs-2027/
+ urity)\nACM Conference on Computer and Communications Security\nEvent: 11
+ –15 Oct 2027 · Atlanta\, USA\nCFP: https://www.sigsac.org/ccs/CCS2027/\
+ nDetails: https://mpc-deadlines.github.io/venue/acm-ccs-2027/
 LOCATION:Atlanta\, USA
 URL:https://mpc-deadlines.github.io/venue/acm-ccs-2027/
 CATEGORIES:Conferences
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
