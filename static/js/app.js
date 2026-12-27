@@ -478,30 +478,30 @@ function renderTable(now, list) {
     const x = val(a), y = val(b);
     return (x < y ? -1 : x > y ? 1 : 0) * tableSort.dir || a.title.localeCompare(b.title);
   });
-  const th = (key, label) => {
+  const th = (key, label, cls = "") => {
     const s = tableSort.key === key ? (tableSort.dir > 0 ? "ascending" : "descending") : "none";
-    return `<th scope="col" aria-sort="${s}"><button type="button" data-key="${key}">${label}</button></th>`;
+    return `<th scope="col" class="${cls}" aria-sort="${s}"><button type="button" data-key="${key}">${label}</button></th>`;
   };
   const esc = escapeHTML;
   const body = rows.map((v) => {
     const st = v._st;
     const t = st.nx ? st.nx.t : lastPaper(v);
     const d = t ? new Date(t.utc) : null;
-    const next = v.rolling ? "Rolling" : d ? `${fmt("day").format(d)} ${fmtTime(d)}${st.nx && st.nx.kind === "abstract" ? " · abstract" : ""}` : "—";
+    const next = v.rolling ? "Rolling" : d ? `${fmt("day").format(d)} <span class="t-time">${esc(fmtTime(d))}${st.nx && st.nx.kind === "abstract" ? "<span class=\"t-abs\">Abstract</span>" : ""}</span>` : "—";
     const left = st.nx ? countdown(st.left) : st.s === "closed" ? "Closed" : "—";
     return `<tr class="${st.s === "closed" ? "t-closed" : ""}" data-id="${v.id}">
-      <td><input type="checkbox" class="js-select" value="${v.id}" ${selected.has(v.id) ? "checked" : ""} aria-label="Select ${esc(v.title)}"></td>
-      <td class="t-venue"><a href="#${v.id}" class="js-jump">${esc(v.title)}</a><span class="t-sub">${esc(v.description)}</span><a class="t-details" href="${BASE}/venue/${v.id}/">Details<span class="sr-only"> for ${esc(v.title)}</span></a></td>
-      <td><span class="b b-type">${esc(v.type.short)}</span></td>
-      <td class="t-mono">${v.core ? esc(v.core.short) : "—"}</td>
-      <td class="t-mono">${esc(next)}</td>
+      <td class="t-sel"><input type="checkbox" class="js-select" value="${v.id}" ${selected.has(v.id) ? "checked" : ""} aria-label="Select ${esc(v.title)}"></td>
+      <td class="t-venue"><a href="#${v.id}" class="js-jump">${esc(v.title)}</a><span class="t-sub" title="${esc(v.description)}">${esc(v.description)}</span><span class="t-mini">${esc(v.type.short)}${v.core ? ` · CORE ${esc(v.core.short)}` : ""}</span><a class="t-details" href="${BASE}/venue/${v.id}/">Details<span class="sr-only"> for ${esc(v.title)}</span></a></td>
+      <td class="t-rank"><span class="b b-type">${esc(v.type.short)}</span></td>
+      <td class="t-mono t-rank">${v.core ? esc(v.core.short) : "—"}</td>
+      <td class="t-mono">${next}</td>
       <td class="t-mono" data-count="${v.id}">${left}</td>
-      <td class="t-mono">${v.event ? esc(v.event.label) : esc(v.event_text || "—")}</td>
-      <td>${v.place ? esc(v.place) : "—"}</td>
+      <td class="t-mono t-ev">${v.event ? esc(v.event.label) : esc(v.event_text || "—")}</td>
+      <td class="t-loc">${v.place ? esc(v.place) : "—"}</td>
     </tr>`;
   }).join("");
   host.innerHTML = `<h2 class="sr-only">Venues table</h2><div class="tbl-wrap"><table class="tbl"><caption class="sr-only">Venues, ${rows.length} rows. Column headers sort.</caption>
-    <thead><tr><th scope="col"><span class="sr-only">Select</span></th>${th("venue", "Venue")}<th scope="col">Type</th>${th("core", "CORE")}${th("next", "Next deadline")}<th scope="col">Left</th>${th("event", "Event")}<th scope="col">Location</th></tr></thead>
+    <thead><tr><th scope="col" class="t-sel"><span class="sr-only">Select</span></th>${th("venue", "Venue")}<th scope="col" class="t-rank">Type</th>${th("core", "CORE", "t-rank")}${th("next", "Next deadline")}<th scope="col">Left</th>${th("event", "Event", "t-ev")}<th scope="col" class="t-loc">Location</th></tr></thead>
     <tbody>${body || `<tr><td colspan="8">No venues match.</td></tr>`}</tbody></table></div>`;
 }
 
@@ -969,6 +969,28 @@ function sharePopover(trigger) {
   showPop(trigger, el);
 }
 
+/* "More" menu on phone cards: share, edit and selecting for export. */
+function morePopover(trigger) {
+  const id = trigger.dataset.id;
+  const edit = $(".js-edit", els.get(id));
+  const item = (k, ic, label) => `<button role="menuitem" type="button" class="pop-item" data-k="${k}" tabindex="-1"><svg class="ic" aria-hidden="true"><use href="#${ic}"/></svg>${label}</button>`;
+  const el = document.createElement("div");
+  el.className = "pop";
+  el.setAttribute("role", "menu");
+  el.setAttribute("aria-label", `More for ${byId.get(id)?.title || id}`);
+  el.innerHTML = item("share", "i-share", "Share") +
+    `<a role="menuitem" class="pop-item" data-k="edit" href="${escapeHTML(edit.href)}" target="_blank" rel="noopener" tabindex="-1"><svg class="ic" aria-hidden="true"><use href="#i-edit"/></svg>Suggest an edit</a>` +
+    ($("#bulkbar") ? item("select", "i-check", selected.has(id) ? "Deselect" : "Select for calendar export") : "");
+  el.addEventListener("click", (e) => {
+    const k = e.target.closest("[data-k]")?.dataset.k;
+    if (!k) return;
+    closePop(k !== "edit");
+    if (k === "share") sharePopover(trigger);
+    if (k === "select") setSelected(id, !selected.has(id));
+  });
+  showPop(trigger, el);
+}
+
 /* ---------------------------------------------------------------- dialogs */
 function initSubscribe() {
   const dlg = $("#subscribe");
@@ -1135,6 +1157,11 @@ function bind() {
     if (sh) {
       if (openPop && openPop.trigger === sh) { closePop(); return; }
       sharePopover(sh); return;
+    }
+    const more = e.target.closest(".js-more");
+    if (more) {
+      if (openPop && openPop.trigger === more) closePop(); else morePopover(more);
+      return;
     }
     const star = e.target.closest(".js-star");
     if (star) {

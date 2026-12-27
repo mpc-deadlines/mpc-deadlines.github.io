@@ -86,6 +86,14 @@
 
   <footer class="footer">
     <div class="footer-in">
+      {%- comment %} Phones only: the home page shows these in its intro on wider screens. {% endcomment %}
+      <div class="footer-more">
+        <p>To add/update a conference, <a target="_blank" rel="noopener" href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}">send in a pull request</a>, <a target="_blank" rel="noopener" href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}/issues/new/choose">open an issue</a> or ask on <a target="_blank" rel="noopener" href="{{ site.telegram_url }}">Telegram</a>.</p>
+        <p class="footer-social">
+          <a class="btn" href="https://x.com/intent/post?text={{ site.description | url_encode }}&url={{ site.url | url_encode }}&via={{ site.twitter_username }}" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-xlogo"/></svg>Tweet</a>
+          <a class="btn" href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>Star on GitHub</a>
+        </p>
+      </div>
       <p>Maintained by <a href="{{ site.maintainer_url }}">{{ site.author }}</a>. Based on <a href="{{ site.sec_deadlines }}">sec-deadlines</a>.</p>
       <p class="footer-links">
         <a href="https://github.com/{{ site.github_username }}/{{ site.github_repo }}">Source on GitHub</a>
