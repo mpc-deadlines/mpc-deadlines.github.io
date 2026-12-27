@@ -178,6 +178,7 @@ function readURL() {
   state.starred = p.get("starred") === "1";
   state.past = p.get("past") === "hide" ? "hide" : "show";
   state.sort = p.get("sort") === "event" ? "event" : "deadline";
+  tableSort = tableSortFor(state.sort);
   state.view = ["table", "timeline"].includes(p.get("view")) ? p.get("view") : "list";
   const tz = p.get("tz");
   if (tz && (tz === "local" || tz === "AoE" || tz === "UTC" || validTz(tz))) { tzMode = tz; fmtCache.clear(); syncTzSelect(); }
@@ -217,7 +218,10 @@ function syncForm() {
   $$("input[data-tag]", f).forEach((i) => { i.checked = state[i.name].has(i.value); });
   f.within.checked = state.within; f.open.checked = state.open; f.abstract.checked = state.abstract;
   f.starred.checked = state.starred; f.past.checked = state.past === "hide";
-  $$(".sort-btn").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.sort === state.sort)));
+  // The table can also sort by venue or CORE from its headers; then neither button is on.
+  const sort = state.view === "table" ? { next: "deadline", event: "event" }[tableSort.key] : state.sort;
+  $$(".sort-btn").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.sort === sort)));
+  $("#sort-seg").hidden = state.view === "timeline"; // always in date order
   $$(".view-btn").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === state.view)));
 }
 
@@ -254,7 +258,7 @@ function sortKeyEvent(v) {
 function cmp(a, b) {
   const ka = state.sort === "event" ? sortKeyEvent(a) : sortKeyDeadline(a);
   const kb = state.sort === "event" ? sortKeyEvent(b) : sortKeyDeadline(b);
-  return ka[0] - kb[0] || ka[1] - kb[1] || a.title.localeCompare(b.title);
+  return ka[0] - kb[0] || ka[1] - kb[1] || a.title.localeCompare(b.title) || a.id.localeCompare(b.id);
 }
 
 /* -------------------------------------------------------- render: entries */
@@ -464,19 +468,20 @@ function applyList(now, list) {
 }
 
 /* ------------------------------------------------------------ table view */
-let tableSort = { key: "next", dir: 1 };
+const tableSortFor = (sort) => ({ key: sort === "event" ? "event" : "next", dir: 1 });
+let tableSort = tableSortFor("deadline");
 function renderTable(now, list) {
   const host = $("#view-table");
   const rows = list.filter((v) => v._show);
   const val = {
     venue: (v) => v.title.toLowerCase(),
     next: (v) => sortKeyDeadline(v)[0] * 1e15 + sortKeyDeadline(v)[1],
-    event: (v) => (v.event ? Date.parse(v.event.start) : Infinity),
+    event: (v) => sortKeyEvent(v)[0] * 1e15 + Math.min(sortKeyEvent(v)[1], 9e14), // closed venues last, as in the list
     core: (v) => ["COREAS", "COREA", "COREB", "COREC", "COREN", "COREU", "COREO"].indexOf(v.core ? v.core.tag : "COREO"),
   }[tableSort.key];
   rows.sort((a, b) => {
     const x = val(a), y = val(b);
-    return (x < y ? -1 : x > y ? 1 : 0) * tableSort.dir || a.title.localeCompare(b.title);
+    return (x < y ? -1 : x > y ? 1 : 0) * tableSort.dir || a.title.localeCompare(b.title) || a.id.localeCompare(b.id);
   });
   const th = (key, label, cls = "") => {
     const s = tableSort.key === key ? (tableSort.dir > 0 ? "ascending" : "descending") : "none";
@@ -491,7 +496,7 @@ function renderTable(now, list) {
     const left = st.nx ? countdown(st.left) : st.s === "closed" ? "Closed" : "—";
     return `<tr class="${st.s === "closed" ? "t-closed" : ""}" data-id="${v.id}">
       <td class="t-sel"><input type="checkbox" class="js-select" value="${v.id}" ${selected.has(v.id) ? "checked" : ""} aria-label="Select ${esc(v.title)}"></td>
-      <td class="t-venue"><a href="#${v.id}" class="js-jump">${esc(v.title)}</a><span class="t-sub" title="${esc(v.description)}">${esc(v.description)}</span><span class="t-mini">${esc(v.type.short)}${v.core ? ` · CORE ${esc(v.core.short)}` : ""}</span><a class="t-details" href="${BASE}/venue/${v.id}/">Details<span class="sr-only"> for ${esc(v.title)}</span></a></td>
+      <td class="t-venue"><a href="#${v.id}" class="js-jump">${esc(v.title)}</a><span class="t-sub" title="${esc(v.description)}">${esc(v.description)}</span><span class="t-mini">${esc(v.type.short)}${v.core ? ` · CORE ${esc(v.core.short)}` : ""}</span>${tableSort.key === "event" ? `<span class="t-when">${esc(v.event ? v.event.label : v.event_text || "No event date")}</span>` : ""}<a class="t-details" href="${BASE}/venue/${v.id}/">Details<span class="sr-only"> for ${esc(v.title)}</span></a></td>
       <td class="t-rank"><span class="b b-type">${esc(v.type.short)}</span></td>
       <td class="t-mono t-rank">${v.core ? esc(v.core.short) : "—"}</td>
       <td class="t-mono">${next}</td>
@@ -1123,7 +1128,7 @@ function bind() {
     $("#empty-clear")?.addEventListener("click", () => clearFilters());
     $("#export-starred")?.addEventListener("click", (e) => { e.currentTarget.dataset.scope = "starred"; calPopover(e.currentTarget); });
   }
-  $$(".sort-btn").forEach((b) => b.addEventListener("click", () => { state.sort = b.dataset.sort; syncForm(); applyAll(); }));
+  $$(".sort-btn").forEach((b) => b.addEventListener("click", () => { state.sort = b.dataset.sort; tableSort = tableSortFor(state.sort); syncForm(); applyAll(); }));
   $$(".view-btn").forEach((b) => b.addEventListener("click", () => { state.view = b.dataset.view; syncForm(); applyAll(); }));
   $("#active")?.addEventListener("click", (e) => {
     const b = e.target.closest("button");
@@ -1143,7 +1148,9 @@ function bind() {
     if (!b) return;
     const key = b.dataset.key;
     tableSort = { key, dir: tableSort.key === key ? -tableSort.dir : 1 };
-    renderTable(Date.now(), venues);
+    if (key === "next" || key === "event") state.sort = key === "event" ? "event" : "deadline";
+    syncForm();
+    applyAll();
     $(`#view-table th button[data-key="${key}"]`)?.focus();
   });
 
