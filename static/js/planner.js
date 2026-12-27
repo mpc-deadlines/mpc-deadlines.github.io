@@ -41,6 +41,13 @@ export function roundOpen(r) {
   return t ? { t, kind: r.abstract ? "abstract" : "paper", at: cutoff(t) } : null;
 }
 
+// What is due next in a round: once the abstract deadline passes, that is the paper.
+export function nextStep(r, now = Date.now()) {
+  const o = roundOpen(r);
+  if (o && o.kind === "abstract" && o.at <= now && r.paper && cutoff(r.paper) > now) return { t: r.paper, kind: "paper", at: cutoff(r.paper) };
+  return o;
+}
+
 function shiftISO(iso, k) {
   const d = new Date(iso);
   d.setUTCFullYear(d.getUTCFullYear() + k);
@@ -297,7 +304,7 @@ function stepsHTML(level, path, ctx) {
 function chainHTML(path, ns) {
   const items = [];
   path.forEach((p, i) => {
-    const o = roundOpen(p.r);
+    const o = nextStep(p.r);
     const est = p.v.estimatedFrom ? ` <span class="b b-status">Estimated</span>` : "";
     if (o) items.push(`<li data-k="submit"><time class="pl-chain-d" datetime="${new Date(o.at).toISOString()}">${esc(fmtDay(o.at))}</time><span>Submit to <a href="${venueHref(p.v)}">${esc(title(p.v))}</a> (${KIND[o.kind].toLowerCase()}${p.v.rounds.length > 1 ? `, round ${p.r.n}` : ""})${est}</span></li>`);
     const next = path[i + 1];
@@ -385,7 +392,7 @@ export function sharedAfter(a, b) {
 function glanceHTML(a, b, ns) {
   const cell = (s, f) => `<td>${f(s)}</td>`;
   const dash = `<span class="pl-none">None</span>`;
-  const sub = (s) => { const o = roundOpen(s.r); return o ? `<time datetime="${new Date(o.at).toISOString()}">${esc(fmtDay(o.at))}</time> <span class="pl-cmp-k">${KIND[o.kind].toLowerCase()}</span>` : dash; };
+  const sub = (s) => { const o = nextStep(s.r); return o ? `<time datetime="${new Date(o.at).toISOString()}">${esc(fmtDay(o.at))}</time> <span class="pl-cmp-k">${KIND[o.kind].toLowerCase()}</span>` : dash; };
   const dec = (key) => (s) => { const d = s.decisions.find((x) => x.key === key); return d ? `<time datetime="${d.date}">${esc(fmtDate(d.date))}</time>` : dash; };
   const count = (key) => (s) => {
     const d = s.decisions.find((x) => x.key === key);
@@ -463,7 +470,7 @@ async function main() {
 
   // Venue choices: deadline ahead, then under review (notification ahead).
   const t0 = now();
-  const nextOpen = (v) => Math.min(...v.rounds.map((r) => (r.paper && cutoff(r.paper) > t0 ? roundOpen(r).at : Infinity)));
+  const nextOpen = (v) => Math.min(...v.rounds.map((r) => (r.paper && cutoff(r.paper) > t0 ? nextStep(r, t0).at : Infinity)));
   const nextNote = (v) => Math.min(...v.rounds.map((r) => (r.notification?.date && endOfDay(r.notification.date) > t0 ? endOfDay(r.notification.date) : Infinity)));
   const ahead = venues.filter((v) => !v.rolling && nextOpen(v) < Infinity).sort((a, b) => nextOpen(a) - nextOpen(b));
   const review = venues.filter((v) => !v.rolling && nextOpen(v) === Infinity && nextNote(v) < Infinity).sort((a, b) => nextNote(a) - nextNote(b));
@@ -502,7 +509,10 @@ async function main() {
     const rounds = v.rounds.filter((r) => plannable(r, t));
     const list = rounds.length ? rounds : v.rounds;
     rsel.innerHTML = list.map((r) => `<option value="${r.n}">Round ${r.n}${r.paper ? ` · paper ${esc(shortDate(r.paper.date))}` : ""}</option>`).join("");
+    // Start on the round the venue list names: the next one still open.
+    const open = rounds.filter((r) => r.paper && cutoff(r.paper) > t).sort((a, b) => nextStep(a, t).at - nextStep(b, t).at)[0];
     if (keep && list.some((r) => String(r.n) === keep)) rsel.value = keep;
+    else if (open) rsel.value = String(open.n);
     rwrap.hidden = false;
   };
   fillRounds(p.get("r"));

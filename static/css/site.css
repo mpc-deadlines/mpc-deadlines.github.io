@@ -341,13 +341,14 @@ details[open] > summary + * { animation: reveal var(--t-med) var(--ease); }
 .tbl .t-venue .t-details { display: inline-block; margin-top: 2px; font-size: 12px; font-weight: 500; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }
 .tbl .t-venue .t-details:hover { text-decoration-color: currentColor; }
 .tbl .t-time, .tbl .t-abs { display: block; color: var(--ink-3); }
-.tbl .t-mini { display: none; font: 400 11.5px var(--mono); color: var(--ink-3); }
+.tbl .t-mini, .tbl .t-when { display: none; font: 400 11.5px var(--mono); color: var(--ink-3); }
 /* Columns follow the room there is; type and rank move under the venue name. */
 #view-table { container-type: inline-size; }
 @container (max-width: 880px) { .tbl .t-rank { display: none; } .tbl .t-mini { display: block; } }
 @container (max-width: 720px) { .tbl .t-loc { display: none; } }
 @container (max-width: 560px) {
   .tbl .t-ev, .tbl .t-sub { display: none; }
+  .tbl .t-when { display: block; color: var(--ink-2); } /* sorted by event date: show it, since its column is hidden */
   .tbl .t-venue { min-width: 0; }
   .tbl thead th { white-space: normal; }
   .tbl th, .tbl td { padding: 9px 8px; }
@@ -628,6 +629,7 @@ body.has-bulk .toast-region { bottom: calc(40px + var(--bulk-h, 52px)); }
   .results { min-height: 100vh; } /* a short result list can still scroll up under the pinned search */
   .toolbar { grid-template-columns: 1fr; }
   .toolbar-ctrls { justify-content: flex-start; }
+  .seg-view { margin-left: auto; } /* stays put when the timeline hides Sort */
 
   /* Finger-sized targets; fields under 16px make iOS zoom the page. */
   .btn, .btn-sm, .topbar .tz { min-height: 40px; }
@@ -666,6 +668,7 @@ body.has-bulk .toast-region { bottom: calc(40px + var(--bulk-h, 52px)); }
   body.search-away.has-bulk .toast-region { bottom: calc(88px + var(--bulk-h, 52px) + env(safe-area-inset-bottom)); }
   body:has(.fab) .footer-in { padding-bottom: calc(84px + env(safe-area-inset-bottom)); } /* links stay clear of the button */
 }
+@media (max-width: 361px) { .seg-view { margin-left: 0; } } /* on its own row here */
 @media (max-width: 640px) {
   body { font-size: 15px; }
   .topbar-in { padding: 8px 12px; gap: 8px; }
