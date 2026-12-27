@@ -617,10 +617,17 @@ function renderSummary() {
     clearTimeout(announceT);
     announceT = setTimeout(() => { $("#status-live").textContent = $("#summary-text").textContent; }, 700);
   }
-  const rc = $("#rail-count");
-  if (rc) rc.textContent = filtered ? `${activeCount()} active` : "";
+  const nf = activeCount() - (state.q ? 1 : 0);
+  setBadge($("#rail-count"), nf);
+  setBadge($("#fab-n"), activeCount());
+  $("#sheet-clear").disabled = nf === 0;
+  $("#sheet-show").textContent = up ? `Show ${up} open venue${up === 1 ? "" : "s"}` : arch && state.past !== "hide" ? `Show ${arch} past venue${arch === 1 ? "" : "s"}` : "No venues match";
   const bf = $("#bulk-filtered");
   if (bf) bf.textContent = `(${venues.filter((v) => v._show).length})`;
+}
+function setBadge(el, n) {
+  el.hidden = n === 0;
+  el.innerHTML = `${n}<span class="sr-only"> active</span>`;
 }
 function activeCount() {
   return GROUPS.reduce((n, g) => n + state[g].size, 0) + (state.q ? 1 : 0) +
@@ -643,11 +650,74 @@ function renderActive() {
   ).join("") + (chips.length > 1 ? `<li><button type="button" data-k="all">Clear all</button></li>` : "");
 }
 
-function clearFilters() {
-  state.q = ""; for (const g of GROUPS) state[g].clear();
+function clearFilters({ keepQuery = false } = {}) {
+  if (!keepQuery) state.q = "";
+  for (const g of GROUPS) state[g].clear();
   state.within = state.open = state.abstract = state.starred = false; state.past = "show";
   syncForm();
   applyAll();
+}
+
+/* ----------------------------------------- phone search and filter sheet
+   Up to 900px wide the search row sits above the results. Typing, or the
+   floating button once the row has scrolled away, pins it under the top bar
+   with the results directly below. The filters open in a bottom sheet. */
+const narrow = matchMedia("(max-width: 900px)");
+const isPinned = () => document.documentElement.classList.contains("search-pinned");
+function pinSearch(on) {
+  if (on === isPinned()) return;
+  if (on) document.documentElement.style.setProperty("--topbar-h", `${$(".topbar").offsetHeight}px`);
+  document.documentElement.classList.toggle("search-pinned", on);
+}
+function scrollToResults() {
+  const over = $(".topbar").offsetHeight + (isPinned() ? $("#search-row").offsetHeight : 0);
+  scrollTo({ top: $(".toolbar").getBoundingClientRect().top + scrollY - over - 12, behavior: "instant" });
+}
+function openSearch() {
+  if (narrow.matches && document.body.classList.contains("search-away")) pinSearch(true);
+  $("#q").focus({ preventScroll: isPinned() });
+}
+function initPhoneSearch() {
+  const sheet = $("#filter-sheet"), facets = $("#facets"), row = $("#search-row");
+  const place = () => {
+    if (!narrow.matches) { if (sheet.open) sheet.close(); pinSearch(false); }
+    (narrow.matches ? $("#sheet-body") : $("#facets-slot")).append(facets);
+  };
+  place();
+  narrow.addEventListener("change", place);
+
+  // The button shows once the row's own place is above the view. A pinned row
+  // returns there as soon as that place comes out from under it.
+  const slot = $("#search-slot"), bar = $(".topbar");
+  const track = () => {
+    const r = slot.getBoundingClientRect(), h = bar.offsetHeight;
+    document.body.classList.toggle("search-away", r.bottom < h);
+    if (r.top > h + 24) pinSearch(false);
+  };
+  addEventListener("scroll", track, { passive: true });
+  addEventListener("resize", track);
+  track();
+
+  $("#search-fab").addEventListener("click", openSearch);
+  const done = () => { pinSearch(false); $("#q").blur(); };
+  $("#search-done").addEventListener("click", done);
+  row.addEventListener("keydown", (e) => {
+    if (!isPinned()) return;
+    if (e.key === "Escape") { e.preventDefault(); done(); }
+    if (e.key === "Enter" && e.target.id === "q") e.target.blur(); // hides the on-screen keyboard
+  });
+
+  let before = "";
+  $("#open-filters").addEventListener("click", () => { before = location.search; sheet.showModal(); $("#sheet-body").scrollTop = 0; });
+  $("#sheet-close").addEventListener("click", () => sheet.close());
+  $("#sheet-show").addEventListener("click", () => { before = null; sheet.close(); });
+  $("#sheet-clear").addEventListener("click", () => { clearFilters({ keepQuery: true }); $("#sheet-show").focus(); });
+  sheet.addEventListener("click", (e) => { if (e.target === sheet) sheet.close(); });
+  sheet.addEventListener("close", () => { if (narrow.matches && before !== location.search) scrollToResults(); });
+  // The floating button and toasts sit above the export bar, whatever its height.
+  new ResizeObserver(([e]) => {
+    document.body.style.setProperty("--bulk-h", `${e.target.offsetHeight}px`);
+  }).observe($(".bulkbar-in"));
 }
 
 /* ------------------------------------------------------------- selection */
@@ -735,16 +805,20 @@ function closePop(returnFocus = true) {
 }
 function showPop(trigger, el) {
   closePop(false);
-  document.body.append(el);
+  // Only content inside an open modal dialog is visible and usable.
+  const modal = trigger.closest("dialog[open]");
+  (modal || document.body).append(el);
+  el.classList.toggle("is-fixed", !!modal);
+  const sx = modal ? 0 : scrollX, sy = modal ? 0 : scrollY;
   const r = trigger.getBoundingClientRect();
   const w = el.offsetWidth, h = el.offsetHeight;
-  let left = r.right + scrollX - w;
-  left = Math.max(12 + scrollX, Math.min(left, scrollX + document.documentElement.clientWidth - w - 12));
+  let left = r.right + sx - w;
+  left = Math.max(12 + sx, Math.min(left, sx + document.documentElement.clientWidth - w - 12));
   const below = r.bottom + 6 + h < innerHeight || r.top < h + 12;
-  const top = below ? r.bottom + scrollY + 6 : r.top + scrollY - h - 6;
+  const top = below ? r.bottom + sy + 6 : r.top + sy - h - 6;
   el.style.left = `${left}px`;
   el.style.top = `${top}px`;
-  el.style.setProperty("--origin", `${below ? "top" : "bottom"} ${r.right + scrollX - left > w / 2 ? "right" : "left"}`);
+  el.style.setProperty("--origin", `${below ? "top" : "bottom"} ${r.right + sx - left > w / 2 ? "right" : "left"}`);
   trigger.setAttribute("aria-expanded", "true");
   openPop = { el, trigger };
   const first = el.querySelector("input, button, a, [tabindex]");
@@ -824,6 +898,7 @@ function calPopover(trigger) {
     if (!ks.length) { toast("Pick at least one milestone"); return; }
     const al = $('input[name="alarms"]', el).checked ? ["P7D", "P1D"] : [];
     const ics = buildICS(list, { kinds: ks, alarms: al, name: single ? v0.title : "MPC Deadlines Hub — selection" });
+    $("#filter-sheet[open]")?.close(); // so the confirmation is visible
     download(single ? `${v0.id}.ics` : `mpc-deadlines-${list.length}-venues.ics`, ics);
     closePop();
     toast(`Calendar file downloaded (${single ? v0.title : `${list.length} venues`})`);
@@ -1005,7 +1080,11 @@ function bind() {
     let tq;
     $("#q").addEventListener("input", (e) => {
       clearTimeout(tq);
-      tq = setTimeout(() => { state.q = e.target.value.trim(); applyAll(); }, 80);
+      tq = setTimeout(() => {
+        state.q = e.target.value.trim();
+        applyAll();
+        if (narrow.matches && (state.q || isPinned())) { pinSearch(true); scrollToResults(); }
+      }, 80);
     });
     f.addEventListener("change", (e) => {
       const i = e.target;
@@ -1018,8 +1097,8 @@ function bind() {
       else return;
       applyAll();
     });
-    $("#clear-filters").addEventListener("click", clearFilters);
-    $("#empty-clear")?.addEventListener("click", clearFilters);
+    $("#clear-filters").addEventListener("click", () => clearFilters());
+    $("#empty-clear")?.addEventListener("click", () => clearFilters());
     $("#export-starred")?.addEventListener("click", (e) => { e.currentTarget.dataset.scope = "starred"; calPopover(e.currentTarget); });
   }
   $$(".sort-btn").forEach((b) => b.addEventListener("click", () => { state.sort = b.dataset.sort; syncForm(); applyAll(); }));
@@ -1028,7 +1107,7 @@ function bind() {
     const b = e.target.closest("button");
     if (!b) return;
     const { k, s } = b.dataset;
-    if (k === "all") { clearFilters(); $("#q")?.focus(); return; }
+    if (k === "all") { clearFilters(); (narrow.matches ? $("#summary") : $("#q")).focus({ preventScroll: true }); return; }
     if (k === "q") state.q = "";
     else if (GROUPS.includes(k)) state[k].delete(s);
     else if (k === "past") state.past = "show";
@@ -1086,7 +1165,7 @@ function bind() {
   document.addEventListener("keydown", (e) => {
     if (e.key === "/" && !e.metaKey && !e.ctrlKey && !e.altKey) {
       const tag = (document.activeElement && document.activeElement.tagName) || "";
-      if (!/INPUT|TEXTAREA|SELECT/.test(tag) && $("#q")) { e.preventDefault(); $("#q").focus(); }
+      if (!/INPUT|TEXTAREA|SELECT/.test(tag) && $("#q")) { e.preventDefault(); openSearch(); }
     }
   });
   window.addEventListener("hashchange", handleHash);
@@ -1175,7 +1254,7 @@ async function main() {
     const hadParams = readURL();
     if (!hadParams) migrateLegacy();
     syncForm();
-    if (innerWidth <= 900) $("#rail-sheet").open = hasFilters();
+    initPhoneSearch();
     $("#archive-groups .archive-year[data-year='build']")?.remove();
     initSubscribe();
   }
