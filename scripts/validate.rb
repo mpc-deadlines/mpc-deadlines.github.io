@@ -69,6 +69,22 @@ venues.each do |v|
   seen[key] = true
 end
 
+# Each published time, read at the offset shown next to it, must be the instant
+# used for countdowns and feeds. Catches a wrong zone label.
+venues.each do |v|
+  v["rounds"].each do |r|
+    %w[abstract paper extended_from].each do |k|
+      t = r[k] or next
+      sign, h, m = t["offset"].match(/\AUTC([+−])(\d+)(?::(\d+))?\z/)&.captures
+      shown = sign && Time.parse("#{t['local']} UTC") - (sign == "+" ? 1 : -1) * (h.to_i * 3600 + m.to_i * 60)
+      next if shown == Time.parse(t["utc"])
+
+      idx = entries.index { |e| e["id"] == v["id"] }
+      errors << [idx, "#{v['title']}: #{k} #{t['local']} #{t['zone']} (#{t['offset']}) does not match #{t['utc']}"]
+    end
+  end
+end
+
 # Stale entries: every round closed more than 12 months ago.
 now = Time.now.utc
 venues.each do |v|
