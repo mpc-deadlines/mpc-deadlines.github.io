@@ -26,9 +26,11 @@ title: "Cryptography, security & privacy submission deadlines"
 
 <div class="layout">
   <aside class="rail" aria-label="Search and filters">
-    <details class="rail-sheet" id="rail-sheet" open>
-      <summary class="rail-summary"><svg class="ic" aria-hidden="true"><use href="#i-filter"/></svg>Search &amp; filters <span class="rail-count" id="rail-count"></span></summary>
-      <form class="rail-form" id="filters" role="search" onsubmit="return false">
+    {%- comment %} One form for both layouts. Up to 900px wide, app.js moves #facets into
+         the #filter-sheet dialog and the search row can pin itself under the top bar. {% endcomment %}
+    <form class="rail-form" id="filters" role="search" onsubmit="return false">
+      <div class="search-slot" id="search-slot">
+      <div class="search-row" id="search-row">
         <div class="search">
           <label for="q" class="sr-only">Search venues</label>
           <svg class="ic search-ic" aria-hidden="true"><use href="#i-search"/></svg>
@@ -36,6 +38,12 @@ title: "Cryptography, security & privacy submission deadlines"
           <kbd class="search-kbd" aria-hidden="true">/</kbd>
           <span id="q-hint" class="sr-only">Press slash to focus search.</span>
         </div>
+        <button type="button" class="btn open-filters" id="open-filters" aria-haspopup="dialog"><svg class="ic" aria-hidden="true"><use href="#i-filter"/></svg><span class="of-l">Filters</span><span class="n-badge" id="rail-count" hidden></span></button>
+        <button type="button" class="btn search-done" id="search-done">Done</button>
+      </div>
+      </div>
+
+      <div class="facets-slot" id="facets-slot"><div class="facets" id="facets">
 
         <fieldset class="facet quick">
           <legend class="facet-h">Quick filters</legend>
@@ -66,8 +74,20 @@ title: "Cryptography, security & privacy submission deadlines"
           <button type="button" class="btn" id="open-subscribe" aria-haspopup="dialog"><svg class="ic" aria-hidden="true"><use href="#i-rss"/></svg>Subscribe</button>
           <button type="button" class="btn" id="export-starred" disabled><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>Export Starred</button>
         </div>
-      </form>
-    </details>
+      </div></div>
+
+      <dialog class="sheet" id="filter-sheet" aria-labelledby="sheet-h">
+        <div class="sheet-head">
+          <h2 id="sheet-h">Filters</h2>
+          <button type="button" class="btn-icon" id="sheet-close" aria-label="Close filters"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+        </div>
+        <div class="sheet-body" id="sheet-body"></div>
+        <div class="sheet-foot">
+          <button type="button" class="btn" id="sheet-clear">Clear</button>
+          <button type="button" class="btn btn-primary" id="sheet-show">Show venues</button>
+        </div>
+      </dialog>
+    </form>
   </aside>
 
   <main id="main" class="results" tabindex="-1">
@@ -117,6 +137,8 @@ title: "Cryptography, security & privacy submission deadlines"
     <div id="view-timeline" class="view" hidden></div>
   </main>
 </div>
+
+<button type="button" class="fab" id="search-fab"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><span class="sr-only">Search and filter</span><span class="n-badge" id="fab-n" hidden></span></button>
 
 <div class="bulkbar" id="bulkbar" role="region" aria-label="Selected venues" hidden>
   <div class="bulkbar-in">
@@ -187,4 +209,4 @@ title: "Cryptography, security & privacy submission deadlines"
   </form>
 </dialog>
 
-<noscript><style>.js-select, .v-actions button, .toolbar-ctrls, .bulkbar, #open-subscribe, #export-starred, .quick { display: none !important; }</style></noscript>
+<noscript><style>.js-select, .v-actions button, .toolbar-ctrls, .bulkbar, .rail, .fab { display: none !important; } .layout { grid-template-columns: minmax(0, 1fr) !important; }</style></noscript>
