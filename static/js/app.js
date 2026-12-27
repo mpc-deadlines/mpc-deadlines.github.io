@@ -686,12 +686,17 @@ function initPhoneSearch() {
   place();
   narrow.addEventListener("change", place);
 
-  // Once the row's own place is back in view it returns there.
-  new IntersectionObserver(([e]) => {
-    const away = !e.isIntersecting && e.boundingClientRect.top < innerHeight / 2;
-    document.body.classList.toggle("search-away", away);
-    if (!away) pinSearch(false);
-  }, { rootMargin: "-56px 0px 0px" }).observe($("#search-slot"));
+  // The button shows once the row's own place is above the view. A pinned row
+  // returns there as soon as that place comes out from under it.
+  const slot = $("#search-slot"), bar = $(".topbar");
+  const track = () => {
+    const r = slot.getBoundingClientRect(), h = bar.offsetHeight;
+    document.body.classList.toggle("search-away", r.bottom < h);
+    if (r.top > h + 24) pinSearch(false);
+  };
+  addEventListener("scroll", track, { passive: true });
+  addEventListener("resize", track);
+  track();
 
   $("#search-fab").addEventListener("click", openSearch);
   const done = () => { pinSearch(false); $("#q").blur(); };
@@ -1075,7 +1080,7 @@ function bind() {
     let tq;
     $("#q").addEventListener("input", (e) => {
       clearTimeout(tq);
-      tq = setTimeout(() => { 
+      tq = setTimeout(() => {
         state.q = e.target.value.trim();
         applyAll();
         if (narrow.matches && (state.q || isPinned())) { pinSearch(true); scrollToResults(); }
