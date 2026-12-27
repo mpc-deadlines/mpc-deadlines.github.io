@@ -14,7 +14,7 @@ sitemap: true
 
   <header class="pl-head">
     <h1 class="pl-h">Plan a submission</h1>
-    <p class="pl-lead">Pick the venue you are submitting to. The planner lists the venues you can still reach after each decision it makes: early reject, notification, and acceptance. Add a second venue to compare the two side by side.</p>
+    <p class="pl-lead">Pick the venue you are submitting to. The planner lists the venues you can still reach after each decision it makes<span class="pl-lead-x">: early reject, notification, and acceptance. Add a second venue to compare the two side by side</span>.</p>
   </header>
 
   <form class="pl-form" id="pl-form" aria-describedby="pl-form-note">
@@ -38,7 +38,8 @@ sitemap: true
       <label class="field-l" for="pl-vs-round">Round</label>
       <select class="field" id="pl-vs-round" name="vsr"></select>
     </div>
-    <div class="pl-field">
+    <button type="button" class="btn pl-adv-btn" id="pl-adv-btn" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-filter"/></svg><span>Options</span><span class="n-badge" id="pl-adv-n" hidden></span></button>
+    <div class="pl-field pl-adv">
       <label class="field-l" for="pl-buffer">Time to revise</label>
       <select class="field" id="pl-buffer" name="buffer">
         <option value="7">At least 1 week</option>
@@ -47,7 +48,7 @@ sitemap: true
         <option value="30">At least 1 month</option>
       </select>
     </div>
-    <div class="pl-field">
+    <div class="pl-field pl-adv">
       <label class="field-l" for="pl-horizon">Look ahead</label>
       <select class="field" id="pl-horizon" name="horizon">
         <option value="3">3 months</option>
@@ -56,7 +57,7 @@ sitemap: true
         <option value="12">12 months</option>
       </select>
     </div>
-    <div class="pl-field">
+    <div class="pl-field pl-adv">
       <label class="field-l" for="pl-core">CORE rank</label>
       <select class="field" id="pl-core" name="core">
         <option value="">Any</option>
@@ -65,7 +66,7 @@ sitemap: true
         <option value="COREB">B or better</option>
       </select>
     </div>
-    <fieldset class="pl-field pl-types">
+    <fieldset class="pl-field pl-types pl-adv">
       <legend class="field-l">Venue types</legend>
       <div class="chips">
         <label class="fchip"><input type="checkbox" name="types" value="CNF" checked><span>Conferences</span></label>
@@ -74,7 +75,7 @@ sitemap: true
         <label class="fchip"><input type="checkbox" name="types" value="PS"><span>Posters</span></label>
       </div>
     </fieldset>
-    <div class="pl-field pl-scope">
+    <div class="pl-field pl-scope pl-adv">
       <label class="pl-check"><input type="checkbox" name="related" id="pl-related" checked><span>Only venues that share a research area with it</span></label>
     </div>
   </form>

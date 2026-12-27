@@ -525,6 +525,10 @@ async function main() {
     if (opts.core) q.set("core", opts.core);
     if (opts.types.join(",") !== DEFAULT_TYPES.join(",")) q.set("types", opts.types.join(","));
     if (!opts.related) q.set("related", "0");
+    // Phones fold these options away: show how many differ from the defaults.
+    const changed = ["buffer", "horizon", "core", "types", "related"].filter((k) => q.has(k)).length;
+    $("#pl-adv-n").hidden = !changed;
+    $("#pl-adv-n").innerHTML = `${changed}<span class="sr-only"> changed</span>`;
     if (vsel.value) {
       q.set("vs", vsel.value);
       if (!vrwrap.hidden && vrsel.value) q.set("vsr", vrsel.value);
@@ -576,6 +580,9 @@ async function main() {
     if (e.target === sel || e.target === vsel) return;
     if (e.target === rsel) wanted = [];
     render(true);
+  });
+  $("#pl-adv-btn").addEventListener("click", (e) => {
+    e.currentTarget.setAttribute("aria-expanded", String(form.classList.toggle("show-adv")));
   });
   form.addEventListener("submit", (e) => e.preventDefault());
   out.addEventListener("click", async (e) => {
