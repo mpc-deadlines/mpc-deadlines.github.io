@@ -31,12 +31,12 @@
   <link rel="alternate" type="text/calendar" title="All deadlines (iCalendar)" href="/calendar/all.ics">
   <link rel="preload" href="/static/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/static/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/static/css/site.css?v=1798381803">
+  <link rel="stylesheet" href="/static/css/site.css?v=1798381936">
   <script>
     /* Theme before first paint (no flash). Stored choice: light | dark | auto. */
     (function () { try { var t = localStorage.getItem("mpc:theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {} })();
   </script>
-  <script type="module" src="/static/js/app.js?v=1798381803"></script>
+  <script type="module" src="/static/js/app.js?v=1798381936"></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
@@ -120,7 +120,7 @@
 
   <header class="pl-head">
     <h1 class="pl-h">Plan a submission</h1>
-    <p class="pl-lead">Pick the venue you are submitting to. The planner lists the venues you can still reach after each decision it makes: early reject, notification, and acceptance. Add a second venue to compare the two side by side.</p>
+    <p class="pl-lead">Pick the venue you are submitting to. The planner lists the venues you can still reach after each decision it makes<span class="pl-lead-x">: early reject, notification, and acceptance. Add a second venue to compare the two side by side</span>.</p>
   </header>
 
   <form class="pl-form" id="pl-form" aria-describedby="pl-form-note">
@@ -144,7 +144,8 @@
       <label class="field-l" for="pl-vs-round">Round</label>
       <select class="field" id="pl-vs-round" name="vsr"></select>
     </div>
-    <div class="pl-field">
+    <button type="button" class="btn pl-adv-btn" id="pl-adv-btn" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-filter"/></svg><span>Options</span><span class="n-badge" id="pl-adv-n" hidden></span></button>
+    <div class="pl-field pl-adv">
       <label class="field-l" for="pl-buffer">Time to revise</label>
       <select class="field" id="pl-buffer" name="buffer">
         <option value="7">At least 1 week</option>
@@ -153,7 +154,7 @@
         <option value="30">At least 1 month</option>
       </select>
     </div>
-    <div class="pl-field">
+    <div class="pl-field pl-adv">
       <label class="field-l" for="pl-horizon">Look ahead</label>
       <select class="field" id="pl-horizon" name="horizon">
         <option value="3">3 months</option>
@@ -162,7 +163,7 @@
         <option value="12">12 months</option>
       </select>
     </div>
-    <div class="pl-field">
+    <div class="pl-field pl-adv">
       <label class="field-l" for="pl-core">CORE rank</label>
       <select class="field" id="pl-core" name="core">
         <option value="">Any</option>
@@ -171,7 +172,7 @@
         <option value="COREB">B or better</option>
       </select>
     </div>
-    <fieldset class="pl-field pl-types">
+    <fieldset class="pl-field pl-types pl-adv">
       <legend class="field-l">Venue types</legend>
       <div class="chips">
         <label class="fchip"><input type="checkbox" name="types" value="CNF" checked><span>Conferences</span></label>
@@ -180,7 +181,7 @@
         <label class="fchip"><input type="checkbox" name="types" value="PS"><span>Posters</span></label>
       </div>
     </fieldset>
-    <div class="pl-field pl-scope">
+    <div class="pl-field pl-scope pl-adv">
       <label class="pl-check"><input type="checkbox" name="related" id="pl-related" checked><span>Only venues that share a research area with it</span></label>
     </div>
   </form>
@@ -192,11 +193,18 @@
   </div>
   <noscript><p class="empty">The planner needs JavaScript.</p></noscript>
 </main>
-<script type="module" src="/static/js/planner.js?v=1798381803"></script>
+<script type="module" src="/static/js/planner.js?v=1798381936"></script>
 
 
   <footer class="footer">
     <div class="footer-in">
+      <div class="footer-more">
+        <p>To add/update a conference, <a target="_blank" rel="noopener" href="https://github.com/mpc-deadlines/mpc-deadlines.github.io">send in a pull request</a>, <a target="_blank" rel="noopener" href="https://github.com/mpc-deadlines/mpc-deadlines.github.io/issues/new/choose">open an issue</a> or ask on <a target="_blank" rel="noopener" href="https://t.me/+sm414tMmhGhhNTA0">Telegram</a>.</p>
+        <p class="footer-social">
+          <a class="btn" href="https://x.com/intent/post?text=Upcoming+submission+deadlines+for+cryptography%2C+security+and+privacy+venues%2C+including+MPC%2C+FHE+and+privacy-preserving+ML%2C+across+conferences%2C+journals+and+workshops.&url=https%3A%2F%2Fmpc-deadlines.github.io&via=Ajith_Suresh92" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-xlogo"/></svg>Tweet</a>
+          <a class="btn" href="https://github.com/mpc-deadlines/mpc-deadlines.github.io" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>Star on GitHub</a>
+        </p>
+      </div>
       <p>Maintained by <a href="https://ajithsuresh.github.io/">Ajith Suresh</a>. Based on <a href="https://sec-deadlines.github.io">sec-deadlines</a>.</p>
       <p class="footer-links">
         <a href="https://github.com/mpc-deadlines/mpc-deadlines.github.io">Source on GitHub</a>

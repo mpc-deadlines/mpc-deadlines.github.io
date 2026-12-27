@@ -289,6 +289,7 @@ button { cursor: pointer; }
 .v-actions { grid-area: actions; display: flex; justify-content: flex-start; align-items: center; gap: 2px; flex-wrap: wrap; margin: 6px 0 0 -8px; }
 .v-actions .btn-sm, .v-actions .btn-icon { border-color: transparent; background: transparent; color: var(--ink-2); }
 .v-actions .btn-sm:hover, .v-actions .btn-icon:hover, .v-actions [aria-expanded="true"] { background: var(--sunk); border-color: var(--line); color: var(--ink); }
+.js-more { display: none; }
 .js-star[aria-pressed="true"] { color: #b7791f; }
 :root[data-theme="dark"] .js-star[aria-pressed="true"] { color: #f3c56f; }
 .js-star[aria-pressed="true"] .ic { fill: currentColor; }
@@ -325,7 +326,7 @@ details[open] > summary + * { animation: reveal var(--t-med) var(--ease); }
 /* ---------- table view ---------- */
 .tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); margin-top: 12px; }
 .tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
-.tbl th, .tbl td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+.tbl th, .tbl td { padding: 9px 10px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
 .tbl thead th { position: sticky; top: 0; background: var(--sunk); font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--ink-3); white-space: nowrap; }
 .tbl th button { all: unset; cursor: pointer; display: inline-flex; gap: 4px; align-items: center; }
 .tbl th button:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
@@ -335,9 +336,23 @@ details[open] > summary + * { animation: reveal var(--t-med) var(--ease); }
 .tbl tbody tr:hover { background: var(--sunk); }
 .tbl .t-mono { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 12.5px; }
 .tbl .t-venue a { font-weight: 600; color: var(--ink); }
-.tbl .t-sub { display: block; color: var(--ink-3); font-size: 12px; }
+.tbl .t-venue { min-width: 180px; }
+.tbl .t-sub { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; color: var(--ink-3); font-size: 12px; }
 .tbl .t-venue .t-details { display: inline-block; margin-top: 2px; font-size: 12px; font-weight: 500; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }
 .tbl .t-venue .t-details:hover { text-decoration-color: currentColor; }
+.tbl .t-time, .tbl .t-abs { display: block; color: var(--ink-3); }
+.tbl .t-mini { display: none; font: 400 11.5px var(--mono); color: var(--ink-3); }
+/* Columns follow the room there is; type and rank move under the venue name. */
+#view-table { container-type: inline-size; }
+@container (max-width: 880px) { .tbl .t-rank { display: none; } .tbl .t-mini { display: block; } }
+@container (max-width: 720px) { .tbl .t-loc { display: none; } }
+@container (max-width: 560px) {
+  .tbl .t-ev, .tbl .t-sub { display: none; }
+  .tbl .t-venue { min-width: 0; }
+  .tbl thead th { white-space: normal; }
+  .tbl th, .tbl td { padding: 9px 8px; }
+}
+@container (max-width: 330px) { .tbl .t-venue { overflow-wrap: anywhere; } .tbl th, .tbl td { padding-inline: 6px; } }
 .tbl .t-closed td { color: var(--ink-3); }
 
 /* ---------- timeline view ---------- */
@@ -471,6 +486,8 @@ body.has-bulk .toast-region { bottom: calc(40px + var(--bulk-h, 52px)); }
 .footer-in { max-width: var(--maxw); margin: 0 auto; padding: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-size: 13.5px; color: var(--ink-2); }
 .footer-links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
 
+.footer-more, .pl-adv-btn { display: none; }
+
 /* ---------- responsive ---------- */
 @media (max-width: 1080px) {
   :root { --rail: 248px; }
@@ -593,8 +610,14 @@ body.has-bulk .toast-region { bottom: calc(40px + var(--bulk-h, 52px)); }
   .pl-chain li { grid-template-columns: minmax(0, 1fr); gap: 0; }
 }
 @media (max-width: 640px) {
-  .planner { padding: 16px 12px 40px; }
+  .planner { display: flex; flex-direction: column; padding: 16px 12px 40px; }
+  .pl-head { margin-bottom: 12px; }
   .pl-h { font-size: 24px; }
+  .pl-lead-x { display: none; }
+  .pl-form { padding: 12px; }
+  .pl-adv-btn { display: inline-flex; grid-column: 1 / -1; }
+  .pl-form:not(.show-adv) .pl-adv { display: none; }
+  .pl-note { order: 1; margin-top: 24px; }
 }
 
 @media (max-width: 900px) {
@@ -605,6 +628,20 @@ body.has-bulk .toast-region { bottom: calc(40px + var(--bulk-h, 52px)); }
   .results { min-height: 100vh; } /* a short result list can still scroll up under the pinned search */
   .toolbar { grid-template-columns: 1fr; }
   .toolbar-ctrls { justify-content: flex-start; }
+
+  /* Finger-sized targets; fields under 16px make iOS zoom the page. */
+  .btn, .btn-sm, .topbar .tz { min-height: 40px; }
+  .btn-icon { width: 40px; height: 40px; }
+  .nav-planner { width: 40px; }
+  .tog, .pop-item, .pop-check { min-height: 44px; }
+  .tog input, .pop-check input { width: 20px; height: 20px; }
+  .fchip { min-height: 38px; padding: 0 12px; }
+  .chips { gap: 8px; }
+  .quick { gap: 0; }
+  .seg-b { min-height: 36px; }
+  .active button { min-height: 36px; padding: 0 10px 0 12px; }
+  .field { height: 44px; font-size: 16px; }
+  .tz-select { height: 38px; font-size: 16px; }
 
   .search-slot { height: 44px; }
   .search-row { display: flex; gap: 8px; }
@@ -634,16 +671,37 @@ body.has-bulk .toast-region { bottom: calc(40px + var(--bulk-h, 52px)); }
   .topbar-in { padding: 8px 12px; gap: 8px; }
   .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .topbar-tools .btn-primary span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .topbar-tools .btn-primary { width: 36px; padding: 0; }
+  .topbar-tools .btn-primary { width: 40px; padding: 0; }
   .tz-select { max-width: 132px; }
-  .intro-in { padding: 18px 16px 16px; }
+  .intro-in { padding: 14px 16px 12px; }
+  .intro-h { font-size: 20px; }
+  .intro-p, .intro-meta p + p, .intro-social { display: none; } /* contribute and social links move to the footer */
+  .intro-row { margin-top: 4px; }
+  .footer-more { display: grid; gap: 12px; width: 100%; padding-bottom: 12px; }
+  .footer-social { display: flex; gap: 8px; }
+  .footer-links { gap: 4px 20px; }
+  .footer-links a { padding: 6px 0; }
   .layout { padding: 12px 12px 20px; }
   .seg-l { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } /* icon-only on phones; label stays for screen readers */
   .venue {
-    grid-template-columns: 20px minmax(0, 1fr) auto;
-    grid-template-areas: "sel when status" ". main main" ". actions actions";
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "when status" "main main" "actions actions";
     gap: 6px 10px; padding: 16px 4px;
   }
+  /* The checkbox appears once a venue is selected from a card's "More" menu. */
+  body:not(.has-bulk) :is(.v-select, .t-sel) { display: none; }
+  .has-bulk .venue { grid-template-columns: 24px minmax(0, 1fr) auto; grid-template-areas: "sel when status" ". main main" ". actions actions"; }
+  .v-select { padding-top: 0; }
+  .v-select input { width: 24px; height: 24px; }
+  .a-extra { display: none; }
+  .js-more { display: inline-flex; margin-left: auto; }
+  .v-rounds.is-multi .round { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 2px 6px; }
+  .v-rounds.is-multi .r-ms { grid-column: 2; }
+  .v-rounds.is-multi .r-label { grid-row: 1; }
+  .v-rounds.is-multi .r-label + .r-ms { grid-row: 1; }
+  .r-ms { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 0 8px; width: 100%; }
+  .r-ms > :not(.r-k):not(.sr-only) { grid-column: 2; }
+  .r-conv::before { content: none; }
   .venue::before { left: -8px; }
   .v-when { flex-direction: row; flex-wrap: wrap; gap: 0 8px; align-items: baseline; min-width: 0; }
   .w-kind { white-space: nowrap; }
@@ -652,7 +710,8 @@ body.has-bulk .toast-region { bottom: calc(40px + var(--bulk-h, 52px)); }
   .count { min-width: 0; font-size: 14px; }
   .local { display: none; }
   .v-actions { margin-left: -8px; }
-  .v-actions .btn-sm { padding: 0 7px; }
+  .v-actions { flex-wrap: nowrap; }
+  .v-actions .btn-sm { padding: 0 10px; }
   .w-date { white-space: nowrap; }
   .btn-label { display: inline; }
   .past-btn { min-height: 40px; }
