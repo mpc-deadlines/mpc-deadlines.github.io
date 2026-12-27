@@ -90,7 +90,7 @@ module MPC
       rescue TZInfo::PeriodNotFound
         raise DataError, "time '#{s}' does not exist in #{zone[:id]} (skipped by a daylight-saving change)"
       end
-      utc = local.utc
+      utc = local.getutc # not #utc, which would turn `local` itself into UTC
       abbr = local.zone.to_s
       abbr = offset_label(local.utc_offset) if abbr.empty? || abbr.start_with?("+", "-")
       offset = offset_label(local.utc_offset)
