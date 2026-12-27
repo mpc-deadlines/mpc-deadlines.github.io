@@ -9,15 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260326T000000Z
 DTEND:20260326T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 1/12)
-DESCRIPTION:Abstract registration deadline: 2026-03-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-03-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -25,15 +25,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260402T000000Z
 DTEND:20260402T000000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 1/12)
-DESCRIPTION:Paper submission deadline: 2026-04-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-04-01 17:00 PDT (UTC−7)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -41,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
@@ -56,15 +56,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260426T000000Z
 DTEND:20260426T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 2/12)
-DESCRIPTION:Abstract registration deadline: 2026-04-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-04-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -72,15 +72,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260502T000000Z
 DTEND:20260502T000000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 2/12)
-DESCRIPTION:Paper submission deadline: 2026-05-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-05-01 17:00 PDT (UTC−7)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260615
 DTEND;VALUE=DATE:20260616
@@ -103,15 +103,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260526T000000Z
 DTEND:20260526T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 3/12)
-DESCRIPTION:Abstract registration deadline: 2026-05-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-05-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -119,15 +119,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260602T000000Z
 DTEND:20260602T000000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 3/12)
-DESCRIPTION:Paper submission deadline: 2026-06-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-06-01 17:00 PDT (UTC−7)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -135,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260715
 DTEND;VALUE=DATE:20260716
@@ -150,15 +150,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r4@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260626T000000Z
 DTEND:20260626T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 4/12)
-DESCRIPTION:Abstract registration deadline: 2026-06-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-06-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -166,15 +166,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r4@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260702T000000Z
 DTEND:20260702T000000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 4/12)
-DESCRIPTION:Paper submission deadline: 2026-07-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-07-01 17:00 PDT (UTC−7)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -182,7 +182,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r4@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
@@ -197,15 +197,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r5@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260726T000000Z
 DTEND:20260726T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 5/12)
-DESCRIPTION:Abstract registration deadline: 2026-07-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-07-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -213,15 +213,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r5@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260802T000000Z
 DTEND:20260802T000000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 5/12)
-DESCRIPTION:Paper submission deadline: 2026-08-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-08-01 17:00 PDT (UTC−7)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -229,7 +229,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r5@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
@@ -244,15 +244,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r6@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260826T000000Z
 DTEND:20260826T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 6/12)
-DESCRIPTION:Abstract registration deadline: 2026-08-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-08-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -260,15 +260,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r6@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260902T000000Z
 DTEND:20260902T000000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 6/12)
-DESCRIPTION:Paper submission deadline: 2026-09-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-09-01 17:00 PDT (UTC−7)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -276,7 +276,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r6@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
@@ -291,15 +291,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r7@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260926T000000Z
 DTEND:20260926T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 7/12)
-DESCRIPTION:Abstract registration deadline: 2026-09-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-09-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -307,15 +307,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r7@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261002T000000Z
 DTEND:20261002T000000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 7/12)
-DESCRIPTION:Paper submission deadline: 2026-10-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-10-01 17:00 PDT (UTC−7)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -323,7 +323,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r7@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
@@ -338,15 +338,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r8@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261026T000000Z
 DTEND:20261026T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 8/12)
-DESCRIPTION:Abstract registration deadline: 2026-10-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-10-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -354,15 +354,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r8@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261102T010000Z
 DTEND:20261102T010000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 8/12)
-DESCRIPTION:Paper submission deadline: 2026-11-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-11-01 17:00 PST (UTC−8)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -370,7 +370,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r8@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
@@ -385,15 +385,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r9@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261126T010000Z
 DTEND:20261126T010000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 9/12)
-DESCRIPTION:Abstract registration deadline: 2026-11-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-11-25 17:00 PST (UTC−8)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -401,15 +401,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r9@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261202T010000Z
 DTEND:20261202T010000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 9/12)
-DESCRIPTION:Paper submission deadline: 2026-12-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-12-01 17:00 PST (UTC−8)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -417,7 +417,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r9@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -432,15 +432,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r10@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261226T010000Z
 DTEND:20261226T010000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 10/12)
-DESCRIPTION:Abstract registration deadline: 2026-12-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-12-25 17:00 PST (UTC−8)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -448,15 +448,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r10@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270102T010000Z
 DTEND:20270102T010000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 10/12)
-DESCRIPTION:Paper submission deadline: 2027-01-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2027-01-01 17:00 PST (UTC−8)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -464,7 +464,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r10@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
@@ -479,15 +479,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r11@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270126T010000Z
 DTEND:20270126T010000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 11/12)
-DESCRIPTION:Abstract registration deadline: 2027-01-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2027-01-25 17:00 PST (UTC−8)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -495,15 +495,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r11@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270202T010000Z
 DTEND:20270202T010000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 11/12)
-DESCRIPTION:Paper submission deadline: 2027-02-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2027-02-01 17:00 PST (UTC−8)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -511,7 +511,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r11@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
@@ -526,15 +526,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r12@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270226T010000Z
 DTEND:20270226T010000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 12/12)
-DESCRIPTION:Abstract registration deadline: 2027-02-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2027-02-25 17:00 PST (UTC−8)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -542,15 +542,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r12@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270302T010000Z
 DTEND:20270302T010000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 12/12)
-DESCRIPTION:Paper submission deadline: 2027-03-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2027-03-01 17:00 PST (UTC−8)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -558,7 +558,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r12@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
@@ -573,7 +573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270828

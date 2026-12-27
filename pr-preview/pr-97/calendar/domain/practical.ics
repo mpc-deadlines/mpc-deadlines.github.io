@@ -10,15 +10,15 @@ X-PUBLISHED-TTL:PT12H
 URL:https://mpc-deadlines.github.io/calendar/domain/practical.ics
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260326T000000Z
 DTEND:20260326T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 1/12)
-DESCRIPTION:Abstract registration deadline: 2026-03-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-03-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -26,15 +26,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260402T000000Z
 DTEND:20260402T000000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 1/12)
-DESCRIPTION:Paper submission deadline: 2026-04-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-04-01 17:00 PDT (UTC−7)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -42,7 +42,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
@@ -57,15 +57,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260426T000000Z
 DTEND:20260426T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 2/12)
-DESCRIPTION:Abstract registration deadline: 2026-04-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-04-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -73,15 +73,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260502T000000Z
 DTEND:20260502T000000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 2/12)
-DESCRIPTION:Paper submission deadline: 2026-05-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-05-01 17:00 PDT (UTC−7)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -89,7 +89,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260615
 DTEND;VALUE=DATE:20260616
@@ -104,15 +104,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260526T000000Z
 DTEND:20260526T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 3/12)
-DESCRIPTION:Abstract registration deadline: 2026-05-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-05-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -120,15 +120,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260602T000000Z
 DTEND:20260602T000000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 3/12)
-DESCRIPTION:Paper submission deadline: 2026-06-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-06-01 17:00 PDT (UTC−7)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -136,7 +136,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260715
 DTEND;VALUE=DATE:20260716
@@ -151,15 +151,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r4@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260626T000000Z
 DTEND:20260626T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 4/12)
-DESCRIPTION:Abstract registration deadline: 2026-06-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-06-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -167,15 +167,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r4@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260702T000000Z
 DTEND:20260702T000000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 4/12)
-DESCRIPTION:Paper submission deadline: 2026-07-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-07-01 17:00 PDT (UTC−7)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -183,7 +183,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r4@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
@@ -198,15 +198,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r5@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260726T000000Z
 DTEND:20260726T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 5/12)
-DESCRIPTION:Abstract registration deadline: 2026-07-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-07-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -214,15 +214,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r5@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260802T000000Z
 DTEND:20260802T000000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 5/12)
-DESCRIPTION:Paper submission deadline: 2026-08-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-08-01 17:00 PDT (UTC−7)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -230,7 +230,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r5@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
@@ -245,15 +245,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r6@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260826T000000Z
 DTEND:20260826T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 6/12)
-DESCRIPTION:Abstract registration deadline: 2026-08-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-08-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -261,15 +261,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r6@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260902T000000Z
 DTEND:20260902T000000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 6/12)
-DESCRIPTION:Paper submission deadline: 2026-09-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-09-01 17:00 PDT (UTC−7)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -277,7 +277,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r6@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
@@ -292,15 +292,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r7@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260926T000000Z
 DTEND:20260926T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 7/12)
-DESCRIPTION:Abstract registration deadline: 2026-09-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-09-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -308,15 +308,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r7@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261002T000000Z
 DTEND:20261002T000000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 7/12)
-DESCRIPTION:Paper submission deadline: 2026-10-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-10-01 17:00 PDT (UTC−7)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -324,7 +324,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r7@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
@@ -339,15 +339,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r8@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261026T000000Z
 DTEND:20261026T000000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 8/12)
-DESCRIPTION:Abstract registration deadline: 2026-10-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-10-25 17:00 PDT (UTC−7)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -355,15 +355,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r8@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261102T010000Z
 DTEND:20261102T010000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 8/12)
-DESCRIPTION:Paper submission deadline: 2026-11-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-11-01 17:00 PST (UTC−8)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -371,7 +371,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r8@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
@@ -386,15 +386,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r9@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261126T010000Z
 DTEND:20261126T010000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 9/12)
-DESCRIPTION:Abstract registration deadline: 2026-11-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-11-25 17:00 PST (UTC−8)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -402,15 +402,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r9@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261202T010000Z
 DTEND:20261202T010000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 9/12)
-DESCRIPTION:Paper submission deadline: 2026-12-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2026-12-01 17:00 PST (UTC−8)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -418,7 +418,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r9@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -433,15 +433,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r10@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261226T010000Z
 DTEND:20261226T010000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 10/12)
-DESCRIPTION:Abstract registration deadline: 2026-12-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2026-12-25 17:00 PST (UTC−8)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -449,15 +449,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r10@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270102T010000Z
 DTEND:20270102T010000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 10/12)
-DESCRIPTION:Paper submission deadline: 2027-01-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2027-01-01 17:00 PST (UTC−8)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -465,7 +465,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r10@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
@@ -480,15 +480,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r11@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270126T010000Z
 DTEND:20270126T010000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 11/12)
-DESCRIPTION:Abstract registration deadline: 2027-01-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2027-01-25 17:00 PST (UTC−8)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -496,15 +496,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r11@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270202T010000Z
 DTEND:20270202T010000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 11/12)
-DESCRIPTION:Paper submission deadline: 2027-02-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2027-02-01 17:00 PST (UTC−8)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -512,7 +512,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r11@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
@@ -527,15 +527,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-abstract-r12@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270226T010000Z
 DTEND:20270226T010000Z
 SUMMARY:VLDB 2027 · Abstract deadline (round 12/12)
-DESCRIPTION:Abstract registration deadline: 2027-02-25 17:00 UTC (UTC+0)\nI
- nternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 
- · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-dead
- lines.github.io/venue/vldb-2027/
+DESCRIPTION:Abstract registration deadline: 2027-02-25 17:00 PST (UTC−8)\
+ nInternational Conference on Very Large Data Bases\nEvent: 23–27 Aug 202
+ 7 · Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-de
+ adlines.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -543,15 +543,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-paper-r12@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270302T010000Z
 DTEND:20270302T010000Z
 SUMMARY:VLDB 2027 · Paper deadline (round 12/12)
-DESCRIPTION:Paper submission deadline: 2027-03-01 17:00 UTC (UTC+0)\nIntern
- ational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · At
- hens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlines
- .github.io/venue/vldb-2027/
+DESCRIPTION:Paper submission deadline: 2027-03-01 17:00 PST (UTC−8)\nInte
+ rnational Conference on Very Large Data Bases\nEvent: 23–27 Aug 2027 · 
+ Athens\, Greece\nCFP: https://vldb.org/2027/\nDetails: https://mpc-deadlin
+ es.github.io/venue/vldb-2027/
 URL:https://mpc-deadlines.github.io/venue/vldb-2027/
 CATEGORIES:Conferences
 STATUS:CONFIRMED
@@ -559,7 +559,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-notification-r12@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
@@ -574,7 +574,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270828
@@ -591,7 +591,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wice-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270104T115900Z
 DTEND:20270104T115900Z
@@ -607,7 +607,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wice-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -623,7 +623,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wice-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
@@ -640,7 +640,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270105T115900Z
 DTEND:20270105T115900Z
@@ -656,7 +656,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270112T115900Z
 DTEND:20270112T115900Z
@@ -672,7 +672,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-2027-rebuttal@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270403
@@ -688,7 +688,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-2027-early-reject@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
@@ -704,7 +704,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
@@ -720,7 +720,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270814
@@ -737,7 +737,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-icdcs-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270107T115900Z
 DTEND:20270107T115900Z
@@ -753,7 +753,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-icdcs-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270114T115900Z
 DTEND:20270114T115900Z
@@ -769,7 +769,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-icdcs-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
@@ -785,7 +785,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-icdcs-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270709
@@ -803,7 +803,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:esorics-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270109T115900Z
 DTEND:20270109T115900Z
@@ -819,7 +819,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:esorics-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
@@ -835,7 +835,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:esorics-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270421T115900Z
 DTEND:20270421T115900Z
@@ -851,7 +851,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:esorics-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
@@ -867,7 +867,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:esorics-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270918
@@ -884,7 +884,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ndss-poster-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270109T115900Z
 DTEND:20270109T115900Z
@@ -901,7 +901,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ndss-poster-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
@@ -917,7 +917,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ndss-poster-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270327
@@ -935,7 +935,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270112T115900Z
 DTEND:20270112T115900Z
@@ -951,7 +951,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270116T115900Z
 DTEND:20270116T115900Z
@@ -967,7 +967,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-rebuttal-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270323
@@ -983,7 +983,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
@@ -999,7 +999,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270413T115900Z
 DTEND:20270413T115900Z
@@ -1015,7 +1015,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270420T115900Z
 DTEND:20270420T115900Z
@@ -1031,7 +1031,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-rebuttal-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270629
@@ -1047,7 +1047,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
@@ -1063,7 +1063,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20271011
 DTEND;VALUE=DATE:20271016
@@ -1080,7 +1080,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270115T115900Z
 DTEND:20270115T115900Z
@@ -1096,7 +1096,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270123T115900Z
 DTEND:20270123T115900Z
@@ -1112,7 +1112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270807
@@ -1129,7 +1129,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:africacrypt-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270116T115900Z
 DTEND:20270116T115900Z
@@ -1145,7 +1145,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:africacrypt-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
@@ -1161,7 +1161,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:africacrypt-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270710
@@ -1178,7 +1178,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260720T115900Z
 DTEND:20260720T115900Z
@@ -1196,7 +1196,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260727T115900Z
 DTEND:20260727T115900Z
@@ -1213,7 +1213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-rebuttal-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20261014
@@ -1230,7 +1230,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
@@ -1246,7 +1246,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270119T115900Z
 DTEND:20270119T115900Z
@@ -1264,7 +1264,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270126T115900Z
 DTEND:20270126T115900Z
@@ -1281,7 +1281,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-rebuttal-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270405
@@ -1298,7 +1298,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
@@ -1314,7 +1314,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-ads-track-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270806
@@ -1332,7 +1332,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-2027-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260720T115900Z
 DTEND:20260720T115900Z
@@ -1348,7 +1348,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260727T115900Z
 DTEND:20260727T115900Z
@@ -1364,7 +1364,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-2027-rebuttal-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20261014
@@ -1380,7 +1380,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
@@ -1396,7 +1396,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270119T115900Z
 DTEND:20270119T115900Z
@@ -1412,7 +1412,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270126T115900Z
 DTEND:20270126T115900Z
@@ -1428,7 +1428,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-2027-rebuttal-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270405
@@ -1444,7 +1444,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
@@ -1459,7 +1459,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270806
@@ -1476,7 +1476,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260819T115900Z
 DTEND:20260819T115900Z
@@ -1492,7 +1492,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260826T115900Z
 DTEND:20260826T115900Z
@@ -1508,7 +1508,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-rebuttal-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261114
@@ -1524,7 +1524,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-early-reject-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
@@ -1540,7 +1540,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
@@ -1556,7 +1556,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270120T115900Z
 DTEND:20270120T115900Z
@@ -1572,7 +1572,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270127T115900Z
 DTEND:20270127T115900Z
@@ -1588,7 +1588,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-rebuttal-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270424
@@ -1604,7 +1604,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-early-reject-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
@@ -1620,7 +1620,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
@@ -1636,7 +1636,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270814
@@ -1653,7 +1653,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:apkc-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270121T115900Z
 DTEND:20270121T115900Z
@@ -1670,7 +1670,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:apkc-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
@@ -1686,7 +1686,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:apkc-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
@@ -1704,7 +1704,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acns-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260925T115900Z
 DTEND:20260925T115900Z
@@ -1721,7 +1721,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acns-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
@@ -1737,7 +1737,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acns-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270122T115900Z
 DTEND:20270122T115900Z
@@ -1754,7 +1754,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acns-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
@@ -1770,7 +1770,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acns-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270702
@@ -1788,7 +1788,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rwmpc-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270202T115900Z
 DTEND:20270202T115900Z
@@ -1804,7 +1804,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rwmpc-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
@@ -1819,7 +1819,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rwmpc-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
@@ -1835,7 +1835,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iacr-cic-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270203T115900Z
 DTEND:20270203T115900Z
@@ -1850,7 +1850,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iacr-cic-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270428T115900Z
 DTEND:20270428T115900Z
@@ -1865,7 +1865,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iacr-cic-2027-paper-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270728T115900Z
 DTEND:20270728T115900Z
@@ -1880,7 +1880,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iacr-cic-2027-paper-r4@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20271027T115900Z
 DTEND:20271027T115900Z
@@ -1895,7 +1895,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sais-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270205T115900Z
 DTEND:20270205T115900Z
@@ -1911,7 +1911,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sais-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
@@ -1927,7 +1927,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sais-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270609
@@ -1944,7 +1944,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-asiaccs-poster-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270208T115900Z
 DTEND:20270208T115900Z
@@ -1961,7 +1961,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-asiaccs-poster-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
@@ -1978,7 +1978,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-asiaccs-poster-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270717
@@ -1997,7 +1997,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sac-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270209T115900Z
 DTEND:20270209T115900Z
@@ -2013,7 +2013,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sac-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
@@ -2029,7 +2029,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sac-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270518T115900Z
 DTEND:20270518T115900Z
@@ -2045,7 +2045,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sac-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
@@ -2061,7 +2061,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sac-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270828
@@ -2078,7 +2078,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ches-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260716T115900Z
 DTEND:20260716T115900Z
@@ -2094,7 +2094,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ches-2027-rebuttal-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260829
@@ -2110,7 +2110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ches-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261016T115900Z
 DTEND:20261016T115900Z
@@ -2126,7 +2126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ches-2027-rebuttal-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261129
@@ -2142,7 +2142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ches-2027-paper-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270216T115900Z
 DTEND:20270216T115900Z
@@ -2158,7 +2158,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ches-2027-rebuttal-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270425
@@ -2174,7 +2174,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ches-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270910
@@ -2191,7 +2191,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:forc-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261112T115900Z
 DTEND:20261112T115900Z
@@ -2207,7 +2207,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:forc-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
@@ -2223,7 +2223,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:forc-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270218T115900Z
 DTEND:20270218T115900Z
@@ -2239,7 +2239,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:forc-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
@@ -2255,7 +2255,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:forc-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270605
@@ -2272,7 +2272,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cpss-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270221T115900Z
 DTEND:20270221T115900Z
@@ -2288,7 +2288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cpss-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
@@ -2303,7 +2303,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cpss-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
@@ -2320,7 +2320,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pets-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260601T115900Z
 DTEND:20260601T115900Z
@@ -2336,7 +2336,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pets-2027-rebuttal-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260718
@@ -2352,7 +2352,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pets-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
@@ -2368,7 +2368,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pets-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260901T115900Z
 DTEND:20260901T115900Z
@@ -2384,7 +2384,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pets-2027-rebuttal-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261017
@@ -2400,7 +2400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pets-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
@@ -2416,7 +2416,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pets-2027-paper-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261201T115900Z
 DTEND:20261201T115900Z
@@ -2432,7 +2432,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pets-2027-rebuttal-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270120
@@ -2448,7 +2448,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pets-2027-notification-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
@@ -2464,7 +2464,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pets-2027-paper-r4@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270301T115900Z
 DTEND:20270301T115900Z
@@ -2480,7 +2480,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pets-2027-rebuttal-r4@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270417
@@ -2496,7 +2496,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pets-2027-notification-r4@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
@@ -2512,7 +2512,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pets-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270721
@@ -2529,7 +2529,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acisp-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261201T115900Z
 DTEND:20261201T115900Z
@@ -2545,7 +2545,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acisp-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -2561,7 +2561,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acisp-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270302T115900Z
 DTEND:20270302T115900Z
@@ -2577,7 +2577,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acisp-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
@@ -2593,7 +2593,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acisp-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270711
@@ -2610,7 +2610,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-industrial-track-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270303T115900Z
 DTEND:20270303T115900Z
@@ -2627,7 +2627,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-industrial-track-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
@@ -2644,7 +2644,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-industrial-track-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270828
@@ -2662,7 +2662,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ares-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270305T115900Z
 DTEND:20270305T115900Z
@@ -2678,7 +2678,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ares-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270312T115900Z
 DTEND:20270312T115900Z
@@ -2694,7 +2694,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ares-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
@@ -2710,7 +2710,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ares-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270828
@@ -2728,7 +2728,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecmlpkdd-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270306T115900Z
 DTEND:20270306T115900Z
@@ -2746,7 +2746,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecmlpkdd-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270313T115900Z
 DTEND:20270313T115900Z
@@ -2763,7 +2763,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecmlpkdd-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
@@ -2780,7 +2780,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecmlpkdd-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270904
@@ -2799,7 +2799,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sp-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270321T115900Z
 DTEND:20270321T115900Z
@@ -2815,7 +2815,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pst-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270411T115900Z
 DTEND:20270411T115900Z
@@ -2831,7 +2831,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pst-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270608
@@ -2847,7 +2847,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pst-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270828
@@ -2864,7 +2864,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecai-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270427T115900Z
 DTEND:20270427T115900Z
@@ -2880,7 +2880,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecai-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270501T115900Z
 DTEND:20270501T115900Z
@@ -2896,7 +2896,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecai-2027-rebuttal@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270701
@@ -2911,7 +2911,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecai-2027-early-reject@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
@@ -2926,7 +2926,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecai-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
@@ -2941,7 +2941,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecai-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271008
@@ -2958,7 +2958,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecmlpkdd-industrial-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270427T115900Z
 DTEND:20270427T115900Z
@@ -2976,7 +2976,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecmlpkdd-industrial-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
@@ -2993,7 +2993,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecmlpkdd-industrial-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270904
@@ -3013,7 +3013,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-euro-sp-2027-posters-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270501T115900Z
 DTEND:20270501T115900Z
@@ -3030,7 +3030,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-euro-sp-2027-posters-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
@@ -3047,7 +3047,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-euro-sp-2027-posters-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270705
@@ -3065,7 +3065,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-cns-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270506T115900Z
 DTEND:20270506T115900Z
@@ -3082,7 +3082,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-cns-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
@@ -3098,7 +3098,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-cns-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270912
@@ -3116,7 +3116,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:latincrypt-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270517T115900Z
 DTEND:20270517T115900Z
@@ -3133,7 +3133,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:latincrypt-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
@@ -3150,7 +3150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:latincrypt-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271004
@@ -3169,7 +3169,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:secai-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270608T115900Z
 DTEND:20270608T115900Z
@@ -3186,7 +3186,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:secai-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
@@ -3202,7 +3202,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:secai-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270927
@@ -3220,7 +3220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-posters-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20270724T115900Z
 DTEND:20270724T115900Z
@@ -3237,7 +3237,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-posters-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
@@ -3254,7 +3254,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-ccs-2027-posters-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20271011
 DTEND;VALUE=DATE:20271016
@@ -3272,7 +3272,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rwc-2028-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20271117T115900Z
 DTEND:20271117T115900Z
@@ -3288,7 +3288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rwc-2028-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20280110
 DTEND;VALUE=DATE:20280111
@@ -3304,7 +3304,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rwc-2028-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20280405
 DTEND;VALUE=DATE:20280408
@@ -3321,7 +3321,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2026-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260213T115900Z
 DTEND:20260213T115900Z
@@ -3337,7 +3337,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260220T115900Z
 DTEND:20260220T115900Z
@@ -3353,7 +3353,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2026-rebuttal@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260501
@@ -3368,7 +3368,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260519
 DTEND;VALUE=DATE:20260520
@@ -3383,7 +3383,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260827
@@ -3400,7 +3400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:scn-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260301T115900Z
 DTEND:20260301T115900Z
@@ -3416,7 +3416,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:scn-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260428
 DTEND;VALUE=DATE:20260429
@@ -3432,7 +3432,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:scn-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260917
@@ -3449,7 +3449,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mpc-security-in-practice-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260303T115900Z
 DTEND:20260303T115900Z
@@ -3465,7 +3465,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mpc-security-in-practice-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260331
 DTEND;VALUE=DATE:20260401
@@ -3480,7 +3480,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mpc-security-in-practice-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260518
 DTEND;VALUE=DATE:20260519
@@ -3497,7 +3497,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sequredb-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260313T115900Z
 DTEND:20260313T115900Z
@@ -3513,7 +3513,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sequredb-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260331
 DTEND;VALUE=DATE:20260401
@@ -3528,7 +3528,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sequredb-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
@@ -3545,7 +3545,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lm-shield-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260321T115900Z
 DTEND:20260321T115900Z
@@ -3562,7 +3562,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lm-shield-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260602
 DTEND;VALUE=DATE:20260603
@@ -3580,7 +3580,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:enigma-at-usenix-security-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260401T115900Z
 DTEND:20260401T115900Z
@@ -3596,7 +3596,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:enigma-at-usenix-security-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
@@ -3612,7 +3612,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:enigma-at-usenix-security-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260815
@@ -3629,7 +3629,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:secrypt-2026-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260324T115900Z
 DTEND:20260324T115900Z
@@ -3645,7 +3645,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:secrypt-2026-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260430
 DTEND;VALUE=DATE:20260501
@@ -3661,7 +3661,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:secrypt-2026-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260417T115900Z
 DTEND:20260417T115900Z
@@ -3677,7 +3677,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:secrypt-2026-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
@@ -3693,7 +3693,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:secrypt-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20260719
@@ -3711,7 +3711,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:neurips-2026-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260505T115900Z
 DTEND:20260505T115900Z
@@ -3727,7 +3727,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:neurips-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260507T115900Z
 DTEND:20260507T115900Z
@@ -3743,7 +3743,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:neurips-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
@@ -3759,7 +3759,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:neurips-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261213
@@ -3776,7 +3776,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:safe-ai-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260522T115900Z
 DTEND:20260522T115900Z
@@ -3792,7 +3792,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:safe-ai-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
@@ -3808,7 +3808,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:safe-ai-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
@@ -3825,7 +3825,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acsac-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260527T115900Z
 DTEND:20260527T115900Z
@@ -3841,7 +3841,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acsac-2026-rebuttal@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260818
 DTEND;VALUE=DATE:20260826
@@ -3857,7 +3857,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acsac-2026-early-reject@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260713
 DTEND;VALUE=DATE:20260714
@@ -3873,7 +3873,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acsac-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
@@ -3889,7 +3889,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acsac-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261212
@@ -3906,7 +3906,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:disc-2026-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260528T115900Z
 DTEND:20260528T115900Z
@@ -3922,7 +3922,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:disc-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260602T115900Z
 DTEND:20260602T115900Z
@@ -3938,7 +3938,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:disc-2026-rebuttal@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260726
@@ -3954,7 +3954,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:disc-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
@@ -3970,7 +3970,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:disc-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261114
@@ -3987,7 +3987,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cans-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260611T115900Z
 DTEND:20260611T115900Z
@@ -4003,7 +4003,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cans-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
@@ -4019,7 +4019,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cans-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261126
@@ -4037,7 +4037,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ppml-crypto-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260611T115900Z
 DTEND:20260611T115900Z
@@ -4053,7 +4053,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ppml-crypto-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
@@ -4069,7 +4069,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ppml-crypto-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
@@ -4087,7 +4087,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:responsibly-enabling-data-for-foundation-models-2026-paper@mpc-deadline
  s.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260624T115900Z
 DTEND:20260624T115900Z
@@ -4107,7 +4107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:responsibly-enabling-data-for-foundation-models-2026-event@mpc-deadline
  s.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
@@ -4126,7 +4126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acml-2026-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260607T115900Z
 DTEND:20260607T115900Z
@@ -4142,7 +4142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acml-2026-rebuttal-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260816
@@ -4158,7 +4158,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acml-2026-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
@@ -4173,7 +4173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acml-2026-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260706T115900Z
 DTEND:20260706T115900Z
@@ -4189,7 +4189,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acml-2026-rebuttal-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260816
@@ -4205,7 +4205,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acml-2026-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
@@ -4220,7 +4220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acml-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261205
@@ -4237,7 +4237,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:popets-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260711T115900Z
 DTEND:20260711T115900Z
@@ -4253,7 +4253,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:popets-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260720
 DTEND;VALUE=DATE:20260726
@@ -4270,7 +4270,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:systempc-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260711T115900Z
 DTEND:20260711T115900Z
@@ -4286,7 +4286,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:systempc-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
@@ -4302,7 +4302,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:systempc-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
@@ -4319,7 +4319,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lightsec-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260714T115900Z
 DTEND:20260714T115900Z
@@ -4335,7 +4335,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lightsec-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
@@ -4351,7 +4351,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lightsec-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261011
@@ -4368,7 +4368,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-socc-2026-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260207T115900Z
 DTEND:20260207T115900Z
@@ -4384,7 +4384,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-socc-2026-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260214T115900Z
 DTEND:20260214T115900Z
@@ -4400,7 +4400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-socc-2026-rebuttal-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260415
@@ -4415,7 +4415,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-socc-2026-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260429
 DTEND;VALUE=DATE:20260430
@@ -4430,7 +4430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-socc-2026-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260708T115900Z
 DTEND:20260708T115900Z
@@ -4446,7 +4446,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-socc-2026-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260715T115900Z
 DTEND:20260715T115900Z
@@ -4462,7 +4462,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-socc-2026-rebuttal-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260913
@@ -4477,7 +4477,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-socc-2026-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
@@ -4492,7 +4492,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-socc-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261121
@@ -4509,7 +4509,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wpes-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260718T115900Z
 DTEND:20260718T115900Z
@@ -4525,7 +4525,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wpes-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
@@ -4540,7 +4540,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wpes-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
@@ -4557,7 +4557,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aisec-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260725T115900Z
 DTEND:20260725T115900Z
@@ -4573,7 +4573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aisec-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
@@ -4588,7 +4588,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aisec-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
@@ -4605,7 +4605,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260722T115900Z
 DTEND:20260722T115900Z
@@ -4621,7 +4621,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260729T115900Z
 DTEND:20260729T115900Z
@@ -4637,7 +4637,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-2027-rebuttal@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261026
@@ -4653,7 +4653,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-2027-early-reject@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
@@ -4669,7 +4669,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
@@ -4685,7 +4685,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270224
@@ -4702,7 +4702,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icdcn-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260731T115900Z
 DTEND:20260731T115900Z
@@ -4719,7 +4719,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icdcn-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
@@ -4735,7 +4735,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icdcn-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270108
@@ -4753,7 +4753,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iciss-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260731T115900Z
 DTEND:20260731T115900Z
@@ -4769,7 +4769,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iciss-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
@@ -4784,7 +4784,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iciss-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261221
@@ -4801,7 +4801,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-infocom-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260725T115900Z
 DTEND:20260725T115900Z
@@ -4817,7 +4817,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-infocom-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260801T115900Z
 DTEND:20260801T115900Z
@@ -4833,7 +4833,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-infocom-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
@@ -4849,7 +4849,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-infocom-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270528
@@ -4867,7 +4867,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ches-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260802T115900Z
 DTEND:20260802T115900Z
@@ -4883,7 +4883,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ches-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
@@ -4899,7 +4899,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ches-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261016
@@ -4916,7 +4916,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:flta-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260806T115900Z
 DTEND:20260806T115900Z
@@ -4933,7 +4933,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:flta-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
@@ -4949,7 +4949,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:flta-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261031
@@ -4967,7 +4967,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ndss-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260507T115900Z
 DTEND:20260507T115900Z
@@ -4983,7 +4983,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ndss-2027-rebuttal-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260629
@@ -4999,7 +4999,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ndss-2027-early-reject-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
@@ -5015,7 +5015,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ndss-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
@@ -5031,7 +5031,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ndss-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260820T115900Z
 DTEND:20260820T115900Z
@@ -5047,7 +5047,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ndss-2027-rebuttal-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261011
@@ -5063,7 +5063,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ndss-2027-early-reject-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
@@ -5079,7 +5079,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ndss-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
@@ -5095,7 +5095,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ndss-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270327
@@ -5112,7 +5112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:trustfl-sis-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260821T115900Z
 DTEND:20260821T115900Z
@@ -5128,7 +5128,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:trustfl-sis-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
@@ -5144,7 +5144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:indocrypt-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260828T115900Z
 DTEND:20260828T115900Z
@@ -5160,7 +5160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:indocrypt-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
@@ -5176,7 +5176,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:indocrypt-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261217
@@ -5193,7 +5193,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:data-privacy-in-machine-learning-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260911T115900Z
 DTEND:20260911T115900Z
@@ -5212,7 +5212,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:data-privacy-in-machine-learning-2026-notification@mpc-deadlines.github
  .io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
@@ -5229,7 +5229,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:data-privacy-in-machine-learning-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261105
@@ -5249,7 +5249,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:space-2026-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260708T115900Z
 DTEND:20260708T115900Z
@@ -5266,7 +5266,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:space-2026-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260711T115900Z
 DTEND:20260711T115900Z
@@ -5283,7 +5283,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:space-2026-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260905T115900Z
 DTEND:20260905T115900Z
@@ -5300,7 +5300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:space-2026-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260912T115900Z
 DTEND:20260912T115900Z
@@ -5317,7 +5317,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:space-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261222
@@ -5335,7 +5335,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wpec-2026-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260915T115900Z
 DTEND:20260915T115900Z
@@ -5351,7 +5351,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wpec-2026-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
@@ -5367,7 +5367,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wpec-2026-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261030
@@ -5384,7 +5384,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fc-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260918T115900Z
 DTEND:20260918T115900Z
@@ -5400,7 +5400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fc-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
@@ -5415,7 +5415,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fc-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270213
@@ -5432,7 +5432,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acsac-2026-posters-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260920T115900Z
 DTEND:20260920T115900Z
@@ -5448,7 +5448,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acsac-2026-posters-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261212
@@ -5466,7 +5466,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260919T115900Z
 DTEND:20260919T115900Z
@@ -5482,7 +5482,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260926T115900Z
 DTEND:20260926T115900Z
@@ -5498,7 +5498,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-2027-rebuttal@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261119
@@ -5514,7 +5514,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
@@ -5530,7 +5530,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270501
@@ -5547,7 +5547,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-satml-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260923T115900Z
 DTEND:20260923T115900Z
@@ -5563,7 +5563,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-satml-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260930T115900Z
 DTEND:20260930T115900Z
@@ -5579,7 +5579,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-satml-2027-rebuttal@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261210
@@ -5595,7 +5595,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-satml-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
@@ -5611,7 +5611,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-satml-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270511
@@ -5628,7 +5628,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aistats-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260930T115900Z
 DTEND:20260930T115900Z
@@ -5644,7 +5644,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aistats-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261007T115900Z
 DTEND:20261007T115900Z
@@ -5660,7 +5660,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aistats-2027-rebuttal@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261124
@@ -5676,7 +5676,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aistats-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
@@ -5692,7 +5692,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aistats-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270507
@@ -5709,7 +5709,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rwc-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261016T115900Z
 DTEND:20261016T115900Z
@@ -5724,7 +5724,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rwc-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
@@ -5739,7 +5739,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rwc-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270408
@@ -5755,7 +5755,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-sigmod-2027-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260111T115900Z
 DTEND:20260111T115900Z
@@ -5772,7 +5772,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-sigmod-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260118T115900Z
 DTEND:20260118T115900Z
@@ -5788,7 +5788,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-sigmod-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260602
 DTEND;VALUE=DATE:20260603
@@ -5804,7 +5804,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-sigmod-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260411T115900Z
 DTEND:20260411T115900Z
@@ -5821,7 +5821,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-sigmod-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260418T115900Z
 DTEND:20260418T115900Z
@@ -5837,7 +5837,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-sigmod-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
@@ -5853,7 +5853,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-sigmod-2027-abstract-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260711T115900Z
 DTEND:20260711T115900Z
@@ -5870,7 +5870,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-sigmod-2027-paper-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260718T115900Z
 DTEND:20260718T115900Z
@@ -5886,7 +5886,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-sigmod-2027-notification-r3@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
@@ -5902,7 +5902,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-sigmod-2027-abstract-r4@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261011T115900Z
 DTEND:20261011T115900Z
@@ -5919,7 +5919,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-sigmod-2027-paper-r4@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261018T115900Z
 DTEND:20261018T115900Z
@@ -5935,7 +5935,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-sigmod-2027-notification-r4@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
@@ -5951,7 +5951,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-sigmod-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270620
@@ -5969,7 +5969,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ct-rsac-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261023T115900Z
 DTEND:20261023T115900Z
@@ -5985,7 +5985,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ct-rsac-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
@@ -6001,7 +6001,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ct-rsac-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270409
@@ -6018,7 +6018,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mlsys-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261031T115900Z
 DTEND:20261031T115900Z
@@ -6034,7 +6034,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mlsys-2027-rebuttal@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270122
@@ -6050,7 +6050,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mlsys-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
@@ -6066,7 +6066,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mlsys-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270523
@@ -6083,7 +6083,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:trust-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260616T115900Z
 DTEND:20260616T115900Z
@@ -6099,7 +6099,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:trust-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261025T115900Z
 DTEND:20261025T115900Z
@@ -6115,7 +6115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:trust-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261101T115900Z
 DTEND:20261101T115900Z
@@ -6131,7 +6131,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:trust-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270310
@@ -6149,7 +6149,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fhe-conference-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261102T115900Z
 DTEND:20261102T115900Z
@@ -6165,7 +6165,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fhe-conference-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
@@ -6181,7 +6181,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fhe-conference-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
@@ -6199,7 +6199,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:the-web-conference-2027-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261019T115900Z
 DTEND:20261019T115900Z
@@ -6215,7 +6215,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:the-web-conference-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261026T115900Z
 DTEND:20261026T115900Z
@@ -6231,7 +6231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:the-web-conference-2027-rebuttal-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261220
@@ -6246,7 +6246,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:the-web-conference-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -6261,7 +6261,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:the-web-conference-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261110T115900Z
 DTEND:20261110T115900Z
@@ -6277,7 +6277,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:the-web-conference-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261117T115900Z
 DTEND:20261117T115900Z
@@ -6293,7 +6293,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:the-web-conference-2027-rebuttal-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261220
@@ -6308,7 +6308,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:the-web-conference-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -6323,7 +6323,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:the-web-conference-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270515
@@ -6340,7 +6340,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sp-oakland-2027-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260605T115900Z
 DTEND:20260605T115900Z
@@ -6356,7 +6356,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sp-oakland-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260612T115900Z
 DTEND:20260612T115900Z
@@ -6372,7 +6372,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sp-oakland-2027-rebuttal-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260820
 DTEND;VALUE=DATE:20260905
@@ -6388,7 +6388,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sp-oakland-2027-early-reject-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260727
 DTEND;VALUE=DATE:20260728
@@ -6404,7 +6404,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sp-oakland-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
@@ -6420,7 +6420,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sp-oakland-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261111T115900Z
 DTEND:20261111T115900Z
@@ -6436,7 +6436,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sp-oakland-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261118T115900Z
 DTEND:20261118T115900Z
@@ -6452,7 +6452,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sp-oakland-2027-rebuttal-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270227
@@ -6468,7 +6468,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sp-oakland-2027-early-reject-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
@@ -6484,7 +6484,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-sp-oakland-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
@@ -6500,7 +6500,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pakdd-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261121T115900Z
 DTEND:20261121T115900Z
@@ -6516,7 +6516,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pakdd-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
@@ -6532,7 +6532,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pakdd-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270703
@@ -6550,7 +6550,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-euro-sp-2027-abstract@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261126T115900Z
 DTEND:20261126T115900Z
@@ -6566,7 +6566,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-euro-sp-2027-paper@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261203T115900Z
 DTEND:20261203T115900Z
@@ -6582,7 +6582,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-euro-sp-2027-rebuttal@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270302
@@ -6598,7 +6598,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-euro-sp-2027-early-reject@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
@@ -6614,7 +6614,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-euro-sp-2027-notification@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
@@ -6630,7 +6630,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieee-euro-sp-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270710
@@ -6647,7 +6647,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-pods-2027-abstract-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260524T115900Z
 DTEND:20260524T115900Z
@@ -6663,7 +6663,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-pods-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260531T115900Z
 DTEND:20260531T115900Z
@@ -6679,7 +6679,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-pods-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
@@ -6695,7 +6695,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-pods-2027-abstract-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261204T115900Z
 DTEND:20261204T115900Z
@@ -6711,7 +6711,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-pods-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261211T115900Z
 DTEND:20261211T115900Z
@@ -6727,7 +6727,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-pods-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
@@ -6743,7 +6743,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-sigmod-pods-pods-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270620
@@ -6760,7 +6760,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-asiaccs-2027-paper-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20260822T115900Z
 DTEND:20260822T115900Z
@@ -6776,7 +6776,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-asiaccs-2027-rebuttal-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261031
@@ -6792,7 +6792,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-asiaccs-2027-early-reject-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
@@ -6808,7 +6808,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-asiaccs-2027-notification-r1@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
@@ -6824,7 +6824,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-asiaccs-2027-paper-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART:20261212T115900Z
 DTEND:20261212T115900Z
@@ -6840,7 +6840,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-asiaccs-2027-rebuttal-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270313
@@ -6856,7 +6856,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-asiaccs-2027-early-reject-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
@@ -6872,7 +6872,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-asiaccs-2027-notification-r2@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
@@ -6888,7 +6888,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acm-asiaccs-2027-event@mpc-deadlines.github.io
-DTSTAMP:20261227T142221Z
+DTSTAMP:20261227T142253Z
 SEQUENCE:29973022
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270717

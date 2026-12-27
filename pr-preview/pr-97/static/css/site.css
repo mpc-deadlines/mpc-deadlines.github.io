@@ -245,7 +245,7 @@ button { cursor: pointer; }
 .m-item a:hover { color: var(--accent); text-decoration-color: currentColor; }
 
 .v-rounds { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 4px; }
-.venue:not(.show-past) .round.is-folded { display: none; }
+@media not print { .venue:not(.show-past) .round.is-folded { display: none; } }
 .past-btn { display: inline-flex; align-items: center; gap: 4px; min-height: 32px; margin: 6px 0 -4px -6px; padding: 0 8px 0 6px; border: 0; border-radius: var(--radius); background: none; color: var(--accent); font-size: 13px; font-weight: 500; touch-action: manipulation; }
 .past-btn:hover { background: var(--sunk); }
 .past-btn .ic { width: 14px; height: 14px; transition: transform var(--t-fast) var(--ease); }
