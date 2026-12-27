@@ -245,6 +245,11 @@ button { cursor: pointer; }
 .m-item a:hover { color: var(--accent); text-decoration-color: currentColor; }
 
 .v-rounds { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 4px; }
+.venue:not(.show-past) .round.is-folded { display: none; }
+.past-btn { display: inline-flex; align-items: center; gap: 4px; min-height: 32px; margin: 6px 0 -4px -6px; padding: 0 8px 0 6px; border: 0; border-radius: var(--radius); background: none; color: var(--accent); font-size: 13px; font-weight: 500; touch-action: manipulation; }
+.past-btn:hover { background: var(--sunk); }
+.past-btn .ic { width: 14px; height: 14px; transition: transform var(--t-fast) var(--ease); }
+.show-past .past-btn .ic { transform: rotate(90deg); }
 .round { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; font-size: 13px; color: var(--ink-2); }
 .v-rounds.is-multi .round { padding: 4px 0 4px 10px; border-left: 2px solid var(--line); }
 .v-rounds.is-multi .round.is-next { border-left-color: var(--accent); }
@@ -611,6 +616,7 @@ body.has-bulk .toast-region { bottom: 92px; }
   .v-actions .btn-sm { padding: 0 7px; }
   .w-date { white-space: nowrap; }
   .btn-label { display: inline; }
+  .past-btn { min-height: 40px; }
   .tl-month { grid-template-columns: 1fr; }
   .tl-mh { position: static; padding: 12px 0 0; }
   .tl-item { grid-template-columns: 1fr; gap: 0; }
@@ -626,7 +632,7 @@ body.has-bulk .toast-region { bottom: 92px; }
 }
 
 @media print {
-  .topbar, .rail, .toolbar, .v-actions, .v-select, .bulkbar, .footer-links { display: none !important; }
+  .topbar, .rail, .toolbar, .past-btn, .v-actions, .v-select, .bulkbar, .footer-links { display: none !important; }
   .layout { display: block; }
   .venue { break-inside: avoid; }
 }

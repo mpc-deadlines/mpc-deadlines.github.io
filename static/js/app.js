@@ -282,6 +282,7 @@ function renderEntry(v, now) {
     li.classList.toggle("is-closed", cutoff(r.paper) <= now);
     li.classList.toggle("is-next", !!(st.nx && st.nx.round === r));
   });
+  foldRounds(el);
 
   // Status column.
   const box = $(".js-status", el);
@@ -303,6 +304,43 @@ function renderEntry(v, now) {
     const srText = `${what} deadline ${fmtFull(d)}`;
     if (sr.textContent !== srText) sr.textContent = srText;
   }
+}
+
+/* Rounds whose paper deadline has passed are folded behind a button, so a venue
+   with monthly rounds shows what is still open. When every round has passed the
+   last one stays visible. Without JavaScript all rounds are listed. */
+function foldRounds(el) {
+  const rounds = $$(".v-rounds.is-multi .js-round", el);
+  if (!rounds.length) return;
+  const past = rounds.filter((li) => li.classList.contains("is-closed"));
+  const n = past.length === rounds.length ? past.length - 1 : past.length;
+  if (Number(el.dataset.folded || 0) === n) return; // runs every second
+  el.dataset.folded = n;
+  rounds.forEach((li) => li.classList.toggle("is-folded", past.indexOf(li) >= 0 && past.indexOf(li) < n));
+  let btn = $(".js-past", el);
+  if (!n) { btn?.remove(); return; }
+  if (!btn) {
+    btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "past-btn js-past";
+    btn.innerHTML = `<svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg><span></span>`;
+    btn.addEventListener("click", () => { el.classList.toggle("show-past"); label(); });
+    rounds[0].parentElement.before(btn);
+  }
+  const label = () => {
+    const k = Number(el.dataset.folded);
+    btn.lastChild.textContent = `${el.classList.contains("show-past") ? "Hide" : "Show"} ${k} passed round${k === 1 ? "" : "s"}`;
+  };
+  label();
+}
+// First pass from the page's own times, before venues.json arrives.
+function foldFromPage() {
+  const now = Date.now();
+  $$(".v-rounds.is-multi .js-round").forEach((li) => {
+    const t = $(".r-paper time", li);
+    li.classList.toggle("is-closed", cutoff({ utc: t.getAttribute("datetime"), time: t.dataset.src.split(" ")[0] }) <= now);
+  });
+  for (const el of els.values()) foldRounds(el);
 }
 
 function renderTimes() {
@@ -1119,6 +1157,7 @@ async function main() {
     if ($("[data-planner]")) initTz(); // the planner renders its own content
     return;
   }
+  foldFromPage();
   readFilterMeta();
   initTz();
   let data;
