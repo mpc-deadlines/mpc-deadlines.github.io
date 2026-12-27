@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MPC Deadlines Hub//mpc-deadlines.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IEEE Cybersecurity Award for Practice 2027
+X-WR-CALDESC:Deadlines from https://mpc-deadlines.github.io
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ieee-cybersecurity-award-for-practice-2026-paper@mpc-deadlines.github.i
+ o
+DTSTAMP:20261227T142109Z
+SEQUENCE:29973021
+DTSTART:20270225T115900Z
+DTEND:20270225T115900Z
+SUMMARY:IEEE Cybersecurity Award for Practice 2027 · Paper deadline
+DESCRIPTION:Paper submission deadline: 2027-02-24 23:59 AoE (UTC−12)\nIEE
+ E\nEvent: 17–20 May 2027 · Montreal\,Canada\nCFP: https://sp2027.ieee-s
+ ecurity.org/nominations-cybersecurity-award.html\nDetails: https://mpc-dea
+ dlines.github.io/venue/ieee-cybersecurity-award-for-practice-2026/
+URL:https://mpc-deadlines.github.io/venue/ieee-cybersecurity-award-for-prac
+ tice-2026/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-cybersecurity-award-for-practice-2026-event@mpc-deadlines.github.i
+ o
+DTSTAMP:20261227T142109Z
+SEQUENCE:29973021
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:IEEE Cybersecurity Award for Practice 2027
+DESCRIPTION:IEEE Cybersecurity Award for Practice 2027 (IEEE)\nIEEE\nEvent:
+  17–20 May 2027 · Montreal\,Canada\nCFP: https://sp2027.ieee-security.o
+ rg/nominations-cybersecurity-award.html\nDetails: https://mpc-deadlines.gi
+ thub.io/venue/ieee-cybersecurity-award-for-practice-2026/
+LOCATION:Montreal\,Canada
+URL:https://mpc-deadlines.github.io/venue/ieee-cybersecurity-award-for-prac
+ tice-2026/
+CATEGORIES:Miscellaneous
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
