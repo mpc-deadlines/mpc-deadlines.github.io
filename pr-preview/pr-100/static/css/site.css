@@ -668,7 +668,7 @@ body.has-bulk .toast-region { bottom: calc(40px + var(--bulk-h, 52px)); }
   body.search-away.has-bulk .toast-region { bottom: calc(88px + var(--bulk-h, 52px) + env(safe-area-inset-bottom)); }
   body:has(.fab) .footer-in { padding-bottom: calc(84px + env(safe-area-inset-bottom)); } /* links stay clear of the button */
 }
-@media (max-width: 359px) { .seg-view { margin-left: 0; } } /* on its own row here */
+@media (max-width: 361px) { .seg-view { margin-left: 0; } } /* on its own row here */
 @media (max-width: 640px) {
   body { font-size: 15px; }
   .topbar-in { padding: 8px 12px; gap: 8px; }
